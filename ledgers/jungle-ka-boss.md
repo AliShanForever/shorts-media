@@ -3,5 +3,6 @@ Each run adds its episode here so formats, rivals, locations and twists don't re
 
 | Date | Title | Format | Location | Cast | Twist |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 (15:40) | Gaon Ki Jhopdi — 50 Lakh Ki Boli | Village kahani + boli | Village chaupal (banyan, well, hut) | Sheru (white suit), Magarmachh Seth (crocodile moneylender), Dadi Hiran (deer) | Sheru is the cub the hut once fed with roti; he buys it for 50 lakh, gives the papers to Dadi, Seth falls in the well |
 | 2026-12-21 | Shaadi Hall — Aadhi Roti Ka Karz | Friendship/loyalty | Wedding hall "Shaadi Mubarak" | Sheru (white suit), Chintu (monkey groom), Bagh Seth (tiger bride's father), audience | Sheru reveals the wedding hall is in Chintu's name — Chintu once gave him half his roti when he had nothing |
 | 2026-12-20 | Showroom — Kapdon Se Nahi, Dil Se | Respect | Car showroom "Royal Motors" | Sheru (plain kurta), Mor Babu (peacock salesman), Bhalu (bear guard), Haathi Seth (elephant owner) | Owner reveals showroom was built with Sheru's money; Sheru gives the costliest car key to the kind guard |
