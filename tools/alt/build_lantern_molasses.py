@@ -18,5 +18,5 @@ burn(f"{D}/cat.mp4", items, f"{D}/cap.mp4", 1400)
 ev = [(c - .05, "whoosh", .6) for c in cuts] + [(find("groans") , "creak" if "creak" in SFX else "tick", .6), (find("bursts") + .05, "boom", 1.0), (find("bursts") + .1, "crash", .6), (find("crashes"), "whoosh", .8),
      (find("races"), "whoosh", .8), (find("swept"), "crash", .7), (find("Twenty-one"), "chime", .7), (find("anarchists"), "sting", .7), (find("thin"), "hit", .7), (find("pay"), "hit", .9), (find("pay") + .3, "coin", .8), (find("pay") + .5, "coin", .7),
      (find("sign"), "slap", .9), (find("Fix") , "clank", .8), (find("Fix") + .5, "chime", .8)]
-mix(f"{D}/vo.wav", music_lantern(total, 78), sfx_track(ev, total), total, f"{D}/mix.wav", f"{D}/tmp"); mux(f"{D}/cap.mp4", f"{D}/mix.wav", f"{D}/final.mp4")
-sheet(f"{D}/final.mp4", f"{D}/sheet.jpg", 8); print("built", total)
+mix(f"{D}/vo.wav", music_lantern(total, 78), sfx_track(ev, total), total, f"{D}/mix.wav", f"{D}/tmp"); mux(f"{D}/cap.mp4", f"{D}/mix.wav", f"{D}/final2.mp4")
+sheet(f"{D}/final2.mp4", f"{D}/sheet.jpg", 8); print("built", total)
