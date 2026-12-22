@@ -3,6 +3,7 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-22 (15:40) | He Drank a Glass of Germs (H. pylori, 1984) | inked cast: Dr. Pim Quill (lanky, mop hair, round glasses, lab coat), Professor Gumbold (bald, white tufts, monocle) | inked animation |
 | 2026-12-22 (14:39) | He Put a Tube in His Own Heart (Forssmann) | inked cast: Werner Forssmann, Professor Brumm | inked animation |
 | 2026-12-22 (10:40 remake) | What if you never slept (Randy Gardner) | robot | wave, shrug, think |
 | 2026-12-22 (10:40, first cut) | What if you never slept | clay man (teal, old default) | talk only |
