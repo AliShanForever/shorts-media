@@ -1,4 +1,5 @@
 # Dil Ki Dhun song ledger (newest first)
+BUILD RULES (read every run): (1) song_vo.wav is 24 kHz and assemble.mix() reads it as 48 kHz, so it MUST be resampled (ffmpeg -ar 48000) before mix(); build_round.py / build_kinare.py / build_lori.py now do this. Without it the voice plays at DOUBLE speed and drifts out of sync with the captions (this happened to every song before 2026-12-22 remake). (2) Before the full render, make a 4-second test clip (first lyric line, voice + music + captions) and check numerically that the voice in tmp/vo.wav is voiced between each sents t0..t1 of song_vo.json; only then build the rest.
 Voice formats (rotate, never the same twice in a row): duet (nazm_duet_clean.py) | solo female (nazm_solo_clean.py, hf_beta) | solo male (nazm_solo_clean.py, hm_omega/hm_psi). History: every song up to 2026-12-22 10:40 was a duet; 2026-12-22 remake "Neend Aa Ja" = solo female lori (hf_beta, A minor).
 Each run adds its song here so titles, hooks and story worlds don't repeat.
 

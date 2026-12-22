@@ -19,5 +19,5 @@ blur_whips(f"{D}/cat.mp4", cuts, f"{D}/whip.mp4", 7, .16)
 items = [(s["t0"] - .1, s["t1"] + .5, urdu_img(s["urdu"], s["roman"]), False) for s in vo["sents"]]
 burn(f"{D}/whip.mp4", items, f"{D}/cap0.mp4", 1380)
 t = urdu_img("ایک کشتی، دو کنارے", "Ek Kashti, Do Kinare"); burn(f"{D}/cap0.mp4", [(total - 2.7, total, t, False)], f"{D}/cap.mp4", 880)
-mus, _ = sf.read(f"{D}/music.wav"); mix(f"{D}/song_vo.wav", mus.astype(np.float32), np.zeros(int(total * SR)), total, f"{D}/mix.wav", f"{D}/tmp")
+mus, _ = sf.read(f"{D}/music.wav"); subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"{D}/song_vo.wav","-ar","48000",f"{D}/song_vo48.wav"],check=True); mix(f"{D}/song_vo48.wav", mus.astype(np.float32), np.zeros(int(total * SR)), total, f"{D}/mix.wav", f"{D}/tmp")
 mux(f"{D}/cap.mp4", f"{D}/mix.wav", f"{D}/final.mp4"); sheet(f"{D}/final.mp4", f"{D}/sheet.jpg", 8); print("built", round(sum(ds), 1))
