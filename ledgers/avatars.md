@@ -1,0 +1,9 @@
+# Lantern Tales avatar ledger (newest first)
+Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW animations. Pick a kind NOT in the last 3 rows. Library: tools/alt/lantern_avatars.js (Avatar kinds girl, robot, astro, cat, granny, kid, chef; Gesture wave/think/shrug/dance/jump/point). Add new kinds to the file when needed.
+
+| Date | Topic | Avatar | Gestures |
+| --- | --- | --- | --- |
+| 2026-12-22 (10:40 remake) | What if you never slept (Randy Gardner) | robot | wave, shrug, think |
+| 2026-12-22 (10:40, first cut) | What if you never slept | clay man (teal, old default) | talk only |
+| 2026-12-22 (00:24) | Why do you get hiccups | clay man (old default) | talk only |
+| 2026-12-21 | Knuckles | clay man (old default) | talk only |
