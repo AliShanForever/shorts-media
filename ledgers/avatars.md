@@ -3,6 +3,7 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-22 (14:39) | He Put a Tube in His Own Heart (Forssmann) | inked cast: Werner Forssmann, Professor Brumm | inked animation |
 | 2026-12-22 (10:40 remake) | What if you never slept (Randy Gardner) | robot | wave, shrug, think |
 | 2026-12-22 (10:40, first cut) | What if you never slept | clay man (teal, old default) | talk only |
 | 2026-12-22 (00:24) | Why do you get hiccups | clay man (old default) | talk only |
