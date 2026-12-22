@@ -5,6 +5,9 @@ Each run adds its song here so titles, hooks and story worlds don't repeat.
 
 | Date | Title | Mood | Key / BPM | World | Hook |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 (20:00 solo female) | Maa Ki Rasoi (ماں کی رسوئی) | Warm nostalgic solo female nazm | D minor / 66 | Dawn kitchen, chulha, mother and daughter returning from the city | "Maa ki roti, maa ki dua" | Voice: solo female dkd1_f = hf_alpha .6 + af_heart .4 |
+| 2026-12-22 (20:00 solo male) | Raah Dekhta Hai Diya (راہ دیکھتا ہے دیا) | Sufi longing solo male nazm | A minor / 64 | Lighthouse keeper waiting for his son's boat | "Diya jale, tu aa ja" | Voice: solo male dkd2_m = hm_omega .6 + am_onyx .4 |
+| 2026-12-22 (20:00 duet) | Ek Cycle, Do Dost (ایک سائیکل، دو دوست) | Happy friendship duet nazm | D minor / 72 | Two kids on a bicycle through mustard fields to school | "Ek cycle, do dost" | Voice: duet dkd3_m = hm_psi .6 + bm_george .4, dkd3_f = hf_beta .6 + af_aoede .4 |
 | 2026-12-22 (15:40) | Sardi Ki Chai (سردی کی چائے) | Warm happy duet nazm | A minor / 77 | Winter dawn rooftop, kettle, one cup, shared shawl, sparrows, sunrise | "Chai garam, dil naram" | Voice: duet hm_psi + hf_alpha, A minor |
 | 2026-12-22 (solo male) | Tera Darwaza (تیرا دروازہ) | Sufi-style friendship/longing, solo male recitation | D minor / 73 | Night road to an old friend's mud-house door, lantern, dawn chai | "Tera darwaza, mera ghar" | Voice: solo male hm_omega, D minor |
 | 2026-12-22 (remake) | Neend Aa Ja (نیند آ جا) | Lullaby, solo female | A minor / 77 | Night courtyard, mother, baby, diya, moon | "Neend aa ja, neend aa ja" |

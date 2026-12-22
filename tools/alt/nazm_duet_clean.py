@@ -6,7 +6,7 @@ import soundfile as sf, numpy as np, json, sys, os
 from kokoro_onnx import Kokoro
 spec = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 kd = os.environ.get("KOKORO_DIR", os.path.expanduser("~/.cache/story-shorts")); k = Kokoro(f"{kd}/kokoro.onnx", f"{kd}/voices.bin")
-V = ["hm_psi", "hf_alpha"]; SR = 24000; sp = spec.get("speed", .85); L = spec["lines"]; clips = []
+V = spec.get("voices", ["hm_psi", "hf_alpha"]); SR = 24000; sp = spec.get("speed", .85); L = spec["lines"]; clips = []
 for i, ln in enumerate(L):
     a, _ = k.create(ln["hi"], voice=V[i % 2], speed=sp, lang="hi"); a = a.astype(np.float32)
     env = np.abs(a) > .01; i0 = np.argmax(env); i1 = len(a) - np.argmax(env[::-1]); clips.append(a[max(0, i0 - 240):i1 + 600])
