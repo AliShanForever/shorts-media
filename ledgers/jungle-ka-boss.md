@@ -3,6 +3,7 @@ Each run adds its episode here so formats, rivals, locations and twists don't re
 
 | Date | Title | Format | Location | Cast | Twist |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 (10:40) | Jungle School — Gilli Topper, Master Fail | Respect/funny (izzat over paisa) | Village school "Jungle School" | Sheru (white suit), Gidh Master (vulture principal), Gilli (squirrel girl) | Master throws Gilli out for 5000 fees; Sheru gives a pop quiz ("sabse badi daulat?"), Master says paisa, Gilli says izzat; Gilli topper with scholarship, Master fails and sits at the last bench in a dunce cap, fees free |
 | 2026-12-21 (20:40) | Jungle Junction — Ticket Ka Jurmana 5000 | Respect/funny (law for all) | Railway station "Jungle Junction" | Sheru (white suit), Bhalu (bear TTE), Gilli (squirrel girl) | Bhalu fines Gilli 5000; Sheru asks for the TTE's own ticket and Bhalu has none, so he pays the 5000 to Gilli |
 | 2026-12-21 (manual 17:30) | Highway Dhaba — Chai Ke 5000 | Funny/respect | Highway dhaba | Sheru (white suit), Lomdi Babu (fox-rabbit chai-wala), Gilli (squirrel girl), villagers | Lomdi charges 5000 per chai; Sheru buys the dhaba at the same rate (5 lakh) for Gilli's dadi, Lomdi becomes the free-chai waiter |
 | 2026-12-21 (extra) | Gaon Ka Kuan — Paani Muft | Village/kahani (respect) | Village well | Sheru (white suit), Magar Seth (crocodile moneylender), Gilli (squirrel girl), villagers | Deed shows the well was dug by Sheru's Dadaji; water becomes free, first matka to the child |
