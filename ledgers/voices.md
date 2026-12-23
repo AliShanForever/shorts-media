@@ -3,6 +3,16 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Galat Number | narrator | toon_n = hf_beta .6, af_sarah .4 |
+| 2026-12-23 | Galat Number | Amma | toon_amma = hf_alpha .6, bf_lily .4 |
+| 2026-12-23 | Galat Number | Hamza | toon_hamza = hm_omega .6, am_michael .4 |
+| 2026-12-23 | Galat Number | Zoya | toon_zoya = hf_beta .55, af_nova .45 |
+| 2026-12-23 | Gullak Ka Chor | narrator | toon_n = hf_alpha .6, bf_emma .4 |
+| 2026-12-23 | Gullak Ka Chor | Kabir | toon_kabir = hf_beta .6, af_kore .4 |
+| 2026-12-23 | Gullak Ka Chor | Hina | toon_hina = hf_alpha .55, af_aoede .45 |
+| 2026-12-23 | Abbu Ki Raat Ki Class | narrator | toon_n = hf_beta .6, bf_isabella .25, af_bella .15 |
+| 2026-12-23 | Abbu Ki Raat Ki Class | Meher | toon_meher = hf_alpha .6, af_nova .4 |
+| 2026-12-23 | Abbu Ki Raat Ki Class | Abbu | toon_abbu = hm_psi .6, bm_george .4 |
 | 2026-12-23 | Rangeela Ka Raaz | narrator | jkb4_n = hf_beta .6, af_heart .4 |
 | 2026-12-23 | Rangeela Ka Raaz | Rangeela | jkb4_rang = hm_psi .6, am_eric .4 |
 | 2026-12-23 | Rangeela Ka Raaz | Dadi | jkb4_dadi = hf_alpha .65, bf_isabella .35 |
