@@ -10,7 +10,16 @@ Style approved by Ali on 2026-12-23 from three samples: `examples/sheru.js`, `ex
 5. `music.py`: `from synth import *`, one block per video, ending in `finish('NAME', tr, D, duck, music_gain)`. See `examples/music_examples.py`.
 6. `nohup bash go.sh NAME1 NAME2 NAME3 > go.log 2>&1 &` and poll. About 25 s of rendering per second of video. Then look at `NAME.check.jpg`.
 
-## Avatars (`avatars.js`)
+## The cast: 15 avatars that never run out (`cast.js`, picture in `cast.jpg`)
+Never choose by hand. `python3 pick_cast.py REPO BRAND COUNT "TITLE"` gives the next ones and records them in `ledgers/cast-used.json`. All 15 are used first; after that it returns remixes with new hair, clothes, colours, accessories and mood (`make('zara', 1)`, `make('zara', 2)`, no limit). Give a remix a new name in the story: to viewers it is a new person.
+
+- People: zara, bilal, dada, nani, sameer, noor, ustad, rania. Animals: gajju, mintu, bholu, laila, kuku, professor, dheeru.
+- `const c = make('zara', 0); S.sc.add(c.g)`. Fields: `g, hips, chest, head, A, L, E, br, hipY`; index 0 is screen left.
+- `c.ex('shocked')` sets the mood: happy, proud, sad, angry, shocked, sly, shy, sleepy, worried, laughing. Change it at every story beat.
+- `c.face(blink(t,[2,5]), lookX, lookY, env(D,t,'Z'))` EVERY frame: blink, eyes and lip-sync. `c.sway(t)` moves braids, ears and tails.
+- `c.A[i].pose(out, forward, bend, twist)`, `c.L[i].pose(swing, knee)`, `walk(c, phase, amount)`.
+
+## The first avatars (`avatars.js`)
 `sheru()`, `chick(colour)`, `hen()`, `girl()`, `yeti({cols,base,skin,seed})`. Two-legged ones return `g, hips, chest, head, A` (arms), `L` (legs), `E` (eyes), `hipY`; index 0 is screen left. `arm.pose(out, forward, bend, twist)`, `leg.pose(swing, knee)`, `eye.set(open, lookX, lookY)`, `walk(avatar, phase, amount)`, `mouth()` or `talk()` from `env(D, t, who)`. Radians, Y up, avatars face +Z.
 
 New avatar: write a function from the `lib.js` helpers (`ball, cap, lathe, tube, shell, fur, eye, hand, arm, leg`), render it with `lineup.js`, then add it here and to `avatars.js` in the repo. Original designs only: no known characters, brands or real people.

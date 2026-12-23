@@ -1,6 +1,7 @@
-import {THREE,stage,G,M,mat,at,PI} from './lib.js';import * as A from './avatars.js';
+// stills: node r.js lineup still 0..   t = page of avatars (6 a page), t+100 = remix 1, t+200 = remix 2, 900 = expressions
+import {THREE,stage,M,mat,PI,at} from './lib.js';import {make,CAST,EXPRESSIONS} from './cast.js';
 window.load=async()=>{};
-window.frame=t=>{const S=stage({sh:6});S.sc.background=new THREE.Color('#d9c7b0');const f=M(new THREE.PlaneGeometry(60,60),mat('#d9c7b0',1),null,null,[-PI/2,0,0]);S.sc.add(f);
-let c;if(t==0||t==4){c=A.sheru();const k=A.chick();at(k.g,1.1,0,.8);const h=A.hen();at(h.g,-1.5,0,.3);S.sc.add(k.g,h.g);c.shades(t?.0:0)}else if(t==1){c=A.yeti();c.mouth(.7)}else if(t==2){c=A.girl();c.cloth(1);c.mouth(0)}else{c=A.girl();c.cloth(1);c.mouth(0);c.E.forEach(e=>e.set(.86));c.g.rotation.y=-.35}
-S.sc.add(c.g);if(t==2)(c.g.rotation.y=.4,c.E.forEach(e=>e.set(.86)));c.A[1].pose(.5,.3,1.2,.5);
-t==0?S.shot([0,1.9,9.6],[0,1.75,0]):t==4?S.shot([.6,3,3.6],[0,2.9,0]):t==1?S.shot([.6,1.6,6.6],[0,1.25,0]):t==2?S.shot([0,1.7,7.4],[0,1.45,0]):S.shot([.35,2.62,2.5],[0,2.52,0]);return S.out()};
+window.frame=t=>{const S=stage({sh:5});S.sc.background=new THREE.Color('#e9dcc8');S.sc.add(M(new THREE.PlaneGeometry(60,60),mat('#e9dcc8',1),null,null,[-PI/2,0,0]));
+ const n=Object.keys(CAST),x=[];let L;if(t>=900)L=EXPRESSIONS.slice((t-900)*5,(t-900)*5+5).map((e,i)=>{const c=make(['rania','kuku','bilal','laila','zara'][(i+(t-900)*2)%5]);c.ex(e);c.face();return[c,e]});else{const r=Math.floor(t/100);L=n.slice((t%100)*5,(t%100)*5+5).map(k=>[make(k,r),k+(r?' '+r:'')])}
+ L.forEach(([c,k],i)=>{const X=i<3?(i-1)*1.55:(i-3.5)*1.8,Z=i<3?0:-.0,Y=i<3?0:3.95;c.g.position.set(X,Y,Z);if(t>=900)c.g.scale.setScalar(1);c.g.rotation.y=-X*.12;c.A[1].pose(.5,.4,1.5,.7);c.A[0].pose(.18,.05,.3);c.sway(0);S.sc.add(c.g);if(Y)S.sc.add(M(new THREE.BoxGeometry(1.4,.06,1),mat('#cdb898',1),[X,Y-.03,0]))});
+ S.shot([0,4.0,16.2],[0,3.75,0],31);return S.out(x=>{x.font='34px Lilita';x.textAlign='center';x.fillStyle='#3a2340';L.forEach(([c,k])=>{const p=new THREE.Vector3(c.g.position.x,c.g.position.y-.17,.55).project(S.cam);x.fillText(k,(p.x+1)*540,(1-p.y)*960+14)})})};
