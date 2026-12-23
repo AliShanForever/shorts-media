@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-23 (21:40 extra) | Why do you see stars when you rub your eyes? (AVATAR KIT) | Bilal (young man, remix), Rania (scientist, remix) | eye rub, stars orbiting head, giant eye pressed by a finger, signal path to a brain |
+| 2026-12-23 (21:40 extra) | Why does your stomach growl? (AVATAR KIT) | Zara (schoolgirl, remix), Dheeru (tortoise, remix) | tummy hold, shush, giant squeezing pipe with food, liquid, gas |
+| 2026-12-23 (21:40 extra) | Why does the sky turn red at sunset? (AVATAR KIT) | Dada (grandfather, remix), Noor (woman, remix) | pointing at the sun, shading eyes; colour balls crossing a thick air slab |
 | 2026-12-23 (20:30) | Why does the Moon follow you when you walk? (AVATAR KIT) | Dada (grandfather, original), Dheeru (tortoise, original) | scrolling parallax road, dashed string to the Moon |
 | 2026-12-23 (20:30) | Why does ice cream give you brain freeze? (AVATAR KIT) | Professor (owl, original), Zara (schoolgirl, original) | pipe squeeze, alarm bell, nerve spark |
 | 2026-12-23 (20:30) | Why do your fingers go wrinkly in water? (AVATAR KIT) | Rania (scientist, original), Sameer (cap boy, original) | giant finger with vessels and grooves, tyre treads |

@@ -3,6 +3,17 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Eye stars | narrator | lan6_narrator = af_heart .55, af_aoede .45 |
+| 2026-12-23 | Stomach growl | narrator | lan5_narrator = am_fenrir .5, am_michael .5 |
+| 2026-12-23 | Sunset red | narrator | lan4_narrator = af_heart .55, bf_lily .45 |
+| 2026-12-23 | Patang Ka Pench | narrator | jkb6_narrator = hf_alpha .6, af_sarah .4 |
+| 2026-12-23 | Patang Ka Pench | Gajju | jkb6_gajju = hm_psi .6, im_nicola .4 |
+| 2026-12-23 | Patang Ka Pench | Kuku | jkb6_kuku = hf_beta .6, bf_isabella .4 |
+| 2026-12-23 | Trophy Ka Sach | narrator | jkb5_narrator = hf_beta .6, bf_emma .4 |
+| 2026-12-23 | Trophy Ka Sach | Pandit | jkb5_pandit = hm_psi .6, am_onyx .4 |
+| 2026-12-23 | Hichki Ka Bhoot | narrator | jkb4_narrator = hf_alpha .6, bf_isabella .4 |
+| 2026-12-23 | Hichki Ka Bhoot | Chanchal | jkb4_chanchal = hf_beta .6, bf_lily .4 |
+| 2026-12-23 | Hichki Ka Bhoot | Gabbu | jkb4_gabbu = hm_psi .55, pm_alex .45 |
 | 2026-12-23 | Toota Taara | male | dkd3_male = hm_psi .6, am_michael .4 |
 | 2026-12-23 | Toota Taara | female | dkd3_female = hf_beta .6, af_bella .4 |
 | 2026-12-23 | Sweater Ki Dua | reciter female | dkd2_reciter = hf_alpha .6, af_bella .4 |
