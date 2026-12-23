@@ -3,6 +3,16 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Galat Number EN | narrator | toon_n = af_heart .55, bf_emma .45 |
+| 2026-12-23 | Galat Number EN | Amma | toon_amma = bf_isabella .6, af_kore .4 |
+| 2026-12-23 | Galat Number EN | Hamza | toon_hamza = am_michael .6, am_puck .4 |
+| 2026-12-23 | Galat Number EN | Zoya | toon_zoya = af_nova .5, af_aoede .5 |
+| 2026-12-23 | Gullak Ka Chor EN | narrator | toon_n = bm_george .5, am_michael .5 |
+| 2026-12-23 | Gullak Ka Chor EN | Kabir | toon_kabir = af_kore .55, af_sarah .45 |
+| 2026-12-23 | Gullak Ka Chor EN | Hina | toon_hina = af_bella .5, af_nova .5 |
+| 2026-12-23 | Abbu Ki Raat Ki Class EN | narrator | toon_n = af_heart .6, af_sarah .4 |
+| 2026-12-23 | Abbu Ki Raat Ki Class EN | Meher | toon_meher = af_aoede .55, bf_lily .45 |
+| 2026-12-23 | Abbu Ki Raat Ki Class EN | Abbu | toon_abbu = bm_fable .5, am_fenrir .5 |
 | 2026-12-23 | Galat Number | narrator | toon_n = hf_beta .6, af_sarah .4 |
 | 2026-12-23 | Galat Number | Amma | toon_amma = hf_alpha .6, bf_lily .4 |
 | 2026-12-23 | Galat Number | Hamza | toon_hamza = hm_omega .6, am_michael .4 |

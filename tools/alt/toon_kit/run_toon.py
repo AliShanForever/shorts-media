@@ -1,4 +1,5 @@
 """usage: python3 run_toon.py story.py workdir [vo|stills|all]     vo = voices+timing only, stills = contact sheet workdir/stills.jpg (2 per shot), all = full video workdir/final.mp4
+TOON_LANG=en python3 run_toon.py ... makes the translated version from the story's TR['en'] (use another WORKDIR).
 See README.md for the story file format."""
 import sys, os, json, subprocess, importlib.util, math, functools
 K = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [K, os.path.dirname(K)]
@@ -7,14 +8,22 @@ import toon; from toon import C, ease, cl
 import assemble as A, sfx as X
 cv2.setNumThreads(1); FPS = 30; W, H = 1080, 1920; SR = 48000
 KD = os.environ.setdefault('KOKORO_DIR', os.path.expanduser('~/.cache/story-shorts'))
-def load(p): sp = importlib.util.spec_from_file_location('story', p); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
+LANG = os.environ.get('TOON_LANG', 'hi'); KOK = dict(hi='hi', en='en-us', es='es', fr='fr-fr', it='it', pt='pt-br')
+def load(p):
+    sp = importlib.util.spec_from_file_location('story', p); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
+    if LANG != 'hi':
+        R = m.TR[LANG]; L = R['lines']
+        if len(L) != len(m.LINES): sys.exit(f"TR['{LANG}'] needs {len(m.LINES)} lines (one per LINES row), has {len(L)}")
+        m.VOICES = R['voices']; m.LINES = [(w, x, x, g) for (w, _, _, g), x in zip(m.LINES, L)]; toon.TEXT.update(R.get('text', {}))
+    return m
 def voices(M, wd):
     key = json.dumps([M.VOICES, M.LINES], ensure_ascii=False)
     if os.path.exists(f'{wd}/vo.json') and os.path.exists(f'{wd}/vo.key') and open(f'{wd}/vo.key').read() == key: return
     subprocess.run([sys.executable, f'{K}/../voice_mix.py']+[f'toon_{w}={r}' for w, (r, sp) in M.VOICES.items()], check=True)
-    L = [dict(who=w, v=f'toon_{w}', sp=M.VOICES[w][1], lang='hi', tts=hi, cap=ro, gap=gap) for w, hi, ro, gap in M.LINES]
+    L = [dict(who=w, v=f'toon_{w}', sp=M.VOICES[w][1], lang=KOK[LANG], tts=hi, cap=ro, gap=gap) for w, hi, ro, gap in M.LINES]
     json.dump(dict(lead=.35, tail=getattr(M, 'TAIL', 2.2), lines=L), open(f'{wd}/spec.json', 'w'), ensure_ascii=False)
     r = subprocess.run([sys.executable, f'{K}/../../vo.py', f'{wd}/spec.json', wd], capture_output=True, text=True); r.returncode and sys.exit(r.stderr[-1500:]); print(r.stdout)
+    if LANG == 'en': subprocess.run([sys.executable, f'{K}/../align_words.py', f'{wd}/vo.wav', f'{wd}/vo.json'], check=False)  # measured word times
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{wd}/vo.wav', '-ar', '48000', f'{wd}/vo48.wav'], check=True); open(f'{wd}/vo.key', 'w').write(key)
 # ---------- lighting (multiplied over the frame, so dark = cold night, >1 = glow) ----------
 MOOD = dict(  # ambient rgb, light rgb, light centre, radius, vignette

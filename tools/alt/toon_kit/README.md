@@ -34,3 +34,9 @@ Used so far: failed result hidden in a box (Zain), wrong number every night (Ham
 
 ## Check before posting
 stills.jpg: no arm across a face, no doubled arms, no prop hidden by hands, nothing over the face, captions clear of faces. Then sheet.jpg of the final.
+
+## Translation (same story, second language)
+Every story file also has TR = dict(en=dict(voices={same keys as VOICES: (English blend, speed)}, text={'on-screen Hinglish writing': 'English'}, lines=[one English line per LINES row, same order])).
+`TOON_LANG=en python3 run_toon.py story.py WORKDIR_EN all` redraws it with English voices, lip sync, measured caption times and translated on-screen writing. Shots follow the lines, so nothing else changes.
+Write natural English of about the same length, not word for word; keep names. Other languages the voice model speaks: es, fr, it, pt (add TR['es'] and so on; no Urdu/Hindi needed, that is the original).
+Who gets what: the Hindi/Urdu original goes to Jungle Ka Boss (Instagram only), the English version to Lantern Tales.

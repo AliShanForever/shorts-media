@@ -40,8 +40,9 @@ def shaded(g, path, c, shade=.72, sx=.35, x0=-150, x1=150, lw=7):
     """fill, cel-shadow on the right side, outline. path = function that adds the path"""
     path(g); fill(g, c); g.save(); path(g); g.clip(); xs = lerp(x0, x1, 1-sx)
     smooth(g, [(xs, -2000), (xs-18, 0), (xs+10, 400), (xs-10, 2500), (3000, 2500), (3000, -2000)], True, .3); fill(g, (.10, .04, .16), 1-shade); g.restore(); path(g); ink(g, None, lw)
+TEXT = {}  # on-screen writing translated by run_toon.py from the story's TR[lang]['text']
 def text(g, s, x, y, size, c=INK, font='Kalam', bold=True, center=True, rot=0, a=1.):
-    g.save(); g.translate(x, y); g.rotate(rot); g.select_font_face(font, C.FONT_SLANT_NORMAL, C.FONT_WEIGHT_BOLD if bold else C.FONT_WEIGHT_NORMAL); g.set_font_size(size)
+    s = TEXT.get(s, s); g.save(); g.translate(x, y); g.rotate(rot); g.select_font_face(font, C.FONT_SLANT_NORMAL, C.FONT_WEIGHT_BOLD if bold else C.FONT_WEIGHT_NORMAL); g.set_font_size(size)
     w = g.text_extents(s)[4]; g.move_to(-w/2 if center else 0, 0); g.set_source_rgba(*hx(c), a); g.show_text(s); g.restore(); return w
 def glow(g, x, y, r, c, a=.6):
     p = C.RadialGradient(x, y, 0, x, y, r); p.add_color_stop_rgba(0, *hx(c), a); p.add_color_stop_rgba(1, *hx(c), 0); g.set_source(p); ell(g, x, y, r, r); g.fill()

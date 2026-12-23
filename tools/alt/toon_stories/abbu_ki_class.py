@@ -14,6 +14,11 @@ LINES = [
  ('abbu', 'पेन देना, बेटा।', 'Pen dena, beta.', .5),
  ('n', 'और पहली बार, उन्होंने अपना नाम लिखा।', 'Aur pehli baar, unhone apna naam likha.', .7),
  ('meher', 'अब्बू, आप पास हो गए!', 'Abbu, aap pass ho gaye!', .9)]
+TR = dict(en=dict(voices=dict(n=('af_heart:0.6,af_sarah:0.4', .9), meher=('af_aoede:0.55,bf_lily:0.45', .93), abbu=('bm_fable:0.5,am_fenrir:0.5', .88)),
+ text={'Raat Ki Class': 'Night School', 'Meri Copy': 'My Notebook', 'Naam: Yusuf': 'Name: Yusuf', 'Naam: Meher': 'Name: Meher', 'Walid ke dastakhat': 'Father\'s signature'}, lines=[
+ 'Every night at ten, Meher\'s father slipped out of the house.', 'Papa, where are you going?', 'Just a little work, my dear.', 'But his bag had no tools in it. Only a notebook.', 'One night, Meher followed him.',
+ 'There, on a tiny chair made for children, her father was learning to write.', 'This was the first word I had to learn. Meher.', 'Because on every report card, he could only leave his thumbprint.',
+ 'This time, he did not ask for the ink.', 'Hand me a pen, dear.', 'And for the first time, he signed his own name.', 'Papa, you passed!']))
 TAIL = 2.6
 ME = Char('teen', 'f', hair='braid', hc='#2c1a20', outfit='kameez', c1='#3a8ac0', c2='#ffffff', c3='#ffe0ea', skin='#d99a68', seed=4, flower='#ff7a9a', iris='#6a3c18')
 AB = Char('adult', 'm', hair='short', hc='#2c2422', beard='mustache', outfit='shirt', c1='#8a9a5a', c2='#5a4a3a', skin='#bd8050', seed=8, grey=True, iris='#5a3414')

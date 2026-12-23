@@ -15,6 +15,10 @@ LINES = [
  ('zoya', 'वो कहती थीं, आवाज़ अलग है, पर फ़िक्र वही है।', 'Woh kehti thi, awaaz alag hai, par fikr wahi hai.', .6),
  ('n', 'अगली रात नौ बजे, फ़ोन नहीं बजा। दरवाज़ा खुला।', 'Agli raat nau baje, phone nahi baja. Darwaza khula.', .4),
  ('hamza', 'अम्मा, खाना खा लिया?', 'Amma, khana kha liya?', 1.0)]
+TR = dict(en=dict(voices=dict(n=('af_heart:0.55,bf_emma:0.45', .9), amma=('bf_isabella:0.6,af_kore:0.4', .82), hamza=('am_michael:0.6,am_puck:0.4', .9), zoya=('af_nova:0.5,af_aoede:0.5', .95)), text={}, lines=[
+ 'Every night at nine, Hamza got a call from a wrong number.', 'Son, have you eaten?', 'The first night, he hung up.', 'The second night, he didn\'t know why, but he said,', 'Yes, Amma. I have eaten.',
+ 'And it became a habit.', 'Then one night, nine o\'clock came. The phone didn\'t ring.', 'So Hamza called back. A little girl answered.', 'Grandma is in the hospital.', 'She knew you were not her son.',
+ 'She said, the voice is different, but the care is the same.', 'The next night at nine, no phone rang. A door opened.', 'Amma, have you eaten?']))
 TAIL = 2.6
 B = Char('adult', 'm', hair='side', hc='#241a22', beard='stubble', outfit='hoodie', c1='#c8643a', c2='#fff2dc', skin='#e2a878', seed=3)
 AM = Char('elder', 'f', hair='bun', hc='#d8d2d6', cover='#e9dfd0', outfit='kameez', c1='#5a8a7a', c3='#e9dfd0', grey='white', skin='#e8b48a', seed=5)

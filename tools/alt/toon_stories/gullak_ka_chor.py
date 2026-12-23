@@ -13,6 +13,10 @@ LINES = [
  ('hina', 'भैया, आप जल्दी बैट ले लो। फिर मुझे भी खिलाना।', 'Bhaiya, aap jaldi bat le lo. Phir mujhe bhi khilana.', .7),
  ('n', 'अगले हफ़्ते बैट आ गया। और पहली बारी?', 'Agle hafte bat aa gaya. Aur pehli baari?', .3),
  ('kabir', 'चोर की!', 'Chor ki!', .9)]
+TR = dict(en=dict(voices=dict(n=('bm_george:0.5,am_michael:0.5', .9), kabir=('af_kore:0.55,af_sarah:0.45', .95), hina=('af_bella:0.5,af_nova:0.5', .93)), text={}, lines=[
+ 'A thief was breaking into Kabir\'s money pot.', 'But this was a strange thief. The money kept growing.', 'Yesterday it was one twenty! Today, one thirty?', 'Kabir was saving up for a cricket bat.',
+ 'That night, he hid under his blanket and stayed awake.', 'At midnight, on tiptoe, the thief came in.', 'Hina? You?', 'In his little sister\'s hand was her own ice cream money.',
+ 'Buy your bat soon, brother. Then let me play too.', 'A week later, the bat arrived. And who got the first turn?', 'The thief!']))
 TAIL = 2.4
 SA = Char('kid', 'm', hair='curly', hc='#3a2418', outfit='tshirt', c1='#e8b83a', c2='#3a6ad8', skin='#d99a66', seed=2, iris='#5a3a1c')
 HI = Char('kid', 'f', hair='long', hc='#4a2c22', outfit='frock', c1='#ff8aa0', c2='#ffffff', c3='#fff0c8', skin='#e4a874', seed=6, flower='#ffffff', iris='#6a4a1c')
