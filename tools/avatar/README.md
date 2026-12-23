@@ -10,10 +10,14 @@ Style approved by Ali on 2026-12-23 from three samples: `examples/sheru.js`, `ex
 5. `music.py`: `from synth import *`, one block per video, ending in `finish('NAME', tr, D, duck, music_gain)`. See `examples/music_examples.py`.
 6. `nohup bash go.sh NAME1 NAME2 NAME3 > go.log 2>&1 &` and poll. About 25 s of rendering per second of video. Then look at `NAME.check.jpg`.
 
-## The cast: 15 avatars that never run out (`cast.js`, picture in `cast.jpg`)
-Never choose by hand. `python3 pick_cast.py REPO BRAND COUNT "TITLE"` gives the next ones and records them in `ledgers/cast-used.json`. All 15 are used first; after that it returns remixes with new hair, clothes, colours, accessories and mood (`make('zara', 1)`, `make('zara', 2)`, no limit). Give a remix a new name in the story: to viewers it is a new person.
+## The cast: 145 avatars that never run out (`cast100.js`, pictures in `cast.jpg` and `cast100.jpg`)
+Import from `./cast100.js`: it holds the first 15 and the 130 added on 2026-12-23 (58 people, 45 animals, 12 wonders such as robots, a jinn and a dragon, plus 10 funny, 10 danger and 10 cute). `roster.json` lists every id with its character and voice type.
 
-- People: zara, bilal, dada, nani, sameer, noor, ustad, rania. Animals: gajju, mintu, bholu, laila, kuku, professor, dheeru.
+Never choose by hand. `python3 pick_cast.py REPO BRAND COUNT "TITLE"` gives the next ones and records them in `ledgers/cast-used.json`. Add `--want funny`, `--want danger` or `--want cute` when the story needs a comic, a villain or a baby; use each kind at least once per brand per run where it fits. All originals are used first; after that it returns remixes with new hair, clothes, colours, accessories and mood (`make('zara', 1)`, no limit). Give a remix a new name: to viewers it is a new person.
+
+- Danger avatars are story villains: angry faces, big entrances, funny defeats. No weapons, blood or real harm.
+- Wonders of the kinds ghost, jinn, snowman, cloud, star, lantern, moon and blob have no legs: move them with `c.g.position` and `c.sway(t)`, never with `walk()`.
+- Some avatars rest in their own mood (villains angry, clowns laughing); `c.ex('happy')` changes it.
 - `const c = make('zara', 0); S.sc.add(c.g)`. Fields: `g, hips, chest, head, A, L, E, br, hipY`; index 0 is screen left.
 - `c.ex('shocked')` sets the mood: happy, proud, sad, angry, shocked, sly, shy, sleepy, worried, laughing. Change it at every story beat.
 - `c.face(blink(t,[2,5]), lookX, lookY, env(D,t,'Z'))` EVERY frame: blink, eyes and lip-sync. `c.sway(t)` moves braids, ears and tails.
