@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-23 (20:30) | Why does the Moon follow you when you walk? (AVATAR KIT) | Dada (grandfather, original), Dheeru (tortoise, original) | scrolling parallax road, dashed string to the Moon |
+| 2026-12-23 (20:30) | Why does ice cream give you brain freeze? (AVATAR KIT) | Professor (owl, original), Zara (schoolgirl, original) | pipe squeeze, alarm bell, nerve spark |
+| 2026-12-23 (20:30) | Why do your fingers go wrinkly in water? (AVATAR KIT) | Rania (scientist, original), Sameer (cap boy, original) | giant finger with vessels and grooves, tyre treads |
 | 2026-12-23 (19:30) | Why can't you tickle yourself? (AVATAR KIT) | fluffy teal yeti, pink yeti friend | self-tickle, shrug look, laugh, kick |
 | 2026-12-23 (18:15) | Galat Number (Style 3 anime) | Hamza (young man, orange hoodie, stubble), Amma (cream dupatta, green kameez), Zoya (girl, pigtails, purple frock) | phone, tiffin, head pat |
 | 2026-12-23 (18:15) | Gullak Ka Chor (Style 3 anime) | Kabir (curly hair, yellow tee), Hina (long hair, flower, pink frock) | coins, blanket hide, batting |

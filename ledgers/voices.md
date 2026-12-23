@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Moon follows you | narrator | lan3_narrator = af_heart .55, af_nova .45 |
+| 2026-12-23 | Brain freeze | narrator | lan2_narrator = am_michael .5, bm_fable .5 |
+| 2026-12-23 | Wrinkly fingers | narrator | lan1_narrator = af_heart .55, af_kore .45 |
 | 2026-12-23 | Toofani Raat | narrator | jkb3_narrator = hf_alpha .6, af_heart .4 |
 | 2026-12-23 | Toofani Raat | Kuku | jkb3_kuku = hf_beta .6, ff_siwis .4 |
 | 2026-12-23 | Shahad Ka Jaar | narrator | jkb2_narrator = hf_beta .6, af_aoede .4 |
