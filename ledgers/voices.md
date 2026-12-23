@@ -3,6 +3,13 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Toofani Raat | narrator | jkb3_narrator = hf_alpha .6, af_heart .4 |
+| 2026-12-23 | Toofani Raat | Kuku | jkb3_kuku = hf_beta .6, ff_siwis .4 |
+| 2026-12-23 | Shahad Ka Jaar | narrator | jkb2_narrator = hf_beta .6, af_aoede .4 |
+| 2026-12-23 | Shahad Ka Jaar | Laila | jkb2_laila = hf_alpha .65, ef_dora .35 |
+| 2026-12-23 | Shahad Ka Jaar | Bholu | jkb2_bholu = hm_psi .55, am_puck .45 |
+| 2026-12-23 | Seesaw Bojh | Thumak | jkb1_thumak = hm_psi .6, am_fenrir .4 |
+| 2026-12-23 | Seesaw Bojh | Tinku | jkb1_tinku = hf_beta .6, ef_dora .4 |
 | 2026-12-23 | Boss Raasta De | narrator | av_n = hf_alpha .6, ff_siwis .4 |
 | 2026-12-23 | Boss Raasta De | chick | av_chick = hf_beta .6, if_sara .4 |
 | 2026-12-23 | Jugnu | reciter female | av_f = hf_alpha .6, if_sara .4 |
