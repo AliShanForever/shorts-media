@@ -1,0 +1,24 @@
+# Avatar kit: 3D avatars drawn in code (three.js), rendered to 1080x1920 MP4
+
+Style approved by Ali on 2026-12-23 from three samples: `examples/sheru.js`, `examples/jugnu.js`, `examples/lantern.js`. Match their look: soft clay-like 3D, big round eyes, fur and mane tufts, simple rich sets, close-ups mixed with wides, a new shot every 2 to 4 seconds.
+
+## Steps
+1. `bash setup.sh WORK`, then work in WORK. Voices need Kokoro (story-shorts skill, `scripts/setup.sh`).
+2. `NAME.spec.json` for every video (format at the top of `voices.py`), then `python3 voices.py NAME1 NAME2 ...` in one call. It resamples to 48 kHz itself.
+3. `NAME.js`: copy the nearest example. It must set `window.load` and `window.frame(t)`, load `NAME.json`, and import from `./lib.js` and `./avatars.js`. The same `t` must always give the same picture. Hang shots, acting and sound on the times in `sents`.
+4. Stills: `npx esbuild NAME.js --bundle --minify --outfile=NAME.b.js --log-level=error && node r.js NAME still 1,3,5,8 && bash sheet.sh NAME 8 250`, then look at `sheet_NAME.jpg`.
+5. `music.py`: `from synth import *`, one block per video, ending in `finish('NAME', tr, D, duck, music_gain)`. See `examples/music_examples.py`.
+6. `nohup bash go.sh NAME1 NAME2 NAME3 > go.log 2>&1 &` and poll. About 25 s of rendering per second of video. Then look at `NAME.check.jpg`.
+
+## Avatars (`avatars.js`)
+`sheru()`, `chick(colour)`, `hen()`, `girl()`, `yeti({cols,base,skin,seed})`. Two-legged ones return `g, hips, chest, head, A` (arms), `L` (legs), `E` (eyes), `hipY`; index 0 is screen left. `arm.pose(out, forward, bend, twist)`, `leg.pose(swing, knee)`, `eye.set(open, lookX, lookY)`, `walk(avatar, phase, amount)`, `mouth()` or `talk()` from `env(D, t, who)`. Radians, Y up, avatars face +Z.
+
+New avatar: write a function from the `lib.js` helpers (`ball, cap, lathe, tube, shell, fur, eye, hand, arm, leg`), render it with `lineup.js`, then add it here and to `avatars.js` in the repo. Original designs only: no known characters, brands or real people.
+
+## Mistakes already fixed once
+- Eyes: `eye.set(1)` is wide open, below 0.6 looks sleepy or bored. `{happy:1}` closes them as a laughing arc.
+- Props held against fur or cloth disappear: place them in the scene at the hand's world position, in front of the body.
+- Hair below the chin reads as a beard: keep the `shell` pulled in there.
+- Do not put a prop or animal between the camera and the hero in the opening shot.
+- Hang the braid upright when the head tilts, and keep captions off faces and off bright glows.
+- 9:16 is narrow: at 8 units away with a 32 degree lens only about x -1.3 to 1.3 is visible.

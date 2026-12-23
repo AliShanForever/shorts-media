@@ -3,6 +3,7 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-23 (19:30) | Why can't you tickle yourself? (AVATAR KIT) | fluffy teal yeti, pink yeti friend | self-tickle, shrug look, laugh, kick |
 | 2026-12-23 (18:15) | Galat Number (Style 3 anime) | Hamza (young man, orange hoodie, stubble), Amma (cream dupatta, green kameez), Zoya (girl, pigtails, purple frock) | phone, tiffin, head pat |
 | 2026-12-23 (18:15) | Gullak Ka Chor (Style 3 anime) | Kabir (curly hair, yellow tee), Hina (long hair, flower, pink frock) | coins, blanket hide, batting |
 | 2026-12-23 (18:15) | Abbu Ki Raat Ki Class (Style 3 anime) | Meher (teen, braid, blue kameez), Abbu Yusuf (moustache, olive shirt) | bag, writing, signing |

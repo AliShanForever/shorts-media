@@ -3,6 +3,10 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Boss Raasta De | narrator | av_n = hf_alpha .6, ff_siwis .4 |
+| 2026-12-23 | Boss Raasta De | chick | av_chick = hf_beta .6, if_sara .4 |
+| 2026-12-23 | Jugnu | reciter female | av_f = hf_alpha .6, if_sara .4 |
+| 2026-12-23 | Tickle yourself | narrator | av_l = af_heart .6, af_bella .4 |
 | 2026-12-23 | Galat Number EN | narrator | toon_n = af_heart .55, bf_emma .45 |
 | 2026-12-23 | Galat Number EN | Amma | toon_amma = bf_isabella .6, af_kore .4 |
 | 2026-12-23 | Galat Number EN | Hamza | toon_hamza = am_michael .6, am_puck .4 |

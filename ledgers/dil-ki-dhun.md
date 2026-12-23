@@ -5,6 +5,7 @@ Each run adds its song here so titles, hooks and story worlds don't repeat.
 
 | Date | Title | Mood | Key / BPM | World | Hook |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 (19:30 solo female) | Jugnu (جگنو) | Hopeful letting-go nazm, solo female | A minor / 73 | Moonlit meadow, girl in red kurta frees a firefly, the night fills with them | "Mutthi mein ik jugnu tha" | Voice: solo female av_f = hf_alpha .6 + if_sara .4 (AVATAR KIT) |
 | 2026-12-23 (10:40 duet) | Ek Kitaab, Do Naam (ایک کتاب، دو نام) | Sweet romantic duet nazm | A minor / 71 | Rainy old bookshop, two strangers in yellow and red raincoats, names on first and last page | "Ek kitaab, do naam" | Voice: duet dkd6_m = hm_omega .6 + am_puck .4, dkd6_f = hf_beta .6 + bf_isabella .4 |
 | 2026-12-23 (10:40 solo male) | Mitti Ki Khushboo (مٹی کی خوشبو) | Sufi-style homecoming, solo male recitation | D minor / 63 | Dusk bus stop, well, neem tree, mud house; father returns to his small daughter | "Mitti ki khushboo, ghar bula raha hai" | Voice: solo male dkd5_m = hm_omega .6 + am_fenrir .4 |
 | 2026-12-23 (10:40 solo female) | Nani Ki Chaandni (نانی کی چاندنی) | Soft lori, solo female | A minor / 75 | Night rooftop charpai, Nani and granddaughter, moon, fairies, cat | "Chaand ki godh, Nani ki baat" | Voice: solo female dkd4_f = hf_beta .6 + af_bella .4 |
