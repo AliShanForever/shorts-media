@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-23 (10:40) | Why do onions make you cry? | chef (white hat, moustache) | wave, think, point, shrug, dance |
+| 2026-12-23 (10:40) | How Fleming found penicillin (Style 2 inked cartoon) | inked cast: Alexander Fleming (short, thin, bow tie, swept silver hair), Prudence Mopp (round charwoman, spotted headscarf), Prof. Gloom (bald, white tufts, monocle) | hand-drawn poses |
+| 2026-12-23 (10:40) | Why do astronauts grow taller in space? | astro (helmet) | wave, point, think, jump, shrug, dance |
 | 2026-12-22 (20:00) | What happens if you swallow gum? | kid | wave, point, shrug, jump, think, dance |
 | 2026-12-22 (20:00) | How John Snow stopped cholera (Style 2 inked cartoon) | inked cast: Dr. Snow, Alderman Bumble, Tuppence | hand-drawn poses |
 | 2026-12-22 (20:00) | Why do you get goosebumps? | cat | jump, shrug, wave, point |

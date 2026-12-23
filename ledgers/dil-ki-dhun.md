@@ -5,6 +5,9 @@ Each run adds its song here so titles, hooks and story worlds don't repeat.
 
 | Date | Title | Mood | Key / BPM | World | Hook |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 (10:40 duet) | Ek Kitaab, Do Naam (ایک کتاب، دو نام) | Sweet romantic duet nazm | A minor / 71 | Rainy old bookshop, two strangers in yellow and red raincoats, names on first and last page | "Ek kitaab, do naam" | Voice: duet dkd6_m = hm_omega .6 + am_puck .4, dkd6_f = hf_beta .6 + bf_isabella .4 |
+| 2026-12-23 (10:40 solo male) | Mitti Ki Khushboo (مٹی کی خوشبو) | Sufi-style homecoming, solo male recitation | D minor / 63 | Dusk bus stop, well, neem tree, mud house; father returns to his small daughter | "Mitti ki khushboo, ghar bula raha hai" | Voice: solo male dkd5_m = hm_omega .6 + am_fenrir .4 |
+| 2026-12-23 (10:40 solo female) | Nani Ki Chaandni (نانی کی چاندنی) | Soft lori, solo female | A minor / 75 | Night rooftop charpai, Nani and granddaughter, moon, fairies, cat | "Chaand ki godh, Nani ki baat" | Voice: solo female dkd4_f = hf_beta .6 + af_bella .4 |
 | 2026-12-22 (20:00 solo female) | Maa Ki Rasoi (ماں کی رسوئی) | Warm nostalgic solo female nazm | D minor / 66 | Dawn kitchen, chulha, mother and daughter returning from the city | "Maa ki roti, maa ki dua" | Voice: solo female dkd1_f = hf_alpha .6 + af_heart .4 |
 | 2026-12-22 (20:00 solo male) | Raah Dekhta Hai Diya (راہ دیکھتا ہے دیا) | Sufi longing solo male nazm | A minor / 64 | Lighthouse keeper waiting for his son's boat | "Diya jale, tu aa ja" | Voice: solo male dkd2_m = hm_omega .6 + am_onyx .4 |
 | 2026-12-22 (20:00 duet) | Ek Cycle, Do Dost (ایک سائیکل، دو دوست) | Happy friendship duet nazm | D minor / 72 | Two kids on a bicycle through mustard fields to school | "Ek cycle, do dost" | Voice: duet dkd3_m = hm_psi .6 + bm_george .4, dkd3_f = hf_beta .6 + af_aoede .4 |

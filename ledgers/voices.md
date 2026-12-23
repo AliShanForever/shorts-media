@@ -3,6 +3,22 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Rangeela Ka Raaz | narrator | jkb4_n = hf_beta .6, af_heart .4 |
+| 2026-12-23 | Rangeela Ka Raaz | Rangeela | jkb4_rang = hm_psi .6, am_eric .4 |
+| 2026-12-23 | Rangeela Ka Raaz | Dadi | jkb4_dadi = hf_alpha .65, bf_isabella .35 |
+| 2026-12-23 | Suar Singh Ka Chhakka | narrator | jkb5_n = hf_alpha .6, af_kore .4 |
+| 2026-12-23 | Suar Singh Ka Chhakka | Suar | jkb5_suar = hm_psi .6, am_echo .4 |
+| 2026-12-23 | Suar Singh Ka Chhakka | Lotu | jkb5_kid = hf_beta .6, bf_lily .4 |
+| 2026-12-23 | Pappu Ki Gend | narrator | jkb6_n = hf_beta .6, bf_emma .4 |
+| 2026-12-23 | Pappu Ki Gend | Kaka | jkb6_kaka = hm_psi .55, bm_lewis .45 |
+| 2026-12-23 | Pappu Ki Gend | Pappu | jkb6_kid = hf_alpha .6, af_nova .4 |
+| 2026-12-23 | Astronauts taller | narrator | lan4_n = am_fenrir .5, bm_george .5 |
+| 2026-12-23 | Fleming penicillin | narrator | lan5_n = af_heart .55, af_aoede .45 |
+| 2026-12-23 | Onions cry | narrator | lan6_n = am_puck .5, bm_fable .5 |
+| 2026-12-23 | Nani Ki Chaandni | singer female | dkd4_f = hf_beta .6, af_bella .4 |
+| 2026-12-23 | Mitti Ki Khushboo | singer male | dkd5_m = hm_omega .6, am_fenrir .4 |
+| 2026-12-23 | Ek Kitaab, Do Naam | male | dkd6_m = hm_omega .6, am_puck .4 |
+| 2026-12-23 | Ek Kitaab, Do Naam | female | dkd6_f = hf_beta .6, bf_isabella .4 |
 | 2026-12-22 | Bhoot Ka Show | narrator | jkb1_n = hf_alpha .6, af_bella .4 |
 | 2026-12-22 | Bhoot Ka Show | rival Gainda | jkb1_rival = hm_psi .6, am_onyx .4 |
 | 2026-12-22 | Bhoot Ka Show | kid Kallu | jkb1_kid = hf_beta .6, af_sarah .4 |
