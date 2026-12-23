@@ -3,6 +3,10 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-23 | Aam Ka Darakht | male | dkd6_male = hm_psi .6, am_echo .4 |
+| 2026-12-23 | Aam Ka Darakht | female | dkd6_female = hf_beta .55, af_kore .45 |
+| 2026-12-23 | Purana Radio | reciter male | dkd5_reciter = hm_omega .6, am_fenrir .4 |
+| 2026-12-23 | Eid Ka Chaand | reciter female | dkd4_reciter = hf_alpha .6, af_kore .4 |
 | 2026-12-23 | Eye stars | narrator | lan6_narrator = af_heart .55, af_aoede .45 |
 | 2026-12-23 | Stomach growl | narrator | lan5_narrator = am_fenrir .5, am_michael .5 |
 | 2026-12-23 | Sunset red | narrator | lan4_narrator = af_heart .55, bf_lily .45 |
