@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-24 | One Candle | narrator | slk5 = af_heart .6, af_kore .4 |
+| 2026-12-24 | The Last $5,000 | narrator | slk4 = bm_george .55, am_onyx .45 |
+| 2026-12-24 | You Need One More Return | narrator | slk3 = bm_fable .55, am_puck .45 |
 | 2026-12-24 | Rainbow Wali Chai | female | dkd3_f = hf_alpha .6, ff_siwis .4 |
 | 2026-12-24 | Rainbow Wali Chai | male | dkd3_m = hm_omega .6, bm_fable .4 |
 | 2026-12-24 | Pahaad Ka Intezaar | reciter male | dkd2_m = hm_omega .6, am_michael .4 |
