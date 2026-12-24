@@ -3,6 +3,15 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-24 | Baarish Ki Chhatri | Chhotu | jkb3_chhotu = hf_beta .6, af_sarah .4 |
+| 2026-12-24 | Baarish Ki Chhatri | Dahaad | jkb3_dahaad = hm_psi .6, bm_george .4 |
+| 2026-12-24 | Baarish Ki Chhatri | narrator | jkb3_n = hf_alpha .6, af_nova .4 |
+| 2026-12-24 | Museum Ki Raat: Haddi Ka Raaz | Chuhu | jkb2_chuhu = hf_alpha .6, bf_emma .4 |
+| 2026-12-24 | Museum Ki Raat: Haddi Ka Raaz | Mor | jkb2_mor = hm_psi .55, bm_fable .45 |
+| 2026-12-24 | Museum Ki Raat: Haddi Ka Raaz | narrator | jkb2_n = hf_alpha .6, bf_lily .4 |
+| 2026-12-24 | Sheru Bhai Ka Yoga Phans | Bhidu | jkb1_bhidu = hm_psi .6, em_alex .4 |
+| 2026-12-24 | Sheru Bhai Ka Yoga Phans | Zeenat | jkb1_zeenat = hf_beta .6, af_nova .4 |
+| 2026-12-24 | Sheru Bhai Ka Yoga Phans | narrator | jkb1_n = hf_alpha .6, af_aoede .4 |
 | 2026-12-23 | Aam Ka Darakht | male | dkd6_male = hm_psi .6, am_echo .4 |
 | 2026-12-23 | Aam Ka Darakht | female | dkd6_female = hf_beta .55, af_kore .45 |
 | 2026-12-23 | Purana Radio | reciter male | dkd5_reciter = hm_omega .6, am_fenrir .4 |
