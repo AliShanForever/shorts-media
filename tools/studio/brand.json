@@ -2,11 +2,12 @@
  "name": "Second Look Daily",
  "name_confirmed_by_ali": true,
  "slug": "second-look",
- "instagram_id": null,
+ "instagram_id": "17841476942550461",
  "facebook_page_id": null,
- "youtube_connection_id": null,
+ "youtube_connection_id": "024995c1-ec7e-85bf-b870-86c736f66667",
  "note": "instagram_id, facebook_page_id and youtube_connection_id: null = not connected in Zapier yet: queue videos, never post them anywhere else",
  "youtube_channel": "https://www.youtube.com/@secondlook_daily",
  "youtube_channel_id": "UCIVbL2i8Pzol95c7SyjCOEw",
- "facebook_page": "https://www.facebook.com/secondlook.daily"
+ "facebook_page": "https://www.facebook.com/secondlook.daily",
+ "instagram": "https://www.instagram.com/secondlook.dailytv"
 }
