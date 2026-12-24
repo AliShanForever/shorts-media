@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-24 | Why Does Your Foot Fall Asleep? | narrator | lan3_narrator = am_puck .5, bm_george .5 |
+| 2026-12-24 | Why Does Your Voice Sound Weird On Recordings? | narrator | lan2_narrator = af_heart .55, ff_siwis .45 |
+| 2026-12-24 | Why Do You Get Dizzy When You Spin? | narrator | lan1_narrator = am_fenrir .5, am_puck .5 |
 | 2026-12-24 | Baarish Ki Chhatri | Chhotu | jkb3_chhotu = hf_beta .6, af_sarah .4 |
 | 2026-12-24 | Baarish Ki Chhatri | Dahaad | jkb3_dahaad = hm_psi .6, bm_george .4 |
 | 2026-12-24 | Baarish Ki Chhatri | narrator | jkb3_n = hf_alpha .6, af_nova .4 |

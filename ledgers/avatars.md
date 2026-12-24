@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-24 (10:40) | Why does your foot fall asleep? (AVATAR KIT) | Kisaan (farmer, original), Gola (pink blob, original) | farmer stepping on a garden hose, flow blocked, water returning, bouncing blob with sparks |
+| 2026-12-24 (10:40) | Why does your voice sound strange on a recording? (AVATAR KIT) | Jadugar (magician, original), Gilehri (squirrel, original) | magician talking, blue air rings to a recorder, orange bone-path dots through the head, squirrel holding the recorder |
+| 2026-12-24 (10:40) | Why do you get dizzy when you spin? (AVATAR KIT) | Gappu (funny moustache man, original), Robina (robot, original) | spinning on a turntable, dizzy stars, giant ear-canal ring with a fluid ball that keeps swirling |
 | 2026-12-23 (21:40 extra) | Why do you see stars when you rub your eyes? (AVATAR KIT) | Bilal (young man, remix), Rania (scientist, remix) | eye rub, stars orbiting head, giant eye pressed by a finger, signal path to a brain |
 | 2026-12-23 (21:40 extra) | Why does your stomach growl? (AVATAR KIT) | Zara (schoolgirl, remix), Dheeru (tortoise, remix) | tummy hold, shush, giant squeezing pipe with food, liquid, gas |
 | 2026-12-23 (21:40 extra) | Why does the sky turn red at sunset? (AVATAR KIT) | Dada (grandfather, remix), Noor (woman, remix) | pointing at the sun, shading eyes; colour balls crossing a thick air slab |
