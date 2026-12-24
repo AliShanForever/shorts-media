@@ -3,6 +3,10 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-24 | Rainbow Wali Chai | female | dkd3_f = hf_alpha .6, ff_siwis .4 |
+| 2026-12-24 | Rainbow Wali Chai | male | dkd3_m = hm_omega .6, bm_fable .4 |
+| 2026-12-24 | Pahaad Ka Intezaar | reciter male | dkd2_m = hm_omega .6, am_michael .4 |
+| 2026-12-24 | Chaand Ki Kashti | reciter female | dkd1_f = hf_beta .6, if_sara .4 |
 | 2026-12-24 | Why Does Your Foot Fall Asleep? | narrator | lan3_narrator = am_puck .5, bm_george .5 |
 | 2026-12-24 | Why Does Your Voice Sound Weird On Recordings? | narrator | lan2_narrator = af_heart .55, ff_siwis .45 |
 | 2026-12-24 | Why Do You Get Dizzy When You Spin? | narrator | lan1_narrator = am_fenrir .5, am_puck .5 |
