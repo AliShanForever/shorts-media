@@ -3,6 +3,10 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Patton Ki Baarish | female | dkd3_f = hf_beta .6, ef_dora .4 |
+| 2026-12-25 | Patton Ki Baarish | male | dkd3_m = hm_psi .6, am_eric .4 |
+| 2026-12-25 | Sabr Ka Bagh | reciter male | dkd2_m = hm_omega .65, pm_alex .35 |
+| 2026-12-25 | Dhoop Ka Tukda | reciter female | dkd1_f = hf_alpha .6, af_heart .4 |
 | 2026-12-25 | How Does a Cat Purr? | narrator | lan3_narrator = am_fenrir .5, bm_fable .5 |
 | 2026-12-25 | Why Does Hair Turn Gray? | narrator | lan2_narrator = af_heart .55, af_sarah .45 |
 | 2026-12-25 | Why Are Yawns Contagious? | narrator | lan1_narrator = am_michael .5, bm_george .5 |
