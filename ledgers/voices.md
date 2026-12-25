@@ -3,6 +3,13 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Gajar Chor Kaun | narrator | ej3_n = hf_alpha .6, af_aoede .4 |
+| 2026-12-25 | Gajar Chor Kaun | Bhulakkad Chacha | ej3_b = hm_psi .55, bm_george .45 |
+| 2026-12-25 | Gajar Chor Kaun | Munna | ej3_m = hf_beta .6, if_sara .4 |
+| 2026-12-25 | Sheru's Surprise Birthday | narrator | ej2_n = hf_alpha .6, bf_lily .4 |
+| 2026-12-25 | Sheru's Surprise Birthday | Chuski | ej2_c = hf_beta .55, af_sarah .45 |
+| 2026-12-25 | Sheru Vs Sheru | narrator | ej1_n = hf_alpha .6, bf_isabella .4 |
+| 2026-12-25 | Sheru Vs Sheru | Inspector Bhediya | ej1_w = hm_psi .6, em_alex .4 |
 | 2026-12-25 | The Dot That Says You Are Here | narrator | slk3 = af_heart .5, af_bella .5 |
 | 2026-12-25 | Bamboo Grows 91 cm a Day | narrator | slk2 = am_fenrir .5, am_puck .5 |
 | 2026-12-25 | Put Your Shoes By the Door | narrator | slk1 = af_heart .55, bf_lily .45 |
