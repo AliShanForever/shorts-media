@@ -3,6 +3,15 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Teen Taang Ki Daud | Pingi | jkb3_pingi = hf_beta .65, af_aoede .35 |
+| 2026-12-25 | Teen Taang Ki Daud | Chhupa | jkb3_chhupa = hm_omega .55, em_alex .45 |
+| 2026-12-25 | Teen Taang Ki Daud | narrator | jkb3_n = hf_alpha .6, if_sara .4 |
+| 2026-12-25 | Chappal Gaayab, Bada Dil | Billu | jkb2_billu = hm_omega .6, am_onyx .4 |
+| 2026-12-25 | Chappal Gaayab, Bada Dil | Dhamaka Dev | jkb2_dev = hm_omega .55, am_eric .45 |
+| 2026-12-25 | Chappal Gaayab, Bada Dil | narrator | jkb2_n = hm_psi .6, bm_lewis .4 |
+| 2026-12-25 | Murgi Ka Ulta Alarm | Bakbak | jkb1_bak = hf_beta .6, ff_siwis .4 |
+| 2026-12-25 | Murgi Ka Ulta Alarm | Kukdi | jkb1_kuk = hf_alpha .6, ef_dora .4 |
+| 2026-12-25 | Murgi Ka Ulta Alarm | narrator | jkb1_n = hf_beta .6, af_heart .4 |
 | 2026-12-24 | One Candle | narrator | slk5 = af_heart .6, af_kore .4 |
 | 2026-12-24 | The Last $5,000 | narrator | slk4 = bm_george .55, am_onyx .45 |
 | 2026-12-24 | You Need One More Return | narrator | slk3 = bm_fable .55, am_puck .45 |
