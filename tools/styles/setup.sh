@@ -1,3 +1,3 @@
 #!/bin/bash
 # usage: bash tools/avatar/setup.sh WORK && bash tools/styles/setup.sh WORK    adds the Drive-style kit to a work folder
-set -e; h="$(cd "$(dirname "$0")" && pwd)"; mkdir -p "$1/examples"; cp "$h"/*.js "$h"/worlds/* "$h"/*.py "$h"/styles.json "$1"/; cp "$h"/examples/* "$1"/examples/; echo "styles ready in $1"
+set -e; h="$(cd "$(dirname "$0")" && pwd)"; mkdir -p "$1/examples"; cp "$h"/*.js "$h"/worlds/* "$h"/*.py "$h"/*.ttf "$h"/styles.json "$1"/; cp "$h"/examples/* "$1"/examples/; echo "styles ready in $1"

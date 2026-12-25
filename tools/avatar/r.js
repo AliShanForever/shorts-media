@@ -5,7 +5,8 @@ const br=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['-
 const p=await br.newPage({viewport:{width:400,height:400}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>m.type()=='error'&&!/404/.test(m.text())&&console.log(m.text().slice(0,300)));
 await p.goto(`http://localhost:${srv.address().port}/x.html`);await p.evaluate(async()=>{await document.fonts.load('90px Lilita');await document.fonts.load('90px Nas','جگنو');await window.load()});
 const get=async t=>Buffer.from((await p.evaluate(t=>window.frame(t),t)).split(',')[1],'base64');
-if(mode=='still'){let i=0;for(const t of a.split(','))fs.writeFileSync(`s_${n}_${String(i++).padStart(2,'0')}.jpg`,await get(+t))}
+if(mode=='cover'){await p.evaluate(()=>{window.NOCAP=1});fs.writeFileSync(n+'.art.jpg',await get(+a))}
+else if(mode=='still'){let i=0;for(const t of a.split(','))fs.writeFileSync(`s_${n}_${String(i++).padStart(2,'0')}.jpg`,await get(+t))}
 else{const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','18','-preset','medium','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','tmp_'+out],{stdio:['pipe','inherit','inherit']});
 for(let i=+a;i<+b;i++){if(!ff.stdin.write(await get(i/30)))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();const c=await new Promise(r=>ff.on('close',r));if(!c)fs.renameSync('tmp_'+out,out)}
 await br.close();srv.close()})();
