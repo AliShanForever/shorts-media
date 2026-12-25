@@ -22,3 +22,5 @@ Look approved by Ali on 2026-12-24 (`examples/stand_next_to.js`): dark studio, o
 
 ## Script
 Hook on a concrete object, a small surprise, the turn ("you do this too"), one line to act on. Plain words, narrator at 0.86 to 0.88. No quotes put in real people's mouths. True stories and numbers are checked with WebSearch first. No investment, medical or legal advice, no "get rich" promises.
+
+> 2026-12-25 (Ali): retired as a look. Second Look Daily now uses `tools/styles/` too, still with no people or avatars. `brand.json` and `pack.sh` here stay in use.

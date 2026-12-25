@@ -1,0 +1,1099 @@
+[
+ {
+  "id": "what-if",
+  "folder": "2D ANIMATIONS",
+  "file": "WHAT IF VIDEOS",
+  "doc": "https://docs.google.com/document/d/1q0vBrEWwzgap-gjHxRsCzBOB_oIh-1Dj/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "whatif_man",
+   "whatif_woman"
+  ],
+  "set": [
+   "city",
+   "room",
+   "street"
+  ],
+  "pal": "night",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "second-person what-if relationship stories",
+  "brands": [
+   "dil-ki-dhun",
+   "lantern-tales"
+  ],
+  "rule": "Polished cartoon, bold outlines, cel shading, vivid colour, cinematic light. Man: round white head, tuft, yellow hoodie, always the same. Woman: normal proportions, wavy hair, one outfit per video. Worlds: worlds/whatif.js.",
+  "ready": true
+ },
+ {
+  "id": "wild-west",
+  "folder": "2D ANIMATIONS",
+  "file": "AMERICAN WILD WEST",
+  "doc": "https://docs.google.com/document/d/1CLRAqIzIhw6t-Wi1fw6GWCcEvGCL35CA/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "west"
+  ],
+  "set": [
+   "town",
+   "desert"
+  ],
+  "pal": "west",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "what life was really like, myth busting",
+  "brands": [
+   "lantern-tales",
+   "jungle-ka-boss"
+  ],
+  "rule": "Storybook flat cartoon, thick dark-brown outlines, almost no shading, sand, tan and ochre, clean simple backgrounds.",
+  "ready": true
+ },
+ {
+  "id": "ancient-human",
+  "folder": "2D ANIMATIONS",
+  "file": "ANCIENT HUMAN PROMPT",
+  "doc": "https://docs.google.com/document/d/1FZKPFitTbGEZJ_0RGYigyHFxLx4_l5U0/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "caveman"
+  ],
+  "set": [
+   "huts",
+   "field"
+  ],
+  "pal": "stone",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "Stone Age and archaeology",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Flat 2D, black stick arms and legs, light-brown faces, messy long hair, beards on men only, fur clothes, huts, campfires, trees.",
+  "ready": true
+ },
+ {
+  "id": "ancient-human-2",
+  "folder": "2D ANIMATIONS",
+  "file": "ANCIENT HUMAN VIDEOS PART 2",
+  "doc": "https://docs.google.com/document/d/135o869WGqNnytVcGShcZ1MOBa_0t47PP/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "caveman2"
+  ],
+  "set": [
+   "huts"
+  ],
+  "pal": "stone",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "Stone Age and archaeology",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Flat cartoon, very thick black outlines, vivid flat colour, round-headed cave people, sky-blue field with a far cave.",
+  "ready": true
+ },
+ {
+  "id": "anime-recap",
+  "folder": "2D ANIMATIONS",
+  "file": "ANIME PROMPT",
+  "doc": "https://docs.google.com/document/d/1bKZTFQOww1qi0bH5TX_vuZ9tSfkkSF8U/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "anime"
+  ],
+  "set": [
+   "room",
+   "street",
+   "city"
+  ],
+  "pal": "anime",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "emotional slice of life",
+  "brands": [
+   "dil-ki-dhun"
+  ],
+  "rule": "Cel-shaded anime look, thin lines, balanced shadow, everyday clothes, cosy homes and streets, warm daylight or lamp light. Original characters only.",
+  "ready": true
+ },
+ {
+  "id": "army-cartoon",
+  "folder": "2D ANIMATIONS",
+  "file": "ARMY CARTOON PTOMPT",
+  "doc": "https://docs.google.com/document/d/16UIIx3IEppbDKsXvi2icmRavKAq0361z/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "army"
+  ],
+  "set": [
+   "field",
+   "sea"
+  ],
+  "pal": "bright",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "army life, teamwork, survival facts",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Clean flat vector, vibrant, uniform, helmet and camouflage in jungle, lake or rocky mountains. No firing at people, no gore, no real units.",
+  "ready": true
+ },
+ {
+  "id": "bitmoji-finance",
+  "folder": "2D ANIMATIONS",
+  "file": "BITMOJI",
+  "doc": "https://docs.google.com/document/d/1nszdxjBOmwvg4gd-sZoS-gs6_7WI0uhh/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "bitmoji"
+  ],
+  "set": [
+   "room",
+   "street",
+   "office"
+  ],
+  "pal": "plum",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "money myths, contrarian personal finance",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Flat cel-shaded, clean bold line. One stressed compact man: messy black hair, black tee, charcoal trousers, black sneakers. Contact shadows match the light.",
+  "ready": true
+ },
+ {
+  "id": "black-head",
+  "folder": "2D ANIMATIONS",
+  "file": "BLACK ANIMATIONS",
+  "doc": "https://docs.google.com/document/d/1y7jGm_rgVSUME8An7DvGTqeMqa2o6iKW/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "blackhead"
+  ],
+  "set": [
+   "city",
+   "room"
+  ],
+  "pal": "plum",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "mysterious educational what-if",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Stickman with a big matte-black round head, ivory eyes and mouth, black limbs, red hoodie, peach-gold rim light, soft navy, plum and grey city shapes.",
+  "ready": true
+ },
+ {
+  "id": "crime-stories",
+  "folder": "2D ANIMATIONS",
+  "file": "CRIME STORIES PROMPT",
+  "doc": "https://docs.google.com/document/d/11zMSn30XT17bdrZBexUsDvG1ep6xE_Q6/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "crime"
+  ],
+  "set": [
+   "room",
+   "street"
+  ],
+  "pal": "horror",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "solved mysteries, scams explained",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Adult digital cartoon, pale faces, tense or shocked, kitchens, shops, cars, cold night or dim warm light. No gore, no real victims or suspects.",
+  "ready": true
+ },
+ {
+  "id": "dark-documentary",
+  "folder": "2D ANIMATIONS",
+  "file": "DARK DOCUMENTARIES",
+  "doc": "https://docs.google.com/document/d/1rJKZEUXDKx6t1HwSBt1AAQ1H_otvtRRr/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "mask"
+  ],
+  "set": [
+   "office",
+   "city",
+   "room"
+  ],
+  "pal": "grey",
+  "finish": "grey",
+  "audio": "sfx",
+  "topics": "underdog against an institution, historic mysteries",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Greyscale cel shading, hard shadow, film grain. Every person wears a blank mask face, hollow eyes and stitched smile. Only documented history, never present conspiracy claims as fact.",
+  "ready": true
+ },
+ {
+  "id": "dinosaurs",
+  "folder": "2D ANIMATIONS",
+  "file": "DINOSAUR NICHE",
+  "doc": "https://docs.google.com/document/d/1O8JzLBeg4C94dTzRwJKg6x9Hxo6hL5vf/mobilebasic",
+  "engine": "beast",
+  "look": [],
+  "set": [
+   "field",
+   "savanna",
+   "sea"
+  ],
+  "pal": "earth",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "dinosaurs, marine reptiles, Ice Age mammals",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Detailed 2D documentary painting, accurate anatomy, scaly texture, lush prehistoric land, side light. Build animals with beast() in worlds/savanna.js.",
+  "ready": true
+ },
+ {
+  "id": "finance-doodle",
+  "folder": "2D ANIMATIONS",
+  "file": "FINANCE TYPE 1",
+  "doc": "https://docs.google.com/document/d/1bbpFg2NrEJOHsEKoqw0AAwW7i6jvxIFc/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "doodle"
+  ],
+  "set": [
+   "plain"
+  ],
+  "pal": "cream",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "personal finance myths",
+  "brands": [
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "Hand-drawn doodle, black outline, plain white-head stick figure, line and bar charts on white or cream, small text boxes with teal ticks. For second-look draw only charts and objects, no figure.",
+  "ready": true
+ },
+ {
+  "id": "finance-chalkboard",
+  "folder": "2D ANIMATIONS",
+  "file": "FINANCE TYPE 2",
+  "doc": "https://docs.google.com/document/d/1KC7em5VL_HcuBUjnhICDVVHZG7DMEXwF/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "doodle"
+  ],
+  "set": [
+   "classroom"
+  ],
+  "pal": "cream",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "personal finance lessons",
+  "brands": [
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "Brown classroom, black chalkboard, white chalk title, three points and one icon, stick teacher with an arm raised. For second-look only the board and chalk.",
+  "ready": true
+ },
+ {
+  "id": "history-graphic-novel",
+  "folder": "2D ANIMATIONS",
+  "file": "HISTORY VIDEOS TYPE 1",
+  "doc": "https://docs.google.com/document/d/1VweStria5rnsnLBM7YOPa3T1H5I59-2o/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "history",
+   "roman"
+  ],
+  "set": [
+   "desert",
+   "town"
+  ],
+  "pal": "muted",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "epic history",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Graphic novel: thick black lines, muted blue and brown, torchlight, ruins, halls, desert, expressive poses.",
+  "ready": true
+ },
+ {
+  "id": "history-flash",
+  "folder": "2D ANIMATIONS",
+  "file": "HISTORY VIDEOS TYPE 2",
+  "doc": "https://docs.google.com/document/d/1FlJSZ_QTKHByNQb4VOp4GU5-BkMhNp_Z/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "roman",
+   "sultan"
+  ],
+  "set": [
+   "town",
+   "field",
+   "room"
+  ],
+  "pal": "earth",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "real historical events",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Flat vector, bold line, no gradients, slightly big round heads, thin limbs, simple faces, earthy settings, soft flat light.",
+  "ready": true
+ },
+ {
+  "id": "history-sandy",
+  "folder": "2D ANIMATIONS",
+  "file": "HISTORY VIDEOS TYPE 3",
+  "doc": "https://docs.google.com/document/d/1gB96h-kCYJKkpP0mL4kqc86CyuASJ6XE/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "sultan",
+   "history"
+  ],
+  "set": [
+   "desert",
+   "sea"
+  ],
+  "pal": "desert",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "narrated history",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Thick black outlines, soft painted shadow, washed warm sand palette, light grain, wide cinematic shots, one face template with changing hair and clothes.",
+  "ready": true
+ },
+ {
+  "id": "history-storybook",
+  "folder": "2D ANIMATIONS",
+  "file": "HISTORY VIDEOS TYPE 4",
+  "doc": "https://docs.google.com/document/d/1bN5Ant9Q4LHJf3HIp9qiAfUtlFTkKzJY/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "history",
+   "sultan"
+  ],
+  "set": [
+   "town",
+   "desert"
+  ],
+  "pal": "earth",
+  "finish": "oil",
+  "audio": "sfx",
+  "topics": "narrated history",
+  "brands": [
+   "lantern-tales",
+   "dil-ki-dhun"
+  ],
+  "rule": "Hand-painted storybook, loose brush strokes, narrow angular faces, tousled hair, blurred old settings, warm rim light one side and cool shadow the other.",
+  "ready": true
+ },
+ {
+  "id": "history-clean",
+  "folder": "2D ANIMATIONS",
+  "file": "HISTORY VIDEOS TYPE 5",
+  "doc": "https://docs.google.com/document/d/1xzi6QFTwiDgY2yIO2FWERx2Bts6SA7TP/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "roman",
+   "history"
+  ],
+  "set": [
+   "town",
+   "desert",
+   "sea"
+  ],
+  "pal": "muted",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "ancient history",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Bold black outlines, clean vector shapes, soft cel shading, slightly faded colour, period-accurate clothes, uncluttered settings, torch or sun light.",
+  "ready": true
+ },
+ {
+  "id": "ink-wash",
+  "folder": "2D ANIMATIONS",
+  "file": "HISTORY VIDEOS TYPE 6",
+  "doc": "https://docs.google.com/document/d/15qrld8mLMtIBkEfjTBSrQLAc6A5M-Iyj/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "history",
+   "sultan"
+  ],
+  "set": [
+   "desert",
+   "sea",
+   "town"
+  ],
+  "pal": "ink",
+  "finish": "ink",
+  "audio": "sfx",
+  "topics": "civilisations and events; poetry",
+  "brands": [
+   "lantern-tales",
+   "dil-ki-dhun",
+   "second-look"
+  ],
+  "rule": "Black ink brush on ivory rice paper, grey wash, only crimson accents (draw crimson after finish()), mist, dust, low or aerial views. For second-look only landscapes and objects.",
+  "ready": true
+ },
+ {
+  "id": "horror-vector",
+  "folder": "2D ANIMATIONS",
+  "file": "HORROR VIDEOS TYPE 1",
+  "doc": "https://docs.google.com/document/d/14484Ihd2YQqGmOX_tkpqMi3uhAUMkkJb/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "horror"
+  ],
+  "set": [
+   "street",
+   "room"
+  ],
+  "pal": "horror",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "spooky stories from history, first person",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Flat vector, dark blue-grey light, ordinary young people, night street, parked car, kitchen, park bench. Suspense, never gore.",
+  "ready": true
+ },
+ {
+  "id": "horror-webtoon",
+  "folder": "2D ANIMATIONS",
+  "file": "HORROR VIDEOS TYPE 2",
+  "doc": "https://docs.google.com/document/d/1hKAGtZZ58bn9HCt1QSwiJtgw17F7d-0A/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "horror",
+   "crime"
+  ],
+  "set": [
+   "room",
+   "city"
+  ],
+  "pal": "horror",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "first-person confession stories",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Webtoon painting, muted colour, thick clean line, grain, moonlight and deep shadow, one fixed man and woman in their thirties.",
+  "ready": true
+ },
+ {
+  "id": "oil-painting",
+  "folder": "2D ANIMATIONS",
+  "file": "OIL PAINTING (FINANCE VIDEOS)",
+  "doc": "https://docs.google.com/document/d/1w6LtS9ccXnWPQ-tgh3gGVLtXhFZ7l1df/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "oilman"
+  ],
+  "set": [
+   "office"
+  ],
+  "pal": "oil",
+  "finish": "oil",
+  "audio": "sfx",
+  "topics": "economics and business",
+  "brands": [
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "Thick impasto, palette-knife texture, bold black line, vivid colour, man in a sharp suit at a mahogany desk, tall windows, amber afternoon light. For second-look only the desk, city and objects.",
+  "ready": true
+ },
+ {
+  "id": "pov-money",
+  "folder": "2D ANIMATIONS",
+  "file": "POV VIDEOS PROMPT",
+  "doc": "https://docs.google.com/document/d/15eArJ6w__kbkCD5v0--cJRiFicCZoFck/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "pov"
+  ],
+  "set": [
+   "street",
+   "room",
+   "city"
+  ],
+  "pal": "nostalgic",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "second-person money and life lessons",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Thick black outline, soft cel shade, warm muted colour, young man with paper-white skin, messy dark hair, dot eyes, olive raincoat.",
+  "ready": true
+ },
+ {
+  "id": "space-2d",
+  "folder": "2D ANIMATIONS",
+  "file": "SPACE DOCUMENTARY",
+  "doc": "https://docs.google.com/document/d/1aSmRDtEhchZ7WWKaha9JOe2_aKsN8e8o/mobilebasic",
+  "engine": "space2d",
+  "look": [],
+  "set": [
+   "stars"
+  ],
+  "pal": "plum",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "space facts",
+  "brands": [
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "Flat-shaded illustrated space: planets, belts, the Sun; slow silent drifts, tracking and pull-backs.",
+  "ready": true
+ },
+ {
+  "id": "wolf-history",
+  "folder": "2D ANIMATIONS",
+  "file": "WOLF",
+  "doc": "https://docs.google.com/document/d/1qH0dmcaRJb_zZK0zCDrIb4kpD8kGrCNc/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "wolf"
+  ],
+  "set": [
+   "street",
+   "town"
+  ],
+  "pal": "nostalgic",
+  "finish": "sepia",
+  "audio": "sfx",
+  "topics": "what daily life was really like",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales"
+  ],
+  "rule": "80s-90s hand-drawn cel, bold black line, flat shade, sepia earth colours, grain, grey wolf in brown suit and fedora, painted old street at sunset.",
+  "ready": true
+ },
+ {
+  "id": "workout",
+  "folder": "2D ANIMATIONS",
+  "file": "WORKOUT VIDEOS",
+  "doc": "https://docs.google.com/document/d/1pc18LO5HcGs0TFXGhkKbWvvm2TdwX1Jq/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "athlete"
+  ],
+  "set": [
+   "floorline"
+  ],
+  "pal": "navy",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "fitness how-to",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Statue-white athlete, thin grey-blue ink, silver hair, lavender shorts, bare feet, white glow, navy-black space with one glowing floor line. General movement tips only, no body-shape or calorie targets.",
+  "ready": true
+ },
+ {
+  "id": "animal-documentary",
+  "folder": "2D DOCUMENTARY",
+  "file": "2D ANIMAL DOCUMENTARY",
+  "doc": "https://docs.google.com/document/d/1felNU5cdmMbM61YZcMfqxV22_Oki28DO/mobilebasic",
+  "engine": "beast",
+  "look": [],
+  "set": [
+   "savanna"
+  ],
+  "pal": "bright",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "dark nature, wildlife, survival",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales"
+  ],
+  "rule": "Hand-drawn wildlife film: textured fur, true anatomy, golden grass, acacias, stalk then chase, natural sound only. Demo and animals: worlds/savanna.js.",
+  "ready": true
+ },
+ {
+  "id": "3d-cartoon",
+  "folder": "3D ANIMATIONS/3D PIXAR CARTOONS",
+  "file": "3D PIXAR CARTOONS",
+  "doc": "https://docs.google.com/document/d/1DOViIU8OQbkHpmrGStW6trAMowWdbIhu/mobilebasic",
+  "engine": "3d",
+  "look": [],
+  "set": [
+   "garden"
+  ],
+  "pal": "bright",
+  "finish": "none",
+  "audio": "music",
+  "topics": "funny or dramatic short stories with dialogue",
+  "brands": [
+   "jungle-ka-boss",
+   "dil-ki-dhun",
+   "lantern-tales"
+  ],
+  "rule": "Soft 3D cartoon with expressive faces, dialogue, effects and music in every scene that fits the mood. Models: tools/avatar (sheru(), make()). Demo: examples/pixar_carrot.js.",
+  "ready": true
+ },
+ {
+  "id": "3d-biography",
+  "folder": "3D ANIMATIONS/3D PIXAR CARTOONS",
+  "file": "3D",
+  "doc": "https://docs.google.com/document/d/1Qr3x0vHOmlLc2YoccwuNL3J5qZ_VrAR1/mobilebasic",
+  "engine": "3d",
+  "look": [],
+  "set": [
+   "hall"
+  ],
+  "pal": "oil",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "lives of scientists and founders",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "3D look with shallow depth of field, blurred warm rooms, chandelier or sun light. In code it is stylised, not realistic. Never a likeness of a living person.",
+  "ready": true
+ },
+ {
+  "id": "3d-blue-studio",
+  "folder": "3D ANIMATIONS/3D PIXAR CARTOONS",
+  "file": "ZACK D. FILMS",
+  "doc": "https://docs.google.com/document/d/1Hm84tz1eC4cumstrD1byqMzKbKWmfIt0/mobilebasic",
+  "engine": "3d",
+  "look": [],
+  "set": [
+   "grid"
+  ],
+  "pal": "bright",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any surprising how or why question",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Smooth semi-real 3D, cyan-blue studio with white grid lines, one casual figure with big reactions, bright soft light, effects only. Generic look; never copy a creator's videos or name them.",
+  "ready": true
+ },
+ {
+  "id": "paper-finance",
+  "folder": "PAPER CUT ANIMATIONS",
+  "file": "PAPER CUT ANIMATIONS FINANCE",
+  "doc": "https://docs.google.com/document/d/1APnrALWLa8xgw0AmNt83QU0fjEG2tzzt/mobilebasic",
+  "engine": "paper",
+  "look": [],
+  "set": [
+   "map"
+  ],
+  "pal": "cream",
+  "finish": "none",
+  "audio": "paper",
+  "topics": "money ideas with history scenes",
+  "brands": [
+   "second-look",
+   "lantern-tales"
+  ],
+  "rule": "Cardstock diorama, folds, grain, soft shadow, tan, moss, ocean blue, cream, topographic paper maps, felt-like figures with button eyes, one-word paper tags, golden window light.",
+  "ready": true
+ },
+ {
+  "id": "paper-history",
+  "folder": "PAPER CUT ANIMATIONS",
+  "file": "PAPER CUT ANIMATIONS HISTORY",
+  "doc": "https://docs.google.com/document/d/1rlJlipDmc9l7hKDeLUzjZl9lk8jwLHK1/mobilebasic",
+  "engine": "paper",
+  "look": [],
+  "set": [
+   "egypt"
+  ],
+  "pal": "cream",
+  "finish": "none",
+  "audio": "paper",
+  "topics": "history, poetry, folk tales",
+  "brands": [
+   "dil-ki-dhun",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "Layered die-cut paper, 12 fps stop motion, grain, slightly uneven edges, muted pastel, one soft warm light. Demo and parts: worlds/papercut.js.",
+  "ready": true
+ },
+ {
+  "id": "realistic-space",
+  "folder": "REALISTIC DOCUMENTARY",
+  "file": "SPACE VIDEOS",
+  "doc": "https://docs.google.com/document/d/1VgrDEv42Pfh9_Rm2Jzcf8s_88dkN9JQU/mobilebasic",
+  "engine": "shader",
+  "look": [],
+  "set": [
+   "space"
+  ],
+  "pal": "navy",
+  "finish": "none",
+  "audio": "rumble",
+  "topics": "space",
+  "brands": [
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "Photoreal space, one sun, lens flare, grain, slow glide. Ray-traced in code: worlds/space.js (ringed planet). Change planet, rings, camera and star field each time.",
+  "ready": true
+ },
+ {
+  "id": "realistic-prehistoric",
+  "folder": "REALISTIC DOCUMENTARY",
+  "file": "PREHISTORIC DOCUMENTARY",
+  "doc": "https://docs.google.com/document/d/1e4EdemYKRNkbpeJdAG-EUW10tmTioej4/mobilebasic",
+  "engine": "ai-video",
+  "look": [],
+  "set": [],
+  "pal": "",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "prehistoric life",
+  "brands": [],
+  "rule": "Photoreal footage of living things or cities. Cannot be drawn in code; needs an AI video tool. The picker skips it.",
+  "ready": false
+ },
+ {
+  "id": "realistic-history",
+  "folder": "REALISTIC DOCUMENTARY",
+  "file": "REALISTIC HISTORY",
+  "doc": "https://docs.google.com/document/d/1szB8xaWLjWIri_veGcVjMiTc-66_g6j4/mobilebasic",
+  "engine": "ai-video",
+  "look": [],
+  "set": [],
+  "pal": "",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "historical civilisations",
+  "brands": [],
+  "rule": "Photoreal footage of living things or cities. Cannot be drawn in code; needs an AI video tool. The picker skips it.",
+  "ready": false
+ },
+ {
+  "id": "realistic-scifi",
+  "folder": "REALISTIC DOCUMENTARY",
+  "file": "Si Fi Videos",
+  "doc": "https://docs.google.com/document/d/1QL4jlchGUFAhtezNGGZytL-aUdbJrojM/mobilebasic",
+  "engine": "ai-video",
+  "look": [],
+  "set": [],
+  "pal": "",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "what would happen if",
+  "brands": [],
+  "rule": "Photoreal footage of living things or cities. Cannot be drawn in code; needs an AI video tool. The picker skips it.",
+  "ready": false
+ },
+ {
+  "id": "realistic-wildlife",
+  "folder": "REALISTIC DOCUMENTARY",
+  "file": "WILD LIFE VIDEOS",
+  "doc": "https://docs.google.com/document/d/1bFegYAroLoF6AS4yr4hBu7BdkmhS7ihO/mobilebasic",
+  "engine": "ai-video",
+  "look": [],
+  "set": [],
+  "pal": "",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "wildlife",
+  "brands": [],
+  "rule": "Photoreal footage of living things or cities. Cannot be drawn in code; needs an AI video tool. The picker skips it.",
+  "ready": false
+ },
+ {
+  "id": "relationship-picto",
+  "folder": "STICK ANIMATIONS",
+  "file": "RELATIONSHIP VIDEO PROMPT",
+  "doc": "https://docs.google.com/document/d/12xHkCuVK2kbZkYzpbcU6Wp9O-8d1g808/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "picto"
+  ],
+  "set": [
+   "empty"
+  ],
+  "pal": "black",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "relationships and self-improvement",
+  "brands": [
+   "dil-ki-dhun",
+   "lantern-tales"
+  ],
+  "rule": "White restroom-sign figures on pure black: circle head, block body, equal limbs, no faces, no outline, smooth loops, small white sparks.",
+  "ready": true
+ },
+ {
+  "id": "stick-current",
+  "folder": "STICK ANIMATIONS",
+  "file": "STICK ANIMATION CURRENT DOCUMENTARY",
+  "doc": "https://docs.google.com/document/d/1PbTiHWFMq62TVZpfZZ0z9yRfhuPBTLPF/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "meme"
+  ],
+  "set": [
+   "city",
+   "office",
+   "street"
+  ],
+  "pal": "bright",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "technology, business and society explained",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Flat stick figures, big meme faces that match the moment, modern clothes and caps, modern places. Neutral explainers; no politics.",
+  "ready": true
+ },
+ {
+  "id": "stick-medieval",
+  "folder": "STICK ANIMATIONS",
+  "file": "STICK ANIMATION TYPE 1",
+  "doc": "https://docs.google.com/document/d/1tmBe1oJXu1IqeZQSPXU7QC6pmb-FU9kO/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "meme"
+  ],
+  "set": [
+   "village"
+  ],
+  "pal": "bright",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "funny history",
+  "brands": [
+   "lantern-tales",
+   "jungle-ka-boss"
+  ],
+  "rule": "Flat cartoon, meme faces, gold-trimmed Norman helmets, villages, ships, dusty fields. Horses, riders, castle: worlds/knights.js.",
+  "ready": true
+ },
+ {
+  "id": "stick-history-warm",
+  "folder": "STICK ANIMATIONS",
+  "file": "STICK ANIMATION TYPE 2",
+  "doc": "https://docs.google.com/document/d/1AINTXqdAVe5M9RH6xAdy5_g0qNa-QY2E/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "stick_king"
+  ],
+  "set": [
+   "town",
+   "room",
+   "desert"
+  ],
+  "pal": "desert",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "civilisations",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Bare black stick bodies, detailed faces, palaces, kitchens, farms, candle, fire or sun light, warm earth colours.",
+  "ready": true
+ },
+ {
+  "id": "stick-kings",
+  "folder": "STICK ANIMATIONS",
+  "file": "STICK ANIMATION TYPE 3",
+  "doc": "https://docs.google.com/document/d/1eL3ZheLCxzYWUQxlNlH_aWTo_fmbcZZH/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "stick_king"
+  ],
+  "set": [
+   "village",
+   "desert"
+  ],
+  "pal": "muted",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "rulers and battles",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Black stick bodies, detailed white faces that are not round, gold crowns, red capes, palaces and battlefields.",
+  "ready": true
+ },
+ {
+  "id": "stick-flag",
+  "folder": "STICK ANIMATIONS",
+  "file": "STICK ANIMATION TYPE 4",
+  "doc": "https://docs.google.com/document/d/1QZA-V3EzvBzCZ3fn_uKvbdstuDUU0tno/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "stick_flag"
+  ],
+  "set": [
+   "field",
+   "room"
+  ],
+  "pal": "muted",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "history between countries",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Thin outline, large round head, closed-line eyes, dash mouth, tube limbs in the colours of the country's flag, no shading.",
+  "ready": true
+ },
+ {
+  "id": "stick-modern",
+  "folder": "STICK ANIMATIONS",
+  "file": "STICK ANIMATION TYPE 5",
+  "doc": "https://docs.google.com/document/d/1os_bbOnhSmn1Uyqp-HYXD4cOhjkHc33W/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "meme"
+  ],
+  "set": [
+   "street",
+   "office"
+  ],
+  "pal": "bright",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "modern life, business, technology",
+  "brands": [
+   "lantern-tales",
+   "jungle-ka-boss"
+  ],
+  "rule": "Clean flat stick figures, exaggerated meme faces, modern clothes and places.",
+  "ready": true
+ },
+ {
+  "id": "stick-rise-fall",
+  "folder": "STICK ANIMATIONS",
+  "file": "STICK ANIMATION TYPE 6",
+  "doc": "https://docs.google.com/document/d/1tp6J3M96QeuRRayH9KapFi3sdvXwfvzK/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "stick_king"
+  ],
+  "set": [
+   "town",
+   "sea"
+  ],
+  "pal": "earth",
+  "finish": "grain",
+  "audio": "sfx",
+  "topics": "rise and fall of powers",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Black bare stick bodies, expressive aged faces with hair, detailed accurate settings, muted earth colours, harsh sun or storm.",
+  "ready": true
+ },
+ {
+  "id": "vector-health",
+  "folder": "VECTORS ANIMATIONS",
+  "file": "VECTOR ANIMATIONS HEALTH",
+  "doc": "https://docs.google.com/document/d/18xKnkkoWTqf0Crk_u0_3IF8d0KMsfRey/mobilebasic",
+  "engine": "toon",
+  "look": [
+   "health"
+  ],
+  "set": [
+   "plain"
+  ],
+  "pal": "white",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "everyday health explained, before and after",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Flat vector, bold black outline, white background, side-by-side comparison, red and green cues. Demo: worlds/posture.js. Educational only, no body-shape shaming, no weight or calorie numbers.",
+  "ready": true
+ },
+ {
+  "id": "collage-business",
+  "folder": "VOX ANIMATIONS",
+  "file": "VOX BUSINESS",
+  "doc": "https://docs.google.com/document/d/1vUxbnbVnERP0FDPe6nU9ZU9Ibg1L3Kx3/mobilebasic",
+  "engine": "collage",
+  "look": [],
+  "set": [
+   "newsprint"
+  ],
+  "pal": "cream",
+  "finish": "none",
+  "audio": "paper",
+  "topics": "business history",
+  "brands": [
+   "second-look",
+   "lantern-tales"
+  ],
+  "rule": "Paper collage on old newsprint or map, black-and-white halftone cutouts with torn white edges, tape, stamp, red string, tan and ink with one hot red and mustard. Labels of 1 to 4 words. 12 fps. Parts: worlds/collage.js.",
+  "ready": true
+ },
+ {
+  "id": "collage-crime",
+  "folder": "VOX ANIMATIONS",
+  "file": "VOX CRIME",
+  "doc": "https://docs.google.com/document/d/1ZGpRTG0--mPS8wSRs9GgAsSiJHRO1zHL/mobilebasic",
+  "engine": "collage",
+  "look": [],
+  "set": [
+   "newsprint"
+  ],
+  "pal": "cream",
+  "finish": "none",
+  "audio": "paper",
+  "topics": "historic cases and scams, timeline",
+  "brands": [
+   "lantern-tales"
+  ],
+  "rule": "Paper collage on old newsprint or map, black-and-white halftone cutouts with torn white edges, tape, stamp, red string, tan and ink with one hot red and mustard. Labels of 1 to 4 words. 12 fps. Parts: worlds/collage.js.",
+  "ready": true
+ },
+ {
+  "id": "collage-history",
+  "folder": "VOX ANIMATIONS",
+  "file": "VOX HISTORY",
+  "doc": "https://docs.google.com/document/d/1SNeGUqvVRFDTbRGsYkbjWLvGq_1mfpmC/mobilebasic",
+  "engine": "collage",
+  "look": [],
+  "set": [
+   "newsprint"
+  ],
+  "pal": "cream",
+  "finish": "none",
+  "audio": "paper",
+  "topics": "history on a map",
+  "brands": [
+   "second-look",
+   "lantern-tales"
+  ],
+  "rule": "Paper collage on old newsprint or map, black-and-white halftone cutouts with torn white edges, tape, stamp, red string, tan and ink with one hot red and mustard. Labels of 1 to 4 words. 12 fps. Parts: worlds/collage.js.",
+  "ready": true
+ }
+]

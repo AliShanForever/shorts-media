@@ -35,3 +35,5 @@ New avatar: write a function from the `lib.js` helpers (`ball, cap, lathe, tube,
 - Do not put a prop or animal between the camera and the hero in the opening shot.
 - Hang the braid upright when the head tilts, and keep captions off faces and off bright glows.
 - 9:16 is narrow: at 8 units away with a 32 degree lens only about x -1.3 to 1.3 is visible.
+
+> 2026-12-25 (Ali): the avatar look is no longer the default. Every video now takes its look from `tools/styles/` (README there). This folder stays as the shared engine: renderer, voices, captions, sound tools, and the 3D models for the `3d` styles.
