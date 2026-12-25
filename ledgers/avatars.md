@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-25 (daily) | Why does thunder come after lightning? (STYLE 3d-cartoon) | Gainda (clumsy rhino, 3D cast), Don (cold city don, 3D cast) | counting numbers, labels, sound ring, run to the house |
+| 2026-12-25 (daily) | Why do we get deja vu? (STYLE history-graphic-novel) | Scribe (Roman-era storyteller, original) | torchlit hall, ghost scene overlay, empty scroll drawer, floor plans |
+| 2026-12-25 (daily) | Why is the ocean salty? (STYLE stick-history-warm) | King (stick king with crown, original) | tasting the sea, rain on rock, river grains, vapour, 35 in 1000 dot grid |
 | 2026-12-25 (10:40) | How does a cat purr? (AVATAR KIT) | Kitty (fluffy kitten, original), Jinn (jinn, original) | floating jinn pointing, throat window with two buzzing bands, in-out air arrows, Hz readout |
 | 2026-12-25 (10:40) | Why does hair turn gray? (AVATAR KIT) | Chudail (witch, original), Koala (sleepy koala, original) | witch pointing, hair strand growing, ink bottle level dropping, koala falling asleep on the refill job |
 | 2026-12-25 (10:40) | Why are yawns contagious? (AVATAR KIT) | Aunty (dramatic party aunty, original), Teacher (schoolteacher, original) | shrug, big yawns, blue yawn-wave rings crossing the room, brain with a cooling thermometer |

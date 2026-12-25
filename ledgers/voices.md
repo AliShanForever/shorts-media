@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Why does thunder come after lightning? | narrator | lan3 = af_heart .55, af_aoede .45 |
+| 2026-12-25 | Why do we get deja vu? | narrator | lan2 = am_michael .5, bm_fable .5 |
+| 2026-12-25 | Why is the ocean salty? | narrator | lan1 = af_heart .55, bf_emma .45 |
 | 2026-12-25 | Seeti Kahan Gayi | narrator | jkb3_n = hf_beta .6, bf_isabella .4 |
 | 2026-12-25 | Seeti Kahan Gayi | Wolf | jkb3_w = hm_psi .55, am_onyx .45 |
 | 2026-12-25 | Seeti Kahan Gayi | Fox | jkb3_f = hm_psi .6, am_fenrir .4 |
