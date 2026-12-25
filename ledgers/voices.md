@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | How Does a Cat Purr? | narrator | lan3_narrator = am_fenrir .5, bm_fable .5 |
+| 2026-12-25 | Why Does Hair Turn Gray? | narrator | lan2_narrator = af_heart .55, af_sarah .45 |
+| 2026-12-25 | Why Are Yawns Contagious? | narrator | lan1_narrator = am_michael .5, bm_george .5 |
 | 2026-12-25 | Teen Taang Ki Daud | Pingi | jkb3_pingi = hf_beta .65, af_aoede .35 |
 | 2026-12-25 | Teen Taang Ki Daud | Chhupa | jkb3_chhupa = hm_omega .55, em_alex .45 |
 | 2026-12-25 | Teen Taang Ki Daud | narrator | jkb3_n = hf_alpha .6, if_sara .4 |

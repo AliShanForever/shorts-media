@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-25 (10:40) | How does a cat purr? (AVATAR KIT) | Kitty (fluffy kitten, original), Jinn (jinn, original) | floating jinn pointing, throat window with two buzzing bands, in-out air arrows, Hz readout |
+| 2026-12-25 (10:40) | Why does hair turn gray? (AVATAR KIT) | Chudail (witch, original), Koala (sleepy koala, original) | witch pointing, hair strand growing, ink bottle level dropping, koala falling asleep on the refill job |
+| 2026-12-25 (10:40) | Why are yawns contagious? (AVATAR KIT) | Aunty (dramatic party aunty, original), Teacher (schoolteacher, original) | shrug, big yawns, blue yawn-wave rings crossing the room, brain with a cooling thermometer |
 | 2026-12-24 (10:40) | Why does your foot fall asleep? (AVATAR KIT) | Kisaan (farmer, original), Gola (pink blob, original) | farmer stepping on a garden hose, flow blocked, water returning, bouncing blob with sparks |
 | 2026-12-24 (10:40) | Why does your voice sound strange on a recording? (AVATAR KIT) | Jadugar (magician, original), Gilehri (squirrel, original) | magician talking, blue air rings to a recorder, orange bone-path dots through the head, squirrel holding the recorder |
 | 2026-12-24 (10:40) | Why do you get dizzy when you spin? (AVATAR KIT) | Gappu (funny moustache man, original), Robina (robot, original) | spinning on a turntable, dizzy stars, giant ear-canal ring with a fluid ball that keeps swirling |
