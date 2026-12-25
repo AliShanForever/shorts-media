@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | The Cracked Bowl (STYLE paper-finance) | setbacks mended on purpose become the best part | cardstock bowl, gold line, topographic paper map | Mend it. Don't hide it. | af_heart .55, af_kore .45 |
+| 2026-12-25 | One Degree Off (STYLE space-2d) | a tiny early drift becomes a huge miss; correct early | rocket, planet, compass | Correct early. | bm_george .6, am_puck .4 |
+| 2026-12-25 | Closest to the Sun, Coldest Season (STYLE realistic-space) | check the real cause before fixing | Earth, tilt axis, distance bars | Find the cause first. | af_heart .5, af_sarah .5 |
 | 2026-12-25 | The Dot That Says You Are Here | life tip: plan from an honest starting point, then take the next step | oil-painted desk, city map, red dot, pencil, hourglass, lamp | Mark the dot. Walk one street. | slk3 = af_heart .5, af_bella .5 |
 | 2026-12-25 | Bamboo Grows 91 cm a Day. Here's the Hidden Part | mindset shift: hidden preparation (rhizomes) behind fast growth; Guinness 91 cm/day | doodle bamboo stalk, ruler, trophy, rhizomes, bar chart, calendar, watering can | Feed the roots. | slk2 = am_fenrir .5, am_puck .5 |
 | 2026-12-25 | Put Your Shoes By the Door | habit tip: if-then plans (implementation intentions, 94 studies, d=0.65) | paper-cut sneakers, door, mat, clock, dot grid | Decide when. Decide where. | slk1 = af_heart .55, bf_lily .45 |

@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | The Cracked Bowl | narrator | es1 = af_heart .55, af_kore .45 |
+| 2026-12-25 | One Degree Off | narrator | es2 = bm_george .6, am_puck .4 |
+| 2026-12-25 | Closest to the Sun, Coldest Season | narrator | es3 = af_heart .5, af_sarah .5 |
 | 2026-12-25 | Chaand Ki Chitthi | M | ed2_m = hm_omega .6, em_alex .4 |
 | 2026-12-25 | Chaand Ki Chitthi | F | ed2_f = hf_beta .6, ff_siwis .4 |
 | 2026-12-25 | Pahaadon Ka Geet | solo male | ed3 = hm_omega .65, am_michael .35 |
