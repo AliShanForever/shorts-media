@@ -3,6 +3,15 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Seeti Kahan Gayi | narrator | jkb3_n = hf_beta .6, bf_isabella .4 |
+| 2026-12-25 | Seeti Kahan Gayi | Wolf | jkb3_w = hm_psi .55, am_onyx .45 |
+| 2026-12-25 | Seeti Kahan Gayi | Fox | jkb3_f = hm_psi .6, am_fenrir .4 |
+| 2026-12-25 | Seeti Kahan Gayi | Elephant | jkb3_e = hm_psi .6, bm_fable .4 |
+| 2026-12-25 | Chuski Ki Pehli Chhalaang | narrator | jkb2_n = hf_alpha .6, af_kore .4 |
+| 2026-12-25 | Chuski Ki Pehli Chhalaang | Chuski | jkb2_c = hf_beta .6, af_bella .4 |
+| 2026-12-25 | Zippu Ki Hansi | narrator | jkb1_n = hm_psi .6, pm_alex .4 |
+| 2026-12-25 | Zippu Ki Hansi | Zippu | jkb1_z = hf_alpha .6, af_sarah .4 |
+| 2026-12-25 | Zippu Ki Hansi | Aunty | jkb1_a = hf_beta .6, bf_emma .4 |
 | 2026-12-25 | Miss Once, Never Twice | narrator | twice = am_puck .5, am_michael .5 |
 | 2026-12-25 | The Failed Glue That Became Post-it Notes | narrator | postit = af_heart .55, bf_isabella .45 |
 | 2026-12-25 | This Coin Is Already Spent | narrator | sunk = bm_george .55, am_fenrir .45 |
