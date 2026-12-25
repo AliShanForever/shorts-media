@@ -3,7 +3,6 @@
   "id": "what-if",
   "folder": "2D ANIMATIONS",
   "file": "WHAT IF VIDEOS",
-  "doc": "https://docs.google.com/document/d/1q0vBrEWwzgap-gjHxRsCzBOB_oIh-1Dj/mobilebasic",
   "engine": "toon",
   "look": [
    "whatif_man",
@@ -29,7 +28,6 @@
   "id": "wild-west",
   "folder": "2D ANIMATIONS",
   "file": "AMERICAN WILD WEST",
-  "doc": "https://docs.google.com/document/d/1CLRAqIzIhw6t-Wi1fw6GWCcEvGCL35CA/mobilebasic",
   "engine": "toon",
   "look": [
    "west"
@@ -53,7 +51,6 @@
   "id": "ancient-human",
   "folder": "2D ANIMATIONS",
   "file": "ANCIENT HUMAN PROMPT",
-  "doc": "https://docs.google.com/document/d/1FZKPFitTbGEZJ_0RGYigyHFxLx4_l5U0/mobilebasic",
   "engine": "toon",
   "look": [
    "caveman"
@@ -76,7 +73,6 @@
   "id": "ancient-human-2",
   "folder": "2D ANIMATIONS",
   "file": "ANCIENT HUMAN VIDEOS PART 2",
-  "doc": "https://docs.google.com/document/d/135o869WGqNnytVcGShcZ1MOBa_0t47PP/mobilebasic",
   "engine": "toon",
   "look": [
    "caveman2"
@@ -98,7 +94,6 @@
   "id": "anime-recap",
   "folder": "2D ANIMATIONS",
   "file": "ANIME PROMPT",
-  "doc": "https://docs.google.com/document/d/1bKZTFQOww1qi0bH5TX_vuZ9tSfkkSF8U/mobilebasic",
   "engine": "toon",
   "look": [
    "anime"
@@ -122,7 +117,6 @@
   "id": "army-cartoon",
   "folder": "2D ANIMATIONS",
   "file": "ARMY CARTOON PTOMPT",
-  "doc": "https://docs.google.com/document/d/16UIIx3IEppbDKsXvi2icmRavKAq0361z/mobilebasic",
   "engine": "toon",
   "look": [
    "army"
@@ -145,7 +139,6 @@
   "id": "bitmoji-finance",
   "folder": "2D ANIMATIONS",
   "file": "BITMOJI",
-  "doc": "https://docs.google.com/document/d/1nszdxjBOmwvg4gd-sZoS-gs6_7WI0uhh/mobilebasic",
   "engine": "toon",
   "look": [
    "bitmoji"
@@ -169,7 +162,6 @@
   "id": "black-head",
   "folder": "2D ANIMATIONS",
   "file": "BLACK ANIMATIONS",
-  "doc": "https://docs.google.com/document/d/1y7jGm_rgVSUME8An7DvGTqeMqa2o6iKW/mobilebasic",
   "engine": "toon",
   "look": [
    "blackhead"
@@ -192,7 +184,6 @@
   "id": "crime-stories",
   "folder": "2D ANIMATIONS",
   "file": "CRIME STORIES PROMPT",
-  "doc": "https://docs.google.com/document/d/11zMSn30XT17bdrZBexUsDvG1ep6xE_Q6/mobilebasic",
   "engine": "toon",
   "look": [
    "crime"
@@ -215,7 +206,6 @@
   "id": "dark-documentary",
   "folder": "2D ANIMATIONS",
   "file": "DARK DOCUMENTARIES",
-  "doc": "https://docs.google.com/document/d/1rJKZEUXDKx6t1HwSBt1AAQ1H_otvtRRr/mobilebasic",
   "engine": "toon",
   "look": [
    "mask"
@@ -239,7 +229,6 @@
   "id": "dinosaurs",
   "folder": "2D ANIMATIONS",
   "file": "DINOSAUR NICHE",
-  "doc": "https://docs.google.com/document/d/1O8JzLBeg4C94dTzRwJKg6x9Hxo6hL5vf/mobilebasic",
   "engine": "beast",
   "look": [],
   "set": [
@@ -261,7 +250,6 @@
   "id": "finance-doodle",
   "folder": "2D ANIMATIONS",
   "file": "FINANCE TYPE 1",
-  "doc": "https://docs.google.com/document/d/1bbpFg2NrEJOHsEKoqw0AAwW7i6jvxIFc/mobilebasic",
   "engine": "toon",
   "look": [
    "doodle"
@@ -284,7 +272,6 @@
   "id": "finance-chalkboard",
   "folder": "2D ANIMATIONS",
   "file": "FINANCE TYPE 2",
-  "doc": "https://docs.google.com/document/d/1KC7em5VL_HcuBUjnhICDVVHZG7DMEXwF/mobilebasic",
   "engine": "toon",
   "look": [
    "doodle"
@@ -307,7 +294,6 @@
   "id": "history-graphic-novel",
   "folder": "2D ANIMATIONS",
   "file": "HISTORY VIDEOS TYPE 1",
-  "doc": "https://docs.google.com/document/d/1VweStria5rnsnLBM7YOPa3T1H5I59-2o/mobilebasic",
   "engine": "toon",
   "look": [
    "history",
@@ -331,7 +317,6 @@
   "id": "history-flash",
   "folder": "2D ANIMATIONS",
   "file": "HISTORY VIDEOS TYPE 2",
-  "doc": "https://docs.google.com/document/d/1FlJSZ_QTKHByNQb4VOp4GU5-BkMhNp_Z/mobilebasic",
   "engine": "toon",
   "look": [
    "roman",
@@ -356,7 +341,6 @@
   "id": "history-sandy",
   "folder": "2D ANIMATIONS",
   "file": "HISTORY VIDEOS TYPE 3",
-  "doc": "https://docs.google.com/document/d/1gB96h-kCYJKkpP0mL4kqc86CyuASJ6XE/mobilebasic",
   "engine": "toon",
   "look": [
    "sultan",
@@ -380,7 +364,6 @@
   "id": "history-storybook",
   "folder": "2D ANIMATIONS",
   "file": "HISTORY VIDEOS TYPE 4",
-  "doc": "https://docs.google.com/document/d/1bN5Ant9Q4LHJf3HIp9qiAfUtlFTkKzJY/mobilebasic",
   "engine": "toon",
   "look": [
    "history",
@@ -405,7 +388,6 @@
   "id": "history-clean",
   "folder": "2D ANIMATIONS",
   "file": "HISTORY VIDEOS TYPE 5",
-  "doc": "https://docs.google.com/document/d/1xzi6QFTwiDgY2yIO2FWERx2Bts6SA7TP/mobilebasic",
   "engine": "toon",
   "look": [
    "roman",
@@ -430,7 +412,6 @@
   "id": "ink-wash",
   "folder": "2D ANIMATIONS",
   "file": "HISTORY VIDEOS TYPE 6",
-  "doc": "https://docs.google.com/document/d/15qrld8mLMtIBkEfjTBSrQLAc6A5M-Iyj/mobilebasic",
   "engine": "toon",
   "look": [
    "history",
@@ -457,7 +438,6 @@
   "id": "horror-vector",
   "folder": "2D ANIMATIONS",
   "file": "HORROR VIDEOS TYPE 1",
-  "doc": "https://docs.google.com/document/d/14484Ihd2YQqGmOX_tkpqMi3uhAUMkkJb/mobilebasic",
   "engine": "toon",
   "look": [
    "horror"
@@ -480,7 +460,6 @@
   "id": "horror-webtoon",
   "folder": "2D ANIMATIONS",
   "file": "HORROR VIDEOS TYPE 2",
-  "doc": "https://docs.google.com/document/d/1hKAGtZZ58bn9HCt1QSwiJtgw17F7d-0A/mobilebasic",
   "engine": "toon",
   "look": [
    "horror",
@@ -504,7 +483,6 @@
   "id": "oil-painting",
   "folder": "2D ANIMATIONS",
   "file": "OIL PAINTING (FINANCE VIDEOS)",
-  "doc": "https://docs.google.com/document/d/1w6LtS9ccXnWPQ-tgh3gGVLtXhFZ7l1df/mobilebasic",
   "engine": "toon",
   "look": [
    "oilman"
@@ -527,7 +505,6 @@
   "id": "pov-money",
   "folder": "2D ANIMATIONS",
   "file": "POV VIDEOS PROMPT",
-  "doc": "https://docs.google.com/document/d/15eArJ6w__kbkCD5v0--cJRiFicCZoFck/mobilebasic",
   "engine": "toon",
   "look": [
    "pov"
@@ -551,7 +528,6 @@
   "id": "space-2d",
   "folder": "2D ANIMATIONS",
   "file": "SPACE DOCUMENTARY",
-  "doc": "https://docs.google.com/document/d/1aSmRDtEhchZ7WWKaha9JOe2_aKsN8e8o/mobilebasic",
   "engine": "space2d",
   "look": [],
   "set": [
@@ -572,7 +548,6 @@
   "id": "wolf-history",
   "folder": "2D ANIMATIONS",
   "file": "WOLF",
-  "doc": "https://docs.google.com/document/d/1qH0dmcaRJb_zZK0zCDrIb4kpD8kGrCNc/mobilebasic",
   "engine": "toon",
   "look": [
    "wolf"
@@ -596,7 +571,6 @@
   "id": "workout",
   "folder": "2D ANIMATIONS",
   "file": "WORKOUT VIDEOS",
-  "doc": "https://docs.google.com/document/d/1pc18LO5HcGs0TFXGhkKbWvvm2TdwX1Jq/mobilebasic",
   "engine": "toon",
   "look": [
    "athlete"
@@ -618,7 +592,6 @@
   "id": "animal-documentary",
   "folder": "2D DOCUMENTARY",
   "file": "2D ANIMAL DOCUMENTARY",
-  "doc": "https://docs.google.com/document/d/1felNU5cdmMbM61YZcMfqxV22_Oki28DO/mobilebasic",
   "engine": "beast",
   "look": [],
   "set": [
@@ -639,7 +612,6 @@
   "id": "3d-cartoon",
   "folder": "3D ANIMATIONS/3D PIXAR CARTOONS",
   "file": "3D PIXAR CARTOONS",
-  "doc": "https://docs.google.com/document/d/1DOViIU8OQbkHpmrGStW6trAMowWdbIhu/mobilebasic",
   "engine": "3d",
   "look": [],
   "set": [
@@ -661,7 +633,6 @@
   "id": "3d-biography",
   "folder": "3D ANIMATIONS/3D PIXAR CARTOONS",
   "file": "3D",
-  "doc": "https://docs.google.com/document/d/1Qr3x0vHOmlLc2YoccwuNL3J5qZ_VrAR1/mobilebasic",
   "engine": "3d",
   "look": [],
   "set": [
@@ -681,7 +652,6 @@
   "id": "3d-blue-studio",
   "folder": "3D ANIMATIONS/3D PIXAR CARTOONS",
   "file": "ZACK D. FILMS",
-  "doc": "https://docs.google.com/document/d/1Hm84tz1eC4cumstrD1byqMzKbKWmfIt0/mobilebasic",
   "engine": "3d",
   "look": [],
   "set": [
@@ -701,7 +671,6 @@
   "id": "paper-finance",
   "folder": "PAPER CUT ANIMATIONS",
   "file": "PAPER CUT ANIMATIONS FINANCE",
-  "doc": "https://docs.google.com/document/d/1APnrALWLa8xgw0AmNt83QU0fjEG2tzzt/mobilebasic",
   "engine": "paper",
   "look": [],
   "set": [
@@ -722,7 +691,6 @@
   "id": "paper-history",
   "folder": "PAPER CUT ANIMATIONS",
   "file": "PAPER CUT ANIMATIONS HISTORY",
-  "doc": "https://docs.google.com/document/d/1rlJlipDmc9l7hKDeLUzjZl9lk8jwLHK1/mobilebasic",
   "engine": "paper",
   "look": [],
   "set": [
@@ -744,7 +712,6 @@
   "id": "realistic-space",
   "folder": "REALISTIC DOCUMENTARY",
   "file": "SPACE VIDEOS",
-  "doc": "https://docs.google.com/document/d/1VgrDEv42Pfh9_Rm2Jzcf8s_88dkN9JQU/mobilebasic",
   "engine": "shader",
   "look": [],
   "set": [
@@ -765,7 +732,6 @@
   "id": "realistic-prehistoric",
   "folder": "REALISTIC DOCUMENTARY",
   "file": "PREHISTORIC DOCUMENTARY",
-  "doc": "https://docs.google.com/document/d/1e4EdemYKRNkbpeJdAG-EUW10tmTioej4/mobilebasic",
   "engine": "ai-video",
   "look": [],
   "set": [],
@@ -781,7 +747,6 @@
   "id": "realistic-history",
   "folder": "REALISTIC DOCUMENTARY",
   "file": "REALISTIC HISTORY",
-  "doc": "https://docs.google.com/document/d/1szB8xaWLjWIri_veGcVjMiTc-66_g6j4/mobilebasic",
   "engine": "ai-video",
   "look": [],
   "set": [],
@@ -797,7 +762,6 @@
   "id": "realistic-scifi",
   "folder": "REALISTIC DOCUMENTARY",
   "file": "Si Fi Videos",
-  "doc": "https://docs.google.com/document/d/1QL4jlchGUFAhtezNGGZytL-aUdbJrojM/mobilebasic",
   "engine": "ai-video",
   "look": [],
   "set": [],
@@ -813,7 +777,6 @@
   "id": "realistic-wildlife",
   "folder": "REALISTIC DOCUMENTARY",
   "file": "WILD LIFE VIDEOS",
-  "doc": "https://docs.google.com/document/d/1bFegYAroLoF6AS4yr4hBu7BdkmhS7ihO/mobilebasic",
   "engine": "ai-video",
   "look": [],
   "set": [],
@@ -829,7 +792,6 @@
   "id": "relationship-picto",
   "folder": "STICK ANIMATIONS",
   "file": "RELATIONSHIP VIDEO PROMPT",
-  "doc": "https://docs.google.com/document/d/12xHkCuVK2kbZkYzpbcU6Wp9O-8d1g808/mobilebasic",
   "engine": "toon",
   "look": [
    "picto"
@@ -852,7 +814,6 @@
   "id": "stick-current",
   "folder": "STICK ANIMATIONS",
   "file": "STICK ANIMATION CURRENT DOCUMENTARY",
-  "doc": "https://docs.google.com/document/d/1PbTiHWFMq62TVZpfZZ0z9yRfhuPBTLPF/mobilebasic",
   "engine": "toon",
   "look": [
    "meme"
@@ -876,7 +837,6 @@
   "id": "stick-medieval",
   "folder": "STICK ANIMATIONS",
   "file": "STICK ANIMATION TYPE 1",
-  "doc": "https://docs.google.com/document/d/1tmBe1oJXu1IqeZQSPXU7QC6pmb-FU9kO/mobilebasic",
   "engine": "toon",
   "look": [
    "meme"
@@ -899,7 +859,6 @@
   "id": "stick-history-warm",
   "folder": "STICK ANIMATIONS",
   "file": "STICK ANIMATION TYPE 2",
-  "doc": "https://docs.google.com/document/d/1AINTXqdAVe5M9RH6xAdy5_g0qNa-QY2E/mobilebasic",
   "engine": "toon",
   "look": [
    "stick_king"
@@ -923,7 +882,6 @@
   "id": "stick-kings",
   "folder": "STICK ANIMATIONS",
   "file": "STICK ANIMATION TYPE 3",
-  "doc": "https://docs.google.com/document/d/1eL3ZheLCxzYWUQxlNlH_aWTo_fmbcZZH/mobilebasic",
   "engine": "toon",
   "look": [
    "stick_king"
@@ -946,7 +904,6 @@
   "id": "stick-flag",
   "folder": "STICK ANIMATIONS",
   "file": "STICK ANIMATION TYPE 4",
-  "doc": "https://docs.google.com/document/d/1QZA-V3EzvBzCZ3fn_uKvbdstuDUU0tno/mobilebasic",
   "engine": "toon",
   "look": [
    "stick_flag"
@@ -969,7 +926,6 @@
   "id": "stick-modern",
   "folder": "STICK ANIMATIONS",
   "file": "STICK ANIMATION TYPE 5",
-  "doc": "https://docs.google.com/document/d/1os_bbOnhSmn1Uyqp-HYXD4cOhjkHc33W/mobilebasic",
   "engine": "toon",
   "look": [
    "meme"
@@ -993,7 +949,6 @@
   "id": "stick-rise-fall",
   "folder": "STICK ANIMATIONS",
   "file": "STICK ANIMATION TYPE 6",
-  "doc": "https://docs.google.com/document/d/1tp6J3M96QeuRRayH9KapFi3sdvXwfvzK/mobilebasic",
   "engine": "toon",
   "look": [
    "stick_king"
@@ -1016,7 +971,6 @@
   "id": "vector-health",
   "folder": "VECTORS ANIMATIONS",
   "file": "VECTOR ANIMATIONS HEALTH",
-  "doc": "https://docs.google.com/document/d/18xKnkkoWTqf0Crk_u0_3IF8d0KMsfRey/mobilebasic",
   "engine": "toon",
   "look": [
    "health"
@@ -1038,7 +992,6 @@
   "id": "collage-business",
   "folder": "VOX ANIMATIONS",
   "file": "VOX BUSINESS",
-  "doc": "https://docs.google.com/document/d/1vUxbnbVnERP0FDPe6nU9ZU9Ibg1L3Kx3/mobilebasic",
   "engine": "collage",
   "look": [],
   "set": [
@@ -1059,7 +1012,6 @@
   "id": "collage-crime",
   "folder": "VOX ANIMATIONS",
   "file": "VOX CRIME",
-  "doc": "https://docs.google.com/document/d/1ZGpRTG0--mPS8wSRs9GgAsSiJHRO1zHL/mobilebasic",
   "engine": "collage",
   "look": [],
   "set": [
@@ -1079,7 +1031,6 @@
   "id": "collage-history",
   "folder": "VOX ANIMATIONS",
   "file": "VOX HISTORY",
-  "doc": "https://docs.google.com/document/d/1SNeGUqvVRFDTbRGsYkbjWLvGq_1mfpmC/mobilebasic",
   "engine": "collage",
   "look": [],
   "set": [
