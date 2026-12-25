@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-25 (evening) | How does a rainbow form? (STYLE history-flash) | Roman teacher and sultan student (flat vector, original) | clouds clearing, white beam hiding colours, raindrop ray in-bounce-out, colour fan, rainbow behind teacher, dotted arc of drops |
+| 2026-12-25 (evening) | Why does ice float on water? (STYLE stick-current) | Meme stick figure with blue cap (original) | glass with ice cubes, sinking stone, hexagon water-molecule ring, density tanks, lake with fish, city rooftop |
+| 2026-12-25 (evening) | Why do we hiccup? (STYLE vector-health) | Flat-vector presenter in red sweater (original) | hic burst, torso cutaway with moving diaphragm, glottis snap, fast vs slow eating split, minutes vs days split |
 | 2026-12-25 (daily) | Why does thunder come after lightning? (STYLE 3d-cartoon) | Gainda (clumsy rhino, 3D cast), Don (cold city don, 3D cast) | counting numbers, labels, sound ring, run to the house |
 | 2026-12-25 (daily) | Why do we get deja vu? (STYLE history-graphic-novel) | Scribe (Roman-era storyteller, original) | torchlit hall, ghost scene overlay, empty scroll drawer, floor plans |
 | 2026-12-25 (daily) | Why is the ocean salty? (STYLE stick-history-warm) | King (stick king with crown, original) | tasting the sea, rain on rock, river grains, vapour, 35 in 1000 dot grid |

@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | How does a rainbow form? | narrator | el3 = af_heart .55, ff_siwis .45 |
+| 2026-12-25 | Why does ice float on water? | narrator | el2 = am_puck .5, bm_fable .5 |
+| 2026-12-25 | Why do we hiccup? | narrator | el1 = af_heart .55, af_nova .45 |
 | 2026-12-25 | Gajar Chor Kaun | narrator | ej3_n = hf_alpha .6, af_aoede .4 |
 | 2026-12-25 | Gajar Chor Kaun | Bhulakkad Chacha | ej3_b = hm_psi .55, bm_george .45 |
 | 2026-12-25 | Gajar Chor Kaun | Munna | ej3_m = hf_beta .6, if_sara .4 |
