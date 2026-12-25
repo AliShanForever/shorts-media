@@ -1,0 +1,21 @@
+// Dil Ki Dhun: Chaand Ki Chitthi, style relationship-picto (white sign figures on black, no faces). Duet nazm.
+import{X,W,H,PI,ss,lerp,clamp,at,ell,curve,rr,poly,blob,lin,rad,rng}from'./s2.js';import{toon,LOOKS}from'./toon.js';import{backdrop,finish}from'./sets.js';import{env,blink}from'./lib.js';import{cam,lineAt,lyric,title,fadeio}from'./songkit.js';
+let D;window.load=async()=>{D=await fetch('ed2.json').then(r=>r.json())};
+const PM={...LOOKS.picto},PF={...LOOKS.picto,hair:'bun',hairC:'#ffffff',top:'dress',topC:'#ffffff',legs:.8};
+const P=(x,l,px,py,p,s=1)=>at(x,px,py,1,0,x=>toon(x,l,{s,...p}));
+function stars(x,t){for(let i=0;i<120;i++){const r=rng(i*9+3);ell(x,r()*1200-60,r()*1400,r()*1.6+.6,null,`rgba(255,255,255,${.25+.35*Math.sin(t*2+i)**2})`)}}
+function city(x,px,py,s,flip,t){at(x,px,py,[flip*s,s],0,x=>{const bl=[[-200,160],[-110,260],[-10,120],[70,330],[180,200]];x.strokeStyle='rgba(255,255,255,.55)';x.lineWidth=4;for(const[a,h]of bl){x.strokeRect(a,-h,90,h);for(let i=0;i<Math.floor(h/60);i++){x.fillStyle=(i+Math.floor(t*.8)+a)%3?'rgba(255,255,255,.7)':'rgba(255,255,255,.12)';x.fillRect(a+14,-h+14+i*56,18,26);x.fillRect(a+52,-h+14+i*56,18,26)}}})}
+function moon(x,px,py,r,t,g=1){x.save();x.shadowColor='#fff';x.shadowBlur=60*g;ell(x,px,py,r,null,'#fff');x.restore();ell(x,px-r*.3,py-r*.2,r*.16,null,'rgba(0,0,0,.08)');ell(x,px+r*.25,py+r*.3,r*.1,null,'rgba(0,0,0,.08)')}
+function letter(x,px,py,s,rot,t,glow=0){at(x,px,py,s,rot,x=>{x.save();if(glow){x.shadowColor='#fff';x.shadowBlur=40*glow}rr(x,-50,-34,100,68,6,'#fff');x.restore();curve(x,[[-50,-34],[0,6],[50,-34]],'#000',5)})}
+function beam(x,a,b,t,al=.5){x.save();x.globalAlpha=al;x.setLineDash([10,16]);x.lineDashOffset=-t*60;curve(x,[a,[(a[0]+b[0])/2,Math.min(a[1],b[1])-120],b],'#fff',5);x.restore()}
+function sparks(x,t,px,py,n=10){for(let i=0;i<n;i++){const k=((t*.9+i/n)%1),a=i*2.3;ell(x,px+Math.cos(a)*k*90,py+Math.sin(a)*k*90,3*(1-k)+1,null,`rgba(255,255,255,${1-k})`)}}
+window.frame=t=>{const x=X,k=lineAt(D,t),S=D.sents,eM=env(D,t,'M'),eF=env(D,t,'F'),u=k<S.length&&k>=0?t-S[k][1]:0;x.setTransform(1,0,0,1,0,0);x.fillStyle='#000';x.fillRect(0,0,W,H);
+ const MP=[220,1330],FP=[860,1330],MO=[540,430];
+ const base=(x,mg=1)=>{stars(x,t);moon(x,MO[0],MO[1],110,t,mg);city(x,120,1340,1,1,t);city(x,960,1340,1,-1,t);x.fillStyle='#fff';x.fillRect(-100,1332,1300,5)};
+ if(k==0){cam(x,1.0+t*.01,540,1000,x=>{base(x,.5+.5*Math.sin(t));P(x,PM,MP[0],MP[1],{talk:eM,A:[[.3,.3],[1.8+Math.sin(t*2)*.1,.3]],look:[1,-.5]},.9)})}
+ else if(k==1){cam(x,1.15,640,1010,x=>{base(x);P(x,PM,MP[0],MP[1],{A:[[.3,.3],[.3,.3]]},.9);P(x,PF,FP[0],FP[1],{talk:eF,A:[[.3,.3],[1.9,.3]],look:[-1,-.5]},.9);sparks(x,t,FP[0]+30,FP[1]-300,8)})}
+ else if(k==2){const a=ss(0,S[2][2]-S[2][1]+.8,u),px=lerp(MP[0]+80,MO[0],a),py=lerp(MP[1]-380,MO[1],a)-Math.sin(a*PI)*200;cam(x,1.1,540,900,x=>{base(x,.4+a*1.4);P(x,PM,MP[0],MP[1],{talk:eM,A:[[.3,.3],[2.2,.2]],look:[1,-1]},.9);P(x,PF,FP[0],FP[1],{A:[[.3,.3],[.3,.3]],look:[-1,-1]},.9);letter(x,px,py,1-a*.4,a*3,t,a);sparks(x,t,px,py,10)})}
+ else if(k==3){const a=ss(0,S[3][2]-S[3][1]+.8,u),px=lerp(MO[0],FP[0]-20,a),py=lerp(MO[1],FP[1]-380,a)-Math.sin(a*PI)*200;cam(x,1.1,640,900,x=>{base(x,1.6-a*.5);P(x,PM,MP[0],MP[1],{A:[[.3,.3],[.3,.3]],look:[1,-1]},.9);P(x,PF,FP[0],FP[1],{talk:eF,A:[[.3,.3],[lerp(.3,2.2,a),.2]],look:[-1,-1]},.9);letter(x,px,py,.6+a*.4,-a*3,t,1-a*.5);sparks(x,t,px,py,10)})}
+ else if(k==4){cam(x,1.0,540,1000,x=>{base(x,1.8);beam(x,[MP[0]+40,MP[1]-420],[MO[0]-100,MO[1]+60],t,.6);beam(x,[FP[0]-40,FP[1]-420],[MO[0]+100,MO[1]+60],t,.6);P(x,PM,MP[0],MP[1],{talk:eM,A:[[.3,.3],[2.4,.2]],look:[1,-1]},.9);P(x,PF,FP[0],FP[1],{A:[[.3,.3],[2.4,.2]],look:[-1,-1]},.9)})}
+ else{cam(x,1.0,540,1000,x=>{base(x,1.6);beam(x,[MP[0]+40,MP[1]-420],[MO[0]-100,MO[1]+60],t,.5);beam(x,[FP[0]-40,FP[1]-420],[MO[0]+100,MO[1]+60],t,.5);P(x,PM,MP[0],MP[1],{A:[[.3,.3],[2.4,.2]],look:[1,-1]},.9);P(x,PF,FP[0],FP[1],{A:[[.3,.3],[2.4,.2]],look:[-1,-1]},.9)})}
+ x.fillStyle=lin(x,0,1300,0,1920,[0,'rgba(0,0,0,0)'],[1,'rgba(0,0,0,.85)']);x.fillRect(0,1340,W,580);lyric(x,D,t,{ink:'#ffffff',edge:'rgba(0,0,0,.95)',rom:'#e8e8e8'});title(x,t,'چاند کی چٹھی','Chaand Ki Chitthi',D,'#ffffff');fadeio(x,D,t,'#000');return x.c.toDataURL('image/jpeg',.94)};

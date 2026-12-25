@@ -3,6 +3,10 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Chaand Ki Chitthi | M | ed2_m = hm_omega .6, em_alex .4 |
+| 2026-12-25 | Chaand Ki Chitthi | F | ed2_f = hf_beta .6, ff_siwis .4 |
+| 2026-12-25 | Pahaadon Ka Geet | solo male | ed3 = hm_omega .65, am_michael .35 |
+| 2026-12-25 | Titli Ka Safar | solo female | ed1 = hf_alpha .6, ef_dora .4 |
 | 2026-12-25 | How does a rainbow form? | narrator | el3 = af_heart .55, ff_siwis .45 |
 | 2026-12-25 | Why does ice float on water? | narrator | el2 = am_puck .5, bm_fable .5 |
 | 2026-12-25 | Why do we hiccup? | narrator | el1 = af_heart .55, af_nova .45 |

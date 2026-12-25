@@ -5,6 +5,9 @@ Each run adds its song here so titles, hooks and story worlds don't repeat.
 
 | Date | Title | Mood | Key / BPM | World | Hook |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 (evening) duet | Chaand Ki Chitthi (چاند کی چٹھی) | Tender longing turning to hope, duet nazm | D minor / 68 | Black night, white sign-figures on two rooftops send a letter to the moon and back (style relationship-picto) | Faasle bahut hain, par chaand ek hai |
+| 2026-12-25 (evening) solo male | Pahaadon Ka Geet (پہاڑوں کا گیت) | Warm, calm sunrise, solo male recitation | F major / 62 | Paper-cut mountains at sunrise, a boy calls and the hills echo (style paper-history) | Har patthar mera hamraaz hai |
+| 2026-12-25 (evening) solo female | Titli Ka Safar (تتلی کا سفر) | Gentle wonder, solo female recitation | G major / 58 | Cosy anime room, street and city, a girl follows a butterfly (style anime-recap) | Titli ne kaha, khwaab saath rakhna |
 | 2026-12-25 (daily) duet | Kaagaz Ki Kashti (کاغذ کی کشتی) | Happy friendship duet nazm | C major / 76 | Rainy night city street, two friends race paper boats in the flooded gutter (style what-if) | "Naav doobi, par hansi tairti rahi" | Voice: duet dkd3_m = hm_psi .65 + am_echo .35, dkd3_f = hf_beta .6 + af_kore .4 |
 | 2026-12-25 (daily) solo male | Dak Babu Ka Intezaar (ڈاک بابو کا انتظار) | Warm longing turning to friendship, solo male recitation | E minor / 66 | Hill post office village, postman climbs for an old man with no letters, writes two words, chai at sunset (style history-storybook) | "Do lafz the: main hoon" | Voice: solo male dkd2_m = hm_omega .65 + bm_lewis .35 |
 | 2026-12-25 (daily) solo female | Barf Ka Taara (برف کا تارا) | Wonder, quiet winter solo female recitation | A minor / 60 | Snowy night valley in ink wash, a snowflake becomes a crimson star (style ink-wash) | "Barf ka taara, dil ka taara" | Voice: solo female dkd1_f = hf_alpha .6 + af_nova .4 |
