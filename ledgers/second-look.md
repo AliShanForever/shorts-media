@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | The Dot That Says You Are Here | life tip: plan from an honest starting point, then take the next step | oil-painted desk, city map, red dot, pencil, hourglass, lamp | Mark the dot. Walk one street. | slk3 = af_heart .5, af_bella .5 |
+| 2026-12-25 | Bamboo Grows 91 cm a Day. Here's the Hidden Part | mindset shift: hidden preparation (rhizomes) behind fast growth; Guinness 91 cm/day | doodle bamboo stalk, ruler, trophy, rhizomes, bar chart, calendar, watering can | Feed the roots. | slk2 = am_fenrir .5, am_puck .5 |
+| 2026-12-25 | Put Your Shoes By the Door | habit tip: if-then plans (implementation intentions, 94 studies, d=0.65) | paper-cut sneakers, door, mat, clock, dot grid | Decide when. Decide where. | slk1 = af_heart .55, bf_lily .45 |
 | 2026-12-25 | Miss Once, Never Twice | habit tip: one missed day is fine, never miss twice | a chain of coins with one missing | Miss once. Never twice. | twice = am_puck .5, am_michael .5 |
 | 2026-12-25 | The Failed Glue That Became Post-it Notes | a failed weak glue (1968, Spencer Silver, 3M) became Post-it Notes: keep your failures | yellow sticky notes, a book, an hourglass, a block on a wall | Keep them. | postit = af_heart .55, bf_isabella .45 |
 | 2026-12-25 | This Coin Is Already Spent | sunk cost fallacy: judge by the next step, not what you already paid | gold coins dropping into a wooden slot, three pillars, one ivory coin | Keep your next one. | sunk = bm_george .55, am_fenrir .45 |

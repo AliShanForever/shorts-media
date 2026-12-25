@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | The Dot That Says You Are Here | narrator | slk3 = af_heart .5, af_bella .5 |
+| 2026-12-25 | Bamboo Grows 91 cm a Day | narrator | slk2 = am_fenrir .5, am_puck .5 |
+| 2026-12-25 | Put Your Shoes By the Door | narrator | slk1 = af_heart .55, bf_lily .45 |
 | 2026-12-25 | Kaagaz Ki Kashti | female | dkd3_f = hf_beta .6, af_kore .4 |
 | 2026-12-25 | Kaagaz Ki Kashti | male | dkd3_m = hm_psi .65, am_echo .35 |
 | 2026-12-25 | Dak Babu Ka Intezaar | reciter male | dkd2_m = hm_omega .65, bm_lewis .35 |
