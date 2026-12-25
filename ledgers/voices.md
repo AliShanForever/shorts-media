@@ -3,6 +3,10 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Kaagaz Ki Kashti | female | dkd3_f = hf_beta .6, af_kore .4 |
+| 2026-12-25 | Kaagaz Ki Kashti | male | dkd3_m = hm_psi .65, am_echo .35 |
+| 2026-12-25 | Dak Babu Ka Intezaar | reciter male | dkd2_m = hm_omega .65, bm_lewis .35 |
+| 2026-12-25 | Barf Ka Taara | singer female | dkd1_f = hf_alpha .6, af_nova .4 |
 | 2026-12-25 | Why does thunder come after lightning? | narrator | lan3 = af_heart .55, af_aoede .45 |
 | 2026-12-25 | Why do we get deja vu? | narrator | lan2 = am_michael .5, bm_fable .5 |
 | 2026-12-25 | Why is the ocean salty? | narrator | lan1 = af_heart .55, bf_emma .45 |
