@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-25 | Miss Once, Never Twice | narrator | twice = am_puck .5, am_michael .5 |
+| 2026-12-25 | The Failed Glue That Became Post-it Notes | narrator | postit = af_heart .55, bf_isabella .45 |
+| 2026-12-25 | This Coin Is Already Spent | narrator | sunk = bm_george .55, am_fenrir .45 |
 | 2026-12-25 | Patton Ki Baarish | female | dkd3_f = hf_beta .6, ef_dora .4 |
 | 2026-12-25 | Patton Ki Baarish | male | dkd3_m = hm_psi .6, am_eric .4 |
 | 2026-12-25 | Sabr Ka Bagh | reciter male | dkd2_m = hm_omega .65, pm_alex .35 |
