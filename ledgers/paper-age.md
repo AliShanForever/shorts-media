@@ -11,3 +11,4 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-26 | The Colony That Broke Scotland | Darien scheme, Scotland and Panama, 1698 to 1707 | film-darien | making |
 | 2026-12-26 | The War Against the Emus | Emu War, Western Australia, 1932 | film-emu-war | making |
 | 2026-12-26 | The Castaway Who Had to Ask an Empress | Daikokuya Kodayu, Japanese castaway in Russia, 1782 to 1828 | film-kodayu | making |
+| 2026-12-26 | The Man Who Stole a Warship to Free His Family | Robert Smalls, the Planter, Charleston, South Carolina, 1862 to 1915 | film-robert-smalls | making |
