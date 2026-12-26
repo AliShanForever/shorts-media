@@ -3,6 +3,10 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-26 | Pehli Baarish solo | singer female | da_f = hf_beta .6, af_aoede .4 |
+| 2026-12-26 | Diye Ka Safar solo | singer male | db_m = hm_omega .6, bm_fable .4 |
+| 2026-12-26 | Do Chai duet | male | dc_m = hm_psi .6, bm_fable .4 |
+| 2026-12-26 | Do Chai duet | female | dc_f = hf_alpha .6, af_bella .4 |
 | 2026-12-26 | Why deserts show water | narrator | la_n = af_heart .5, af_sarah .5 |
 | 2026-12-26 | Forgetting curve | narrator | lb_n = am_michael .5, bm_george .5 |
 | 2026-12-26 | Walking in circles | narrator | lc_n = af_heart .55, af_kore .45 |

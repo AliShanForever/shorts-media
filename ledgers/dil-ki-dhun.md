@@ -5,6 +5,9 @@ Each run adds its song here so titles, hooks and story worlds don't repeat.
 
 | Date | Title | Mood | Key / BPM | World | Hook |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 (10:40) | Pehli Baarish Ki Khushboo | Happy/dreamy | C major / 88 | Rainy garden, first rain | "Pehli baarish, mitti mehki" |
+| 2026-12-26 (10:40) | Diye Ka Safar | Hopeful | D minor / 80 | Storybook night path | "Chhoti si lau ne, sabko ghar diya" |
+| 2026-12-26 (10:40) | Do Chai, Ek Shaam | Happy/warm | G major / 96 | Rooftop evening with chai | "Do chai, ek shaam, dosti ke naam" |
 | 2026-12-25 (evening) duet | Chaand Ki Chitthi (چاند کی چٹھی) | Tender longing turning to hope, duet nazm | D minor / 68 | Black night, white sign-figures on two rooftops send a letter to the moon and back (style relationship-picto) | Faasle bahut hain, par chaand ek hai |
 | 2026-12-25 (evening) solo male | Pahaadon Ka Geet (پہاڑوں کا گیت) | Warm, calm sunrise, solo male recitation | F major / 62 | Paper-cut mountains at sunrise, a boy calls and the hills echo (style paper-history) | Har patthar mera hamraaz hai |
 | 2026-12-25 (evening) solo female | Titli Ka Safar (تتلی کا سفر) | Gentle wonder, solo female recitation | G major / 58 | Cosy anime room, street and city, a girl follows a butterfly (style anime-recap) | Titli ne kaha, khwaab saath rakhna |
