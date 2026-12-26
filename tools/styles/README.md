@@ -17,14 +17,28 @@
 
 ## Cover (thumbnail): every video needs one (Ali, 2026-12-26)
 The cover is what earns the click. It is a poster, not a leftover frame. Plan it with the story, before drawing.
+**Pick ONE layout per cover, from what the most-viewed videos in these niches share (checked 2026-12-26). Use the layout, never anyone's actual picture, character, logo or wording.** Within a run each cover of a brand uses a different layout.
+| Layout | When | How |
+|---|---|---|
+| **1. Big face** | a person or animal drives the story | head fills a third to half of the cover, looking at us or at the odd thing, one clear feeling. A real expression beats a scream |
+| **2. One thing on flat colour** | explainers, tips, brand 4 | the subject alone on a single bright flat colour (yellow, white, sky, coral). Draw it as a cover pose at t 99 with no backdrop |
+| **3. Arrow** | one detail is the surprise | layout 1 or 2 plus one curved red arrow to that detail: `--arrow x1,y1,x2,y2`. One arrow, never more, and never at nothing |
+| **4. Big against tiny** | rivals, danger, scale | a huge one and a tiny one in the same picture: roaring lion and calm mouse, giant wave and one boat |
+| **5. Two worlds** | before and after, right and wrong, two sides | cold dark half against warm bright half: `--split B.jpg` |
+| **6. No words** | the picture is already unbelievable | `--plain`. Only when it passes the one-second test without the title |
+
+Best starting points: Jungle Ka Boss 1 and 4; Lantern Tales 2 and 3; Second Look Daily 2, 3 and 5 (objects only, no faces); Paper Age History 1, 4 and 6.
+**Score it at phone size, 1 point each; under 5, redo once:** (a) I can say what it shows in one second; (b) one subject, not three; (c) it raises a question; (d) the subject stands out from the background (bright on dark or dark on bright); (e) at most 3 words, 5 at the very most, and they add to the title instead of repeating it; (f) it is true to the video.
+Bottom right stays empty on 16:9 covers: YouTube puts the length there.
+
 - **One subject, very large**, with a strong feeling or something odd happening to it: shocked, laughing, caught, broken, too big, too small. Faceless brands use the main object at its strangest moment.
-- **2 to 5 words** that open a question the video answers. Not the title again, never a full sentence. Good: "STOP / YAWNING!", "GAJAR CHOR / KAUN?". Weak: "Yawning facts". It must be true: never promise something the video does not show.
+- **2 to 3 words, 5 at most,** that open a question the video answers. Not the title again, never a full sentence. Good: "STOP / YAWNING!", "GAJAR CHOR / KAUN?". Weak: "Yawning facts". It must be true: never promise something the video does not show.
 - **Bright and simple:** the last line sits on a colour slab. Change the slab colour within a run (#ffe11f, #ff3b30, #35e0ff, #7dff5a, #ffd1e0) so the profile grid does not look the same.
 - Words never cover a face. No small text, no real people, no logos.
 
 Make it: `python3 cover.py NAME --t 3.2 --text "LINE ONE|LINE TWO" --focus .5,.3 --zoom 1.5` writes `NAME.cover.jpg` (1080x1920). It draws NAME.js without captions. `--focus` is the face or main object in the frame (0 to 1), not the body. Options: `--slab '#ff3b30'`, `--ring .5,.7,.13` (circle a detail), `--pos bottom`. If NAME.js draws its own caption text instead of drawCap, skip that text when `window.NOCAP` is set. If no moment is strong enough, add a cover pose to NAME.js, for example when t is 99, and use `--t 99`.
 Check a brand's covers together, once: `python3 cover.py --sheet A.cover.jpg B.cover.jpg C.cover.jpg`, then look at `covers.jpg`. It is phone size: if you cannot read the words or tell what the picture is in one second, redo that cover once.
-Long 16:9 films: the paper-history-film skill draws its own 1280x720 thumbnail.
+Long 16:9 films: draw the picture without words, then `cover.py --img art.png --size 1280x720 --side left --text "..." --focus x,y --out thumb.jpg`, and the tall cover from the same or a stronger picture. Same layouts and score.
 
 ## Engines
 - **toon**: `toon(x, look, pose)` draws at feet 0,0, about 600 tall. `look` is a name from `LOOKS` (picture: `cast2d.jpg`) or `{...LOOKS.west, hatC:'#333', topC:'#246'}`. Change hair, clothes, hat, colours and skin so every video has new people. Pose: `mood` (happy proud laughing sad worried angry shocked smug sleepy neutral), `talk` 0..1 (use `env(D,t,'A')`), `open` (use `blink`), `look:[x,y]`, `turn` -1..1, `head`, `lean`, `hop`, `walk` phase, `A:[[upper,lower],[upper,lower]]` arm angles from hanging down, outward positive (0 screen left), `flip`, `s`. It returns both hand positions, for props. Tops: hoodie suit vest tee shirt uniform dress robe fur cape bare none. Heads: human round lion wolf bear rabbit monkey fox elephant. Sheru in 2D is `sheru2d`.
