@@ -3,6 +3,14 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-26 | Sheru Ka Gurrr | narrator | ja_n = hm_psi .6, im_nicola .4 |
+| 2026-12-26 | Sheru Ka Gurrr | Dhaari zebra | ja_z = hf_alpha .6, ff_siwis .4 |
+| 2026-12-26 | Dada Ka Taaj | narrator | jb_n = hf_alpha .6, if_sara .4 |
+| 2026-12-26 | Dada Ka Taaj | Dada | jb_d = hm_psi .6, bm_lewis .4 |
+| 2026-12-26 | Dada Ka Taaj | Pinky | jb_p = hf_beta .6, bf_lily .4 |
+| 2026-12-26 | Bholu Ka Gaana | Bholu | jc_b = hm_psi .6, am_michael .4 |
+| 2026-12-26 | Bholu Ka Gaana | Chor | jc_c = hm_omega .6, pm_alex .4 |
+| 2026-12-26 | Bholu Ka Gaana | Aunty | jc_a = hf_alpha .6, bf_lily .4 |
 | 2026-12-25 | The Cracked Bowl | narrator | es1 = af_heart .55, af_kore .45 |
 | 2026-12-25 | One Degree Off | narrator | es2 = bm_george .6, am_puck .4 |
 | 2026-12-25 | Closest to the Sun, Coldest Season | narrator | es3 = af_heart .5, af_sarah .5 |
