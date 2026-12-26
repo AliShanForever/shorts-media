@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 (10:40) | The 3.99 Trap | left-digit effect: 3.99 reads as three-something | price tag, number line, penny and dollar | Say the next dollar out loud. | af_heart .5, bf_isabella .5 |
+| 2026-12-26 (10:40) | The Wind Tunnel in a Bicycle Shop | Wright brothers tested small before the big leap | chalkboard, tiny wings, wind tunnel | Test small. Fail cheap. Then fly. | bm_fable .5, am_fenrir .5 |
+| 2026-12-26 (10:40) | Tomorrow's First Task | write tomorrow's first small step tonight | index card, mug, clock | Write the first step tonight. | af_heart .5, bf_emma .5 |
 | 2026-12-25 | The Cracked Bowl (STYLE paper-finance) | setbacks mended on purpose become the best part | cardstock bowl, gold line, topographic paper map | Mend it. Don't hide it. | af_heart .55, af_kore .45 |
 | 2026-12-25 | One Degree Off (STYLE space-2d) | a tiny early drift becomes a huge miss; correct early | rocket, planet, compass | Correct early. | bm_george .6, am_puck .4 |
 | 2026-12-25 | Closest to the Sun, Coldest Season (STYLE realistic-space) | check the real cause before fixing | Earth, tilt axis, distance bars | Find the cause first. | af_heart .5, af_sarah .5 |

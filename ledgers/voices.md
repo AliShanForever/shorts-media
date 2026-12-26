@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-26 | The 3.99 Trap | narrator | sa_n = af_heart .5, bf_isabella .5 |
+| 2026-12-26 | Wind Tunnel bike shop | narrator | sb_n = bm_fable .5, am_fenrir .5 |
+| 2026-12-26 | Tomorrow's First Task | narrator | sc_n = af_heart .5, bf_emma .5 |
 | 2026-12-26 | Pehli Baarish solo | singer female | da_f = hf_beta .6, af_aoede .4 |
 | 2026-12-26 | Diye Ka Safar solo | singer male | db_m = hm_omega .6, bm_fable .4 |
 | 2026-12-26 | Do Chai duet | male | dc_m = hm_psi .6, bm_fable .4 |
