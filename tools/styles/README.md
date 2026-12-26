@@ -53,5 +53,5 @@ Long 16:9 films: draw the picture without words, then `cover.py --img art.png --
 Hook in the first 2 seconds, a new shot every 2 to 4 seconds, close-ups mixed with wides, someone acting in every shot, camera always drifting, props that move. Add detail to sets and props for each story: the presets are a starting point, not the finished picture. No text in the picture except captions and what the style allows.
 
 ## Limits
-**No religious persons, ever, for every brand (Ali, 2026-12-26):** no prophets, their families or companions, gods, saints, popes, priests, monks, imams or religious scholars, of any religion, drawn, voiced, named or on a cover, and no story about religion, pilgrimage, miracles or holy places. Choose another topic instead.
+**No holy figures, for every brand (Ali, 2026-12-26):** never show, voice or put on a cover any prophet, the families or companions of prophets, God or gods, angels, or similar holy figures of any religion, and make no story about them. Kings, rulers and ordinary people of any faith are fine, and so are buildings in the background.
 Original people and characters only. No real people's likeness, no known characters, no copying a creator's videos or naming them. No gore, weapons aimed at people, politics, conspiracy claims as fact, weight or calorie targets, medical or investment advice. Check facts with WebSearch.
