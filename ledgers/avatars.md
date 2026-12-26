@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-26 (10:40) | Why do deserts show water that isn't there? (STYLE ink-wash; visual metaphor) | Desert traveller in grey ink wash (original) | walking, shocked pointing, ray diagram with crimson light path, photo frame |
+| 2026-12-26 (10:40) | Why do we forget so fast? The forgetting curve (STYLE finance-doodle) | Doodle stick figure (original) | thought bubble, syllable cards, drawn curve, review ticks, calendar |
+| 2026-12-26 (10:40) | Why do lost people walk in circles? (STYLE army-cartoon) | Soldier hiker in camouflage (original) | map, GPS trail views, sun and cloud, pointing at landmark |
 | 2026-12-25 (evening) | How does a rainbow form? (STYLE history-flash) | Roman teacher and sultan student (flat vector, original) | clouds clearing, white beam hiding colours, raindrop ray in-bounce-out, colour fan, rainbow behind teacher, dotted arc of drops |
 | 2026-12-25 (evening) | Why does ice float on water? (STYLE stick-current) | Meme stick figure with blue cap (original) | glass with ice cubes, sinking stone, hexagon water-molecule ring, density tanks, lake with fish, city rooftop |
 | 2026-12-25 (evening) | Why do we hiccup? (STYLE vector-health) | Flat-vector presenter in red sweater (original) | hic burst, torso cutaway with moving diaphragm, glottis snap, fast vs slow eating split, minutes vs days split |

@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-26 | Why deserts show water | narrator | la_n = af_heart .5, af_sarah .5 |
+| 2026-12-26 | Forgetting curve | narrator | lb_n = am_michael .5, bm_george .5 |
+| 2026-12-26 | Walking in circles | narrator | lc_n = af_heart .55, af_kore .45 |
 | 2026-12-26 | Sheru Ka Gurrr | narrator | ja_n = hm_psi .6, im_nicola .4 |
 | 2026-12-26 | Sheru Ka Gurrr | Dhaari zebra | ja_z = hf_alpha .6, ff_siwis .4 |
 | 2026-12-26 | Dada Ka Taaj | narrator | jb_n = hf_alpha .6, if_sara .4 |
