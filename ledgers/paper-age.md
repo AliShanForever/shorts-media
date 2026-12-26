@@ -8,7 +8,7 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-26 | The Year Summer Never Came | Tambora eruption, 1815 to 1817, world | media-longform | posted |
 | 2026-12-26 | The King Who Broke the Price of Gold | Mansa Musa's journey, Mali and Cairo, 1324 (version B posted, cover layout 2, flat blue; version A, big face, not used) | film-mansa-musa | posted |
 | 2026-12-26 | The Summer They Could Not Stop Dancing | Dancing plague, Strasbourg, 1518 | film-dancing-plague | rejected (Ali: no religious persons or stories) |
-| 2026-12-26 | The Colony That Broke Scotland | Darien scheme, Scotland and Panama, 1698 to 1707 | film-darien | making |
+| 2026-12-26 | The Colony That Broke Scotland | Darien scheme, Scotland and Panama, 1698 to 1707 (cover layout 5, two worlds) | film-darien | approved |
 | 2026-12-26 | The War Against the Emus | Emu War, Western Australia, 1932 | film-emu-war | making |
 | 2026-12-26 | The Castaway Who Asked an Empress for the Way Home | Daikokuya Kodayu, Japanese castaway in Russia, 1782 to 1828 | film-kodayu | posted (cover: 4, big against tiny) |
 | 2026-12-26 | The Man Who Stole a Warship to Free His Family | Robert Smalls, the Planter, Charleston, South Carolina, 1862 to 1915 (cover layout 1, big face) | film-robert-smalls | posted |
