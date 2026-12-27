@@ -14,4 +14,4 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-26 | The Man Who Stole a Warship to Free His Family | Robert Smalls, the Planter, Charleston, South Carolina, 1862 to 1915 (cover layout 1, big face) | film-robert-smalls | posted |
 | 2026-12-26 | The Man Who Sold the Eiffel Tower | Victor Lustig, Paris and USA, 1925 to 1947 | film-eiffel | waiting (cover layout 2, one thing on flat yellow) |
 | 2026-12-26 | The Carpenter Who Found Where Ships Were | John Harrison and longitude, England, 1707 to 1776 | film-longitude | waiting (cover layout 1, big face) |
-| 2026-12-27 | The Pirate Queen Who Beat an Empire and Retired | Zheng Yi Sao (Ching Shih), South China coast, 1801 to 1844 | film-pirate-queen | making |
+| 2026-12-27 | The Pirate Queen Who Beat an Empire and Retired | Zheng Yi Sao (Ching Shih), South China coast, 1801 to 1844 | film-pirate-queen | waiting (cover layout 4, big against tiny) |
