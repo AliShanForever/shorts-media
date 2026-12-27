@@ -13,4 +13,4 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-26 | The Castaway Who Asked an Empress for the Way Home | Daikokuya Kodayu, Japanese castaway in Russia, 1782 to 1828 | film-kodayu | posted (cover: 4, big against tiny) |
 | 2026-12-26 | The Man Who Stole a Warship to Free His Family | Robert Smalls, the Planter, Charleston, South Carolina, 1862 to 1915 (cover layout 1, big face) | film-robert-smalls | posted |
 | 2026-12-26 | The Man Who Sold the Eiffel Tower | Victor Lustig, Paris and USA, 1925 to 1947 | film-eiffel | waiting (cover layout 2, one thing on flat yellow) |
-| 2026-12-26 | The Carpenter Who Found Where Ships Were | John Harrison and longitude, England, 1707 to 1776 | film-longitude | planned |
+| 2026-12-26 | The Carpenter Who Found Where Ships Were | John Harrison and longitude, England, 1707 to 1776 | film-longitude | making |
