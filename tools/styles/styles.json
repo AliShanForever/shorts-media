@@ -1046,5 +1046,235 @@
   ],
   "rule": "Paper collage on old newsprint or map, black-and-white halftone cutouts with torn white edges, tape, stamp, red string, tan and ink with one hot red and mustard. Labels of 1 to 4 words. 12 fps. Parts: worlds/collage.js.",
   "ready": true
+ },
+ {
+  "id": "cpp-ninja-anime",
+  "folder": "CPP 3D STYLES",
+  "file": "529 NINJA ANIME",
+  "engine": "cpp",
+  "look": [
+   "night"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"night\": read tools/cpp/README.md. Cel shading, ink outlines, night or dusk places (EVENING, SUNSET), rim light, big poses, fast moves held for a beat.",
+  "ready": true
+ },
+ {
+  "id": "cpp-anime",
+  "folder": "CPP 3D STYLES",
+  "file": "489 ANIME",
+  "engine": "cpp",
+  "look": [
+   "day"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"day\": read tools/cpp/README.md. Bright cinematic anime: cel shading, ink outlines, warm daylight, close-ups on the strongest expression.",
+  "ready": true
+ },
+ {
+  "id": "cpp-clay",
+  "folder": "CPP 3D STYLES",
+  "file": "4 CLAY FROG",
+  "engine": "cpp",
+  "look": [
+   "clay"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"clay\": read tools/cpp/README.md. Soft thumb-pressed clay with blurred backgrounds: round shapes, slow heavy moves, close-ups.",
+  "ready": true
+ },
+ {
+  "id": "cpp-pixel",
+  "folder": "CPP 3D STYLES",
+  "file": "535 PIXEL ART",
+  "engine": "cpp",
+  "look": [
+   "pixel"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"pixel\": read tools/cpp/README.md. Chunky pixels: big simple shapes, wide shots and few small details, bold colours. No face closer than width 1.3.",
+  "ready": true
+ },
+ {
+  "id": "cpp-felt",
+  "folder": "CPP 3D STYLES",
+  "file": "419 NEEDLE FELT",
+  "engine": "cpp",
+  "look": [
+   "felt"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"felt\": read tools/cpp/README.md. Fluffy wool puppets with a soft blurred background: gentle stories, warm light, close-ups that show the fibres.",
+  "ready": true
+ },
+ {
+  "id": "cpp-origami",
+  "folder": "CPP 3D STYLES",
+  "file": "279 ORIGAMI",
+  "engine": "cpp",
+  "look": [
+   "origami"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"origami\": read tools/cpp/README.md. Folded paper facets: flat bright papers, clear silhouettes, things that open, fold and lift.",
+  "ready": true
+ },
+ {
+  "id": "cpp-woodblock",
+  "folder": "CPP 3D STYLES",
+  "file": "305 WOODBLOCK",
+  "engine": "cpp",
+  "look": [
+   "woodblock"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"woodblock\": read tools/cpp/README.md. Old print on paper: ink lines, hatched shadows, muted colours. History, nature, sea, rain, sunset.",
+  "ready": true
+ },
+ {
+  "id": "cpp-comic",
+  "folder": "CPP 3D STYLES",
+  "file": "594 COMIC STRIP",
+  "engine": "cpp",
+  "look": [
+   "comic"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"comic\": read tools/cpp/README.md. Thick ink outlines, flat colour, dot shadows: jokes, setup then punch line, big reactions.",
+  "ready": true
+ },
+ {
+  "id": "cpp-voxel",
+  "folder": "CPP 3D STYLES",
+  "file": "234 VOXEL",
+  "engine": "cpp",
+  "look": [
+   "voxel"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"voxel\": read tools/cpp/README.md. Everything built from cubes: wide and medium shots, building, stacking, falling. No face closer than width 1.5.",
+  "ready": true
+ },
+ {
+  "id": "cpp-neon",
+  "folder": "CPP 3D STYLES",
+  "file": "341 NEON",
+  "engine": "cpp",
+  "look": [
+   "neon"
+  ],
+  "set": [
+   "any"
+  ],
+  "pal": "any",
+  "finish": "none",
+  "audio": "sfx",
+  "topics": "any story that suits the look",
+  "brands": [
+   "jungle-ka-boss",
+   "lantern-tales",
+   "second-look"
+  ],
+  "rule": "C++ kit, look \"neon\": read tools/cpp/README.md. Dark scene with cyan light from the left and pink from the right, glowing edges: mystery, city night, technology, mind.",
+  "ready": true
  }
 ]
