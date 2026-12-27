@@ -3,6 +3,19 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-27 | The Tomato That Fixed Focus | narrator | sl3_n = af_heart .65, bf_emma .35 |
+| 2026-12-27 | The Stone That Spoke Three Ways | narrator | sl2_n = am_michael .55, bm_fable .45 |
+| 2026-12-27 | The Red Line on Every Ship | narrator | sl1_n = af_heart .5, af_nova .5 |
+| 2026-12-27 | How Do Bats Fly in the Dark Without Crashing? | narrator | ln3_n = bm_george .55, bm_fable .45 |
+| 2026-12-27 | Why Does the Moon Look Huge Near the Horizon? | narrator | ln2_n = af_heart .6, bf_isabella .4 |
+| 2026-12-27 | Why Does Music Give You Chills? | narrator | ln1_n = am_fenrir .6, am_michael .4 |
+| 2026-12-27 | Kulfi Ka Muqabla: Jaldi Ka Kaam Shaitan Ka | narrator | jk3_n = hf_alpha .6, af_bella .4 |
+| 2026-12-27 | Kulfi Ka Muqabla: Jaldi Ka Kaam Shaitan Ka | Gajraj elephant | jk3_gajraj = hm_psi .55, am_onyx .45 |
+| 2026-12-27 | Sheru Ki Slide: Dar Lage Toh Bhi Chalo | narrator | jk2_n = hf_alpha .55, af_sarah .45 |
+| 2026-12-27 | Sheru Ki Slide: Dar Lage Toh Bhi Chalo | Hathi baby elephant | jk2_hathi = hf_beta .6, af_bella .4 |
+| 2026-12-27 | Purani Gali Ki Ghanti: Bhoot Ya Bachcha? | narrator | jk1_n = hf_beta .6, ef_dora .4 |
+| 2026-12-27 | Purani Gali Ki Ghanti: Bhoot Ya Bachcha? | Lala monkey | jk1_lala = hm_psi .55, am_eric .45 |
+| 2026-12-27 | Purani Gali Ki Ghanti: Bhoot Ya Bachcha? | Chunmun kid | jk1_kid = hf_alpha .65, af_kore .35 |
 | 2026-12-26 | The 3.99 Trap | narrator | sa_n = af_heart .5, bf_isabella .5 |
 | 2026-12-26 | Wind Tunnel bike shop | narrator | sb_n = bm_fable .5, am_fenrir .5 |
 | 2026-12-26 | Tomorrow's First Task | narrator | sc_n = af_heart .5, bf_emma .5 |

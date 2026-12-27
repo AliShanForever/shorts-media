@@ -214,5 +214,59 @@
 "brand": "second-look",
 "date": "2026-12-26",
 "video": "Tomorrow's First Task"
+},
+{
+"id": "wolf-history",
+"brand": "jungle-ka-boss",
+"date": "2026-12-27",
+"video": "Sheru Ka Bhoot Wala Mela"
+},
+{
+"id": "3d-cartoon",
+"brand": "jungle-ka-boss",
+"date": "2026-12-27",
+"video": "Billi Ki Pehli Udaan"
+},
+{
+"id": "wild-west",
+"brand": "jungle-ka-boss",
+"date": "2026-12-27",
+"video": "Titli Aur Tala"
+},
+{
+"id": "dark-documentary",
+"brand": "lantern-tales",
+"date": "2026-12-27",
+"video": "Why do we get goosebumps at music"
+},
+{
+"id": "pov-money",
+"brand": "lantern-tales",
+"date": "2026-12-27",
+"video": "Why does the sun look huge near the horizon"
+},
+{
+"id": "what-if",
+"brand": "lantern-tales",
+"date": "2026-12-27",
+"video": "How do bats find their way in the dark"
+},
+{
+"id": "ink-wash",
+"brand": "second-look",
+"date": "2026-12-27",
+"video": "The Empty Jar"
+},
+{
+"id": "paper-history",
+"brand": "second-look",
+"date": "2026-12-27",
+"video": "The Last Page"
+},
+{
+"id": "finance-doodle",
+"brand": "second-look",
+"date": "2026-12-27",
+"video": "The Open Door"
 }
 ]

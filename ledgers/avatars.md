@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-27 (10:40) | How do bats fly in the dark? Echolocation (STYLE what-if; visual metaphor) | White-head man in yellow hoodie (what-if cast) and a purple bat | ultrasound rings, wall echo, near and far walls, bat close-up, bat swooping |
+| 2026-12-27 (10:40) | Why does the Moon look huge near the horizon? The Moon illusion (STYLE pov-money; visual metaphor) | POV guy in olive raincoat (original) | giant moon over city, two equal moons, fingernail vs moon, question marks, distance guess lines |
+| 2026-12-27 (10:40) | Why does a song give you chills? Musical frisson and dopamine (STYLE dark-documentary; visual metaphor) | Mask-face man in grey with headphones (original) | headphones, waveform peak, glowing brain, rising line chart, goosebump arm, row of masks |
 | 2026-12-26 (10:40) | Why do deserts show water that isn't there? (STYLE ink-wash; visual metaphor) | Desert traveller in grey ink wash (original) | walking, shocked pointing, ray diagram with crimson light path, photo frame |
 | 2026-12-26 (10:40) | Why do we forget so fast? The forgetting curve (STYLE finance-doodle) | Doodle stick figure (original) | thought bubble, syllable cards, drawn curve, review ticks, calendar |
 | 2026-12-26 (10:40) | Why do lost people walk in circles? (STYLE army-cartoon) | Soldier hiker in camouflage (original) | map, GPS trail views, sun and cloud, pointing at landmark |

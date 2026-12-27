@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 (10:40) | The Tomato That Fixed Focus (STYLE finance-doodle) | focus tip: one task per timed block (Pomodoro, Cirillo) | tomato kitchen timer, scribbles, 25:00 display, work and break bars, checklist | Pick one task. Set a timer. Start badly. | af_heart .65, bf_emma .35 |
+| 2026-12-27 (10:40) | The Stone That Spoke Three Ways (STYLE paper-history) | learning tip: start from the part you can already read (Rosetta Stone) | paper stone with three bands, golden key, dunes, pyramids | Start with the part you can already read. | am_michael .55, bm_fable .45 |
+| 2026-12-27 (10:40) | The Red Line on Every Ship (STYLE ink-wash) | know your limit before the storm: the Plimsoll load line (1876) | ink ship, crates, crimson load line, water level, brush | Decide your limit before the storm, not in it. | af_heart .5, af_nova .5 |
 | 2026-12-26 (10:40) | The 3.99 Trap | left-digit effect: 3.99 reads as three-something | price tag, number line, penny and dollar | Say the next dollar out loud. | af_heart .5, bf_isabella .5 |
 | 2026-12-26 (10:40) | The Wind Tunnel in a Bicycle Shop | Wright brothers tested small before the big leap | chalkboard, tiny wings, wind tunnel | Test small. Fail cheap. Then fly. | bm_fable .5, am_fenrir .5 |
 | 2026-12-26 (10:40) | Tomorrow's First Task | write tomorrow's first small step tonight | index card, mug, clock | Write the first step tonight. | af_heart .5, bf_emma .5 |
