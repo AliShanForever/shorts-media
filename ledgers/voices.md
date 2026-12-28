@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-28 | Why Does Popcorn Explode? | narrator | lt1_N = am_puck .55, bm_george .45 |
+| 2026-12-28 | Why Is the Sea Salty but Rivers Are Not? | narrator | lt2_N = af_heart .5, af_aoede .5 |
+| 2026-12-28 | Why Do Your Ears Pop on a Plane? | narrator | lt3_N = am_fenrir .5, bm_george .5 (oldest pair reused) |
 | 2026-12-28 | Sheru Ka Tohfa: Chhota Button, Bada Dil | Bhalu bear | jk1_B = hm_psi .6, pm_alex .4 |
 | 2026-12-28 | Sheru Ka Tohfa: Chhota Button, Bada Dil | Chinki cat | jk1_C = hf_beta .6, af_heart .4 |
 | 2026-12-28 | Sheru Aur Aaina: Pani Mein Dushman? | Chikoo monkey | jk2_K = hf_alpha .6, af_nova .4 |

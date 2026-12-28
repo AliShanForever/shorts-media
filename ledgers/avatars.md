@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-28 (06:33) | Why does popcorn pop? (STYLE cpp-neon) | Cinema usher (original, red cap and vest) | big kernel in a pan, cutaway window with water and steam, pop burst, dry kernel |
+| 2026-12-28 (06:33) | Why is the sea salty but rivers are not? (STYLE cpp-origami; visual metaphor) | Girl guide in teal hoodie (original) | paper mountain, rain, river with salt cubes, vapour rising, sea filling with salt |
+| 2026-12-28 (06:33) | Why do your ears pop on a plane? (STYLE stick-modern; visual metaphor) | Stick traveller in blue cap and yellow tee (original) | plane seat and window, ear cutaway, Eustachian tube, climbing plane, tube opens |
 | 2026-12-28 (10:40) | Why do we blush? Blood vessels widen near the skin (STYLE cpp-neon; visual metaphor) | Girl in teal hoodie and boy in yellow tee (neon stage, original) | stage walk, widening vessel tubes with red cells, face close-up turning pink, book of Darwin, hearts, namaste |
 | 2026-12-28 (10:40) | Why does honey almost never spoil? (STYLE cpp-origami; visual metaphor) | Origami bee and honey jar (objects, original) | jar, clay pot and pyramid, bee fanning nectar, microbes shrinking, pH bar, lid closing |
 | 2026-12-28 (10:40) | Why do flamingos stand on one leg? The sling-like leg, 2017 study (STYLE stick-modern; visual metaphor) | Stick man in blue cap and a pink flamingo (original) | wobbling on one leg, leg sling diagram, muscle effort bars, warm glow, falling over |
