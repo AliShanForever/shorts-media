@@ -1,0 +1,8 @@
+{"lead":1.1,"tail":1.5,"voices":{"S":"hm_omega:1","M":"hm_psi:.6,am_puck:.4","C":"hf_beta:.55,af_nova:.45"},"lines":[
+["S",0.88,"hi","सब एक के ऊपर एक चढ़ो! सबसे ऊँचा टावर बनेगा।","Sab ek ke upar ek chadho! Sabse uncha tower banega.",0.5],
+["M",0.92,"hi","बॉस, थोड़ा हिल रहा है।","Boss, thoda hil raha hai.",0.4],
+["S",0.88,"hi","चुप! मेरा टावर कभी नहीं गिरता।","Chup! Mera tower kabhi nahi girta.",0.5],
+["C",0.92,"hi","मैं भी आ जाऊँ?","Main bhi aa jaun?",0.35],
+["S",0.88,"hi","नहीं! नहीं! रुको!","Nahi! Nahi! Ruko!",3.0],
+["C",0.92,"hi","सॉरी बॉस। पर मैं तो सबसे हल्का था!","Sorry boss. Par main to sabse halka tha!",0.5],
+["S",0.86,"hi","सही कहा। बोझ उतना ही लो, जितना उठा सको।","Sahi kaha. Bojh utna hi lo, jitna utha sako.",0.3]]}

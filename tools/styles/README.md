@@ -1,6 +1,8 @@
-# Styles kit: Drive styles (Ali, 2026-12-25) and the ten C++ looks (Ali, 2026-12-28)
+# Styles kit: Drive styles (Ali, 2026-12-25), the ten C++ looks and the four cartoon styles (Ali, 2026-12-28)
 
-**Engine `cpp` = Ali's ten favourite C++ looks: follow `tools/cpp/README.md`** for the scene file, stills, render and cover art. Everything else here (covers, limits, quality, voices) applies to them too. `pick_style.py` gives EVERY video a C++ look (Ali, 2026-12-28). The Drive styles below are only the fallback when a C++ video still fails after one fix: `pick_style.py ... --cpp 0`.
+**Engine `cartoon` = stickman, neon, island, tumble: follow `tools/cartoon/README.md`.** They share the rotation with the C++ looks.
+
+**Engine `cpp` = Ali's ten favourite C++ looks: follow `tools/cpp/README.md`** for the scene file, stills, render and cover art. Everything else here (covers, limits, quality, voices) applies to them too. `pick_style.py` gives EVERY video a C++ look or a cartoon style (Ali, 2026-12-28). The Drive styles below are only the fallback when a C++ or cartoon video still fails after one fix: `pick_style.py ... --cpp 0`.
 
 49 prompt documents from Ali's Drive folder "ALL PROMPTS", turned into settings in `styles.json`. 45 can be drawn in code. The 4 photoreal ones with living things or cities (`"ready": false`) need an AI video tool and are never picked. This kit replaces the avatar look, the studio look, director, inked, anime and drawn-template styles as defaults.
 
