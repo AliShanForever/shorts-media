@@ -3,6 +3,17 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-28 | The Stool You Built Yourself | narrator/role | s1_n = am_michael .55, bm_lewis .45 |
+| 2026-12-28 | The Lighthouse That Walked Away | narrator/role | s2_n = af_heart .6, af_jessica .4 |
+| 2026-12-28 | The Jar That Took 66 Days | narrator/role | s3_n = bm_fable .55, am_eric .45 |
+| 2026-12-28 | Why Does Your Face Turn Red | narrator/role | l1_n = af_heart .6, ff_siwis .4 |
+| 2026-12-28 | Why Does Honey Never Spoil | narrator/role | l2_n = am_puck .55, bm_george .45 |
+| 2026-12-28 | Why Do Flamingos Stand On One Leg | narrator/role | l3_n = af_heart .65, bf_alice .35 |
+| 2026-12-28 | Chhaata Aur Chhutki | narrator/role | j1_K Chhutki = hf_beta .6, ff_siwis .4 |
+| 2026-12-28 | Chhat Pe Saaya | narrator/role | j2_C Chintu = hm_psi .55, am_echo .45 |
+| 2026-12-28 | Chhat Pe Saaya | narrator/role | j2_B Bunty = hf_alpha .6, af_nova .4 |
+| 2026-12-28 | Patang Ka Pecha | narrator/role | j3_W Bhediya = hm_psi .55, am_fenrir .45 |
+| 2026-12-28 | Patang Ka Pecha | narrator/role | j3_B Bunty = hf_alpha .6, bf_emma .4 |
 | 2026-12-27 | The Tomato That Fixed Focus | narrator | sl3_n = af_heart .65, bf_emma .35 |
 | 2026-12-27 | The Stone That Spoke Three Ways | narrator | sl2_n = am_michael .55, bm_fable .45 |
 | 2026-12-27 | The Red Line on Every Ship | narrator | sl1_n = af_heart .5, af_nova .5 |

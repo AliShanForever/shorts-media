@@ -268,5 +268,59 @@
 "brand": "second-look",
 "date": "2026-12-27",
 "video": "The Open Door"
+},
+{
+"id": "cpp-voxel",
+"brand": "jungle-ka-boss",
+"date": "2026-12-28",
+"video": "Chhaata Aur Chuhiya"
+},
+{
+"id": "cpp-woodblock",
+"brand": "jungle-ka-boss",
+"date": "2026-12-28",
+"video": "Chhat Pe Saaya"
+},
+{
+"id": "stick-medieval",
+"brand": "jungle-ka-boss",
+"date": "2026-12-28",
+"video": "Patang Ka Pecha"
+},
+{
+"id": "cpp-neon",
+"brand": "lantern-tales",
+"date": "2026-12-28",
+"video": "Why Do We Blush?"
+},
+{
+"id": "cpp-origami",
+"brand": "lantern-tales",
+"date": "2026-12-28",
+"video": "Why Does Honey Never Spoil?"
+},
+{
+"id": "stick-modern",
+"brand": "lantern-tales",
+"date": "2026-12-28",
+"video": "Why Do Flamingos Stand on One Leg?"
+},
+{
+"id": "cpp-felt",
+"brand": "second-look",
+"date": "2026-12-28",
+"video": "The Stool You Built Yourself"
+},
+{
+"id": "cpp-pixel",
+"brand": "second-look",
+"date": "2026-12-28",
+"video": "The Lighthouse That Walked Away"
+},
+{
+"id": "oil-painting",
+"brand": "second-look",
+"date": "2026-12-28",
+"video": "The Jar That Took 66 Days"
 }
 ]

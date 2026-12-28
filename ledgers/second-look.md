@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 (10:40) | The Stool You Built Yourself (STYLE cpp-felt) | IKEA effect: you value what you build, if you finish it (Norton, Mochon, Ariely 2011) | felt stools, coin stacks, hex key, heart | Finish it. Then love it. | s1_n = am_michael .55, bm_lewis .45 |
+| 2026-12-28 (10:40) | The Lighthouse That Walked Away (STYLE cpp-pixel) | when you cannot change the sea, move: Cape Hatteras Lighthouse 1999 (NPS) | pixel lighthouse, sea, rollers | Can't change the sea? Change where you stand. | s2_n = af_heart .6, af_jessica .4 |
+| 2026-12-28 (10:40) | The Jar That Took 66 Days (STYLE oil-painting) | habits take 66 days on average, a miss is fine (Lally, UCL) | oil-painted jar, marbles, calendar | One marble a day. Keep going. | s3_n = bm_fable .55, am_eric .45 |
 | 2026-12-27 (10:40) | The Tomato That Fixed Focus (STYLE finance-doodle) | focus tip: one task per timed block (Pomodoro, Cirillo) | tomato kitchen timer, scribbles, 25:00 display, work and break bars, checklist | Pick one task. Set a timer. Start badly. | af_heart .65, bf_emma .35 |
 | 2026-12-27 (10:40) | The Stone That Spoke Three Ways (STYLE paper-history) | learning tip: start from the part you can already read (Rosetta Stone) | paper stone with three bands, golden key, dunes, pyramids | Start with the part you can already read. | am_michael .55, bm_fable .45 |
 | 2026-12-27 (10:40) | The Red Line on Every Ship (STYLE ink-wash) | know your limit before the storm: the Plimsoll load line (1876) | ink ship, crates, crimson load line, water level, brush | Decide your limit before the storm, not in it. | af_heart .5, af_nova .5 |

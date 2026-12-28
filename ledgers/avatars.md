@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-28 (10:40) | Why do we blush? Blood vessels widen near the skin (STYLE cpp-neon; visual metaphor) | Girl in teal hoodie and boy in yellow tee (neon stage, original) | stage walk, widening vessel tubes with red cells, face close-up turning pink, book of Darwin, hearts, namaste |
+| 2026-12-28 (10:40) | Why does honey almost never spoil? (STYLE cpp-origami; visual metaphor) | Origami bee and honey jar (objects, original) | jar, clay pot and pyramid, bee fanning nectar, microbes shrinking, pH bar, lid closing |
+| 2026-12-28 (10:40) | Why do flamingos stand on one leg? The sling-like leg, 2017 study (STYLE stick-modern; visual metaphor) | Stick man in blue cap and a pink flamingo (original) | wobbling on one leg, leg sling diagram, muscle effort bars, warm glow, falling over |
 | 2026-12-27 (10:40) | How do bats fly in the dark? Echolocation (STYLE what-if; visual metaphor) | White-head man in yellow hoodie (what-if cast) and a purple bat | ultrasound rings, wall echo, near and far walls, bat close-up, bat swooping |
 | 2026-12-27 (10:40) | Why does the Moon look huge near the horizon? The Moon illusion (STYLE pov-money; visual metaphor) | POV guy in olive raincoat (original) | giant moon over city, two equal moons, fingernail vs moon, question marks, distance guess lines |
 | 2026-12-27 (10:40) | Why does a song give you chills? Musical frisson and dopamine (STYLE dark-documentary; visual metaphor) | Mask-face man in grey with headphones (original) | headphones, waveform peak, glowing brain, rising line chart, goosebump arm, row of masks |
