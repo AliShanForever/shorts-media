@@ -15,4 +15,4 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-26 | The Man Who Sold the Eiffel Tower | Victor Lustig, Paris and USA, 1925 to 1947 | film-eiffel | waiting (cover layout 2, one thing on flat yellow) |
 | 2026-12-26 | The Carpenter Who Found Where Ships Were | John Harrison and longitude, England, 1707 to 1776 | film-longitude | waiting (cover layout 1, big face) |
 | 2026-12-27 | The Pirate Queen Who Beat an Empire and Retired | Zheng Yi Sao (Ching Shih), South China coast, 1801 to 1844 | film-pirate-queen | posted (cover layout 4, big against tiny) |
-| 2026-12-28 | The Warship That Sank on Its First Day | Vasa, Stockholm, Sweden, 1625 to 1628, raised 1961 | film-vasa | waiting (cover layout 2, sinking ship on flat red) |
+| 2026-12-28 | The Warship That Sank on Its First Day | Vasa, Stockholm, Sweden, 1625 to 1628, raised 1961 | film-vasa | posted (cover layout 2, sinking ship on flat red) |
