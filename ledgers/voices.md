@@ -3,6 +3,11 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-28 | Sheru Ka Tohfa: Chhota Button, Bada Dil | Bhalu bear | jk1_B = hm_psi .6, pm_alex .4 |
+| 2026-12-28 | Sheru Ka Tohfa: Chhota Button, Bada Dil | Chinki cat | jk1_C = hf_beta .6, af_heart .4 |
+| 2026-12-28 | Sheru Aur Aaina: Pani Mein Dushman? | Chikoo monkey | jk2_K = hf_alpha .6, af_nova .4 |
+| 2026-12-28 | Rassi Kheench: Akal Ya Taakat? | Bheem elephant | jk3_B = hm_psi .6, am_echo .4 |
+| 2026-12-28 | Rassi Kheench: Akal Ya Taakat? | Cheenti Rani | jk3_C = hf_alpha .55, if_sara .45 |
 | 2026-12-28 | The Stool You Built Yourself | narrator/role | s1_n = am_michael .55, bm_lewis .45 |
 | 2026-12-28 | The Lighthouse That Walked Away | narrator/role | s2_n = af_heart .6, af_jessica .4 |
 | 2026-12-28 | The Jar That Took 66 Days | narrator/role | s3_n = bm_fable .55, am_eric .45 |

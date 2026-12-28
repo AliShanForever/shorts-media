@@ -322,5 +322,59 @@
 "brand": "second-look",
 "date": "2026-12-28",
 "video": "The Jar That Took 66 Days"
+},
+{
+"id": "cpp-voxel",
+"brand": "jungle-ka-boss",
+"date": "2026-12-28",
+"video": "Sheru Ka Tohfa: Chhota Button"
+},
+{
+"id": "cpp-woodblock",
+"brand": "jungle-ka-boss",
+"date": "2026-12-28",
+"video": "Sheru Aur Aaina: Pani Mein Dushman"
+},
+{
+"id": "stick-medieval",
+"brand": "jungle-ka-boss",
+"date": "2026-12-28",
+"video": "Rassi Kheench: Akal Ya Taakat"
+},
+{
+"id": "cpp-neon",
+"brand": "lantern-tales",
+"date": "2026-12-28",
+"video": "Why Does Popcorn Pop?"
+},
+{
+"id": "cpp-origami",
+"brand": "lantern-tales",
+"date": "2026-12-28",
+"video": "Why Is the Ocean Salty?"
+},
+{
+"id": "stick-modern",
+"brand": "lantern-tales",
+"date": "2026-12-28",
+"video": "Why Do Your Ears Pop on a Plane?"
+},
+{
+"id": "cpp-felt",
+"brand": "second-look",
+"date": "2026-12-28",
+"video": "The Kite That Needs the Wind"
+},
+{
+"id": "cpp-pixel",
+"brand": "second-look",
+"date": "2026-12-28",
+"video": "The Missing Puzzle Piece"
+},
+{
+"id": "oil-painting",
+"brand": "second-look",
+"date": "2026-12-28",
+"video": "Fold It 42 Times"
 }
 ]
