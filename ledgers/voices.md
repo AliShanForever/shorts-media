@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-28 | The Kite That Needs the Wind | narrator | sl1_N = af_heart .6, af_bella .4 |
+| 2026-12-28 | The Missing Puzzle Piece | narrator | sl2_N = bm_fable .55, am_puck .45 |
+| 2026-12-28 | Fold It 42 Times | narrator | sl3_N = af_heart .6, af_sarah .4 |
 | 2026-12-28 | Why Does Popcorn Explode? | narrator | lt1_N = am_puck .55, bm_george .45 |
 | 2026-12-28 | Why Is the Sea Salty but Rivers Are Not? | narrator | lt2_N = af_heart .5, af_aoede .5 |
 | 2026-12-28 | Why Do Your Ears Pop on a Plane? | narrator | lt3_N = am_fenrir .5, bm_george .5 (oldest pair reused) |

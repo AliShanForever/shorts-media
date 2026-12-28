@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 (06:41) | The Kite That Needs the Wind (STYLE cpp-felt) | mindset shift: resistance and a tether are what let a kite rise | felt kite, string, peg, wind streaks, flat colours | Next time something pushes back, ask what it could lift. | af_heart .6, af_bella .4 |
+| 2026-12-28 (06:41) | The Missing Puzzle Piece (STYLE cpp-pixel) | psychology tip: unfinished tasks nag (Zeigarnik); a specific plan quiets them (Masicampo and Baumeister 2011) | pixel jigsaw board with one hole, notepad, pencil, clock | Write down when and where you will finish it. | bm_fable .55, am_puck .45 |
+| 2026-12-28 (06:41) | Fold It 42 Times (STYLE oil-painting) | mindset: doubling and compounding, small early steps look like nothing | oil-painted paper sheet, paper stack, ruler, tower reaching the Moon, mahogany desk | Small steps double up. Start folding. | af_heart .6, af_sarah .4 |
 | 2026-12-28 (10:40) | The Stool You Built Yourself (STYLE cpp-felt) | IKEA effect: you value what you build, if you finish it (Norton, Mochon, Ariely 2011) | felt stools, coin stacks, hex key, heart | Finish it. Then love it. | s1_n = am_michael .55, bm_lewis .45 |
 | 2026-12-28 (10:40) | The Lighthouse That Walked Away (STYLE cpp-pixel) | when you cannot change the sea, move: Cape Hatteras Lighthouse 1999 (NPS) | pixel lighthouse, sea, rollers | Can't change the sea? Change where you stand. | s2_n = af_heart .6, af_jessica .4 |
 | 2026-12-28 (10:40) | The Jar That Took 66 Days (STYLE oil-painting) | habits take 66 days on average, a miss is fine (Lally, UCL) | oil-painted jar, marbles, calendar | One marble a day. Keep going. | s3_n = bm_fable .55, am_eric .45 |
