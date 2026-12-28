@@ -1,11 +1,11 @@
-"""Which style each video uses. Two of every three videos get one of Ali's ten C++ looks (2026-12-28), the third a Drive style.
+"""Which style each video uses. Every video gets one of Ali's ten C++ looks (Ali, 2026-12-28); Drive styles are the fallback.
 Least-used first, never one of the brand's last 3, no style twice in a day while others are free.
 usage: python3 pick_style.py REPO BRAND "VIDEO TITLE" ["TITLE 2" ...] [--dry] [--cpp N]     prints one style per title and records it in ledgers/style-used.json
---cpp N: the first N titles use a C++ look (default: two thirds, rounded up; 0 = Drive styles only)"""
+--cpp N: the first N titles use a C++ look (default: all; 0 = Drive styles only, for a C++ video that failed twice)"""
 import json,sys,os,datetime,random
 a=sys.argv[1:];dry='--dry' in a;a=[x for x in a if x!='--dry'];N=None
 if '--cpp' in a:i=a.index('--cpp');N=int(a[i+1]);del a[i:i+2]
-repo,brand,titles=a[0],a[1],a[2:];N=-(-len(titles)*2//3) if N is None else N
+repo,brand,titles=a[0],a[1],a[2:];N=len(titles) if N is None else N
 S=[s for s in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'styles.json'))) if s['ready'] and brand in s['brands']]
 if not S:sys.exit('unknown brand '+brand)
 f=os.path.join(repo,'ledgers/style-used.json');U=json.load(open(f)) if os.path.exists(f) else [];day=str(datetime.date.today());random.Random(brand).shuffle(S)
