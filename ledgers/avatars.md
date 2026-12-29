@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-29 (10:40) | Why do we shiver when we are cold? Hypothalamus and muscle heat (STYLE toon-stickman; visual metaphor) | Stick friends Nia (teal hoodie) and Tom (orange jacket) in a rainy city (original) | shivering in the rain, brain thermostat with thermometer, signals to muscles, twitching muscle with heat sparks, warm dawn |
+| 2026-12-29 (10:40) | Why does the sea rise and fall every day? Tides and the Moon (STYLE toon-island; visual metaphor) | Low-poly island with a tide pole, moon and dock (original, objects) | island sinking and rising against the sea, moon glowing, tide pole, dusk camera moves |
+| 2026-12-29 (10:40) | How can a firefly glow without burning? Luciferin, luciferase and oxygen make cold light (STYLE toon-neon; visual metaphor) | Neon-tube firefly (original, objects) | glowing firefly, tail with luciferin hexagons, enzyme and oxygen meeting, light burst beside a cool thermometer, blinking swarm |
 | 2026-12-28 (06:33) | Why does popcorn pop? (STYLE cpp-neon) | Cinema usher (original, red cap and vest) | big kernel in a pan, cutaway window with water and steam, pop burst, dry kernel |
 | 2026-12-28 (06:33) | Why is the sea salty but rivers are not? (STYLE cpp-origami; visual metaphor) | Girl guide in teal hoodie (original) | paper mountain, rain, river with salt cubes, vapour rising, sea filling with salt |
 | 2026-12-28 (06:33) | Why do your ears pop on a plane? (STYLE stick-modern; visual metaphor) | Stick traveller in blue cap and yellow tee (original) | plane seat and window, ear cutaway, Eustachian tube, climbing plane, tube opens |

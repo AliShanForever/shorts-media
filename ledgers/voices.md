@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-29 | Why Do We Shiver When We Are Cold? | narrator | lt3_N = am_puck .5, bm_fable .5 |
+| 2026-12-29 | Why Does the Sea Rise and Fall Every Day? | narrator | lt2_N = af_heart .6, bf_lily .4 |
+| 2026-12-29 | How Can a Firefly Glow Without Burning? | narrator | lt1_N = am_puck .5, am_fenrir .5 |
 | 2026-12-29 | Sheru Ka Teeka: Darr Chubhan Se Bada | Dr Bhalu | jk3_D = hm_psi .55, bm_lewis .45 |
 | 2026-12-29 | Sheru Ka Teeka: Darr Chubhan Se Bada | Chinki rabbit | jk3_K = hf_alpha .65, if_sara .35 |
 | 2026-12-29 | Kaagaz Ki Naav: Sone Se Zyada Halki | Mooni cat | jk2_M = hf_beta .6, bf_isabella .4 |
