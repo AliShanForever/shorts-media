@@ -3,6 +3,9 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-29 | The Dough That Needed a Rest | narrator | sl3_N = af_heart .5, af_sky .5 |
+| 2026-12-29 | Sleep On It: The Pillow That Solves Problems | narrator | sl2_N = am_michael .5, am_puck .5 |
+| 2026-12-29 | The Rubber Band Rule: Stretch, Do Not Snap | narrator | sl1_N = af_heart .5, af_nicole .5 |
 | 2026-12-29 | Why Do We Shiver When We Are Cold? | narrator | lt3_N = am_puck .5, bm_fable .5 |
 | 2026-12-29 | Why Does the Sea Rise and Fall Every Day? | narrator | lt2_N = af_heart .6, bf_lily .4 |
 | 2026-12-29 | How Can a Firefly Glow Without Burning? | narrator | lt1_N = am_puck .5, am_fenrir .5 |

@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 (10:40) | The Dough That Needed a Rest (STYLE cpp-clay) | mindset: rest is part of the work; resting dough relaxes gluten (K-State autolyse) | clay dough ball, rolling pin, tea towel, clock, heart | Rest is part of the work. | sl3_N = af_heart .5, af_sky .5 |
+| 2026-12-29 (10:40) | Sleep On It: The Pillow That Solves Problems (STYLE cpp-ninja-anime) | life tip: sleep helps insight (Wagner et al., Nature 2004); write the problem down, then rest | bed, pillow, bedside lamp, moon window, thought orbs, clock, notebook, morning light bulb | Let the morning have a go. | sl2_N = am_michael .5, am_puck .5 |
+| 2026-12-29 (10:40) | The Rubber Band Rule (STYLE cpp-neon) | mindset shift: stretch a little past comfortable, not so far it snaps | neon slingshot fork, pink rubber band, glowing ball, gold pegs, star target | Stretch. Then let go. | sl1_N = af_heart .5, af_nicole .5 |
 | 2026-12-28 (06:41) | The Kite That Needs the Wind (STYLE cpp-felt) | mindset shift: resistance and a tether are what let a kite rise | felt kite, string, peg, wind streaks, flat colours | Next time something pushes back, ask what it could lift. | af_heart .6, af_bella .4 |
 | 2026-12-28 (06:41) | The Missing Puzzle Piece (STYLE cpp-pixel) | psychology tip: unfinished tasks nag (Zeigarnik); a specific plan quiets them (Masicampo and Baumeister 2011) | pixel jigsaw board with one hole, notepad, pencil, clock | Write down when and where you will finish it. | bm_fable .55, am_puck .45 |
 | 2026-12-28 (06:41) | Fold It 42 Times (STYLE oil-painting) | mindset: doubling and compounding, small early steps look like nothing | oil-painted paper sheet, paper stack, ruler, tower reaching the Moon, mahogany desk | Small steps double up. Start folding. | af_heart .6, af_sarah .4 |
