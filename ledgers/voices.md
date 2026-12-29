@@ -3,6 +3,11 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-29 | Sheru Ka Teeka: Darr Chubhan Se Bada | Dr Bhalu | jk3_D = hm_psi .55, bm_lewis .45 |
+| 2026-12-29 | Sheru Ka Teeka: Darr Chubhan Se Bada | Chinki rabbit | jk3_K = hf_alpha .65, if_sara .35 |
+| 2026-12-29 | Kaagaz Ki Naav: Sone Se Zyada Halki | Mooni cat | jk2_M = hf_beta .6, bf_isabella .4 |
+| 2026-12-29 | Aam Kiska? Dost Ka Tower | Chotu chick | jk1_C = hf_beta .6, af_sarah .4 |
+| 2026-12-29 | Aam Kiska? Dost Ka Tower | Gabbu monkey | jk1_M = hm_psi .6, am_onyx .4 |
 | 2026-12-28 | The Kite That Needs the Wind | narrator | sl1_N = af_heart .6, af_bella .4 |
 | 2026-12-28 | The Missing Puzzle Piece | narrator | sl2_N = bm_fable .55, am_puck .45 |
 | 2026-12-28 | Fold It 42 Times | narrator | sl3_N = af_heart .6, af_sarah .4 |
