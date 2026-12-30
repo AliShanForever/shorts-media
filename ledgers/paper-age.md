@@ -19,4 +19,4 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-28 | The Worst Copper Seller in History? | Ea-nasir and Nanni, Ur (Iraq) and Dilmun, about 1750 BC | film-ea-nasir | posted (cover layout 5, two worlds) |
 | 2026-12-29 | The Alphabet a King Made in Secret | King Sejong and Hangul, Korea, 1443 to 1946 | film-hangul | posted (cover layout 1, big face of the king on gold) |
 | 2026-12-30 | The Last Wedding in Greenland | Norse Greenland, Erik the Red to the Hvalsey wedding, 985 to about 1450 | film-greenland | posted (cover layout 4, big iceberg against a tiny couple) |
-| 2026-12-30 | The Bear Who Joined the Army | Wojtek the bear and the Polish 22nd Artillery Supply Company, Iran, Italy, Scotland, 1942 to 1963 | film-wojtek | making |
+| 2026-12-30 | The Bear Who Joined the Army | Wojtek the bear and the Polish 22nd Artillery Supply Company, Iran, Italy, Scotland, 1942 to 1963 | film-wojtek | posted (cover layout 1, big face of the bear on flat blue) |
