@@ -1,5 +1,5 @@
 # Voice recipe ledger (never reuse a recipe from the last 40 rows)
-Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sheru plain hm_omega 0.88 is exempt.
+From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices" in tools/styles/README.md. If every pair for a role is used, take the oldest and change its weights. Sheru plain st:9 is exempt. Older rows are Kokoro blends (voice:weight,voice:weight).
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |

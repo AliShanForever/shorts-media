@@ -50,6 +50,19 @@ Long 16:9 films: draw the picture without words, then `cover.py --img art.png --
 - `finish(x, name, t)`: grain sepia grey ink oil none. Call before captions. For ink draw the crimson parts after it.
 - **beast** `worlds/savanna.js`: lion(), zebra(), grass, acacia; call `load()` first. New animals: copy zebra() and change the parts. **paper** `worlds/papercut.js`. **collage** `worlds/collage.js`: halftone(), cutout(), torn(), strip(), tape(). **shader** `worlds/space.js`. **stick** extras `worlds/knights.js`: castle, horse, rider, helm. **3d**: `tools/avatar` models, demo `examples/pixar_carrot.js`. Each world file also holds its approved 5 s demo in `frame(t)`, 1920x1080: redraw for 1080x1920, never just crop.
 
+## Voices (Ali, 2026-12-30: use the Supertonic 3 samples he heard in all Shorts)
+Recipes in the spec: `"st:1"` or a blend `"st:1:.7,st:4:.3"`. IDs 0-4 are women, 5-9 men; each speaks English (`en`) and Hindi (`hi`, Devanagari text).
+| Who | Base voice (.65 to .8) | Partner |
+|---|---|---|
+| Lantern Tales narrator, woman | st:1 lively | another 0-4 |
+| Lantern Tales narrator, man | st:7 mid-pitch | another 5-9 |
+| Second Look narrator, man | st:6 deep | another 5-9 |
+| Second Look narrator, woman | st:4 calm | another 0-4 |
+| Sheru, always | plain `st:9`, no blend | none |
+| Titu and other male friends | st:7, st:5 or st:8 | another 5-8 |
+| Women, children, Dadi | st:0 to st:4 | another 0-4 |
+Alternate woman and man narrators. Speeds: narrators and Sheru 0.76, other characters 0.78, elders 0.72. Speak whole words, no digits. Give odd names a simple spelling in the TTS text ("tapeetum") and the right one in the caption. If setup printed "Supertonic missing", use the old Kokoro blends that run (Sheru plain hm_omega 0.88) and say so in the report. Paper Age History stays on Kokoro af_heart 0.88, because its names need exact IPA.
+
 ## Audio column
 `sfx` = voice plus natural sound, no music. `paper` = voice plus paper sounds, no music. `rumble` = voice plus low space tone. `music` = voice, effects and music that fits the mood. Exception: Dil Ki Dhun keeps soft music under the nazm.
 

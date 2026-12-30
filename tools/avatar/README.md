@@ -3,7 +3,7 @@
 Style approved by Ali on 2026-12-23 from three samples: `examples/sheru.js`, `examples/jugnu.js`, `examples/lantern.js`. Match their look: soft clay-like 3D, big round eyes, fur and mane tufts, simple rich sets, close-ups mixed with wides, a new shot every 2 to 4 seconds.
 
 ## Steps
-1. `bash setup.sh WORK`, then work in WORK. Voices need Kokoro (story-shorts skill, `scripts/setup.sh`).
+1. `bash setup.sh WORK`, then work in WORK. Voices: `bash tools/styles/voice_setup.sh` (Supertonic 3, plus Kokoro for songs and fallback).
 2. `NAME.spec.json` for every video (format at the top of `voices.py`), then `python3 voices.py NAME1 NAME2 ...` in one call. It resamples to 48 kHz itself.
 3. `NAME.js`: copy the nearest example. It must set `window.load` and `window.frame(t)`, load `NAME.json`, and import from `./lib.js` and `./avatars.js`. The same `t` must always give the same picture. Hang shots, acting and sound on the times in `sents`.
 4. Stills: `npx esbuild NAME.js --bundle --minify --outfile=NAME.b.js --log-level=error && node r.js NAME still 1,3,5,8 && bash sheet.sh NAME 8 250`, then look at `sheet_NAME.jpg`.
