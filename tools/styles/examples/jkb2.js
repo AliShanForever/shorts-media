@@ -1,0 +1,23 @@
+// Jungle Ka Boss: Chuski Ki Pehli Chhalaang, style stick-medieval
+import{X,W,H,PI,ss,lerp,clamp,back,at,ell,curve,rr,poly,blob,lin,rad}from'./s2.js';import{toon,LOOKS}from'./toon.js';import{backdrop,finish}from'./sets.js';import{env,blink,capsFrom,drawCap}from'./lib.js';import{castle,tree,hut,helm}from'./knights.js';
+let D,C,T,E,B;window.load=async()=>{D=await fetch('jkb2.json').then(r=>r.json());C=capsFrom(D);T=D.sents.map(s=>s[1]);E=D.sents.map(s=>s[2]);B=backdrop('village','bright',{seed:5})};
+const cam=(x,z,cx,cy,f)=>{x.save();x.translate(W/2,900);x.scale(z,z);x.translate(-cx,-cy);f(x);x.restore()};
+const SH={...LOOKS.sheru2d,hat:'helmet',hatC:'#d9a83c',top:'vest',topC:'#c22d25',shirt:'#f6f1e6'},SHW={...SH,pants:'#6d86a6',topC:'#8a2a28'};
+const CH={...LOOKS.rabbit2d,hat:'cap',hatC:'#c0392b',top:'vest',topC:'#4a7fc4',shirt:'#f1ece6',size:.92};
+const P=(x,l,px,py,p,s=1)=>at(x,px,py,1,0,x=>toon(x,l,{s,...p}));
+function scene(x,t,deep,ox=0){x.drawImage(B,-160-ox,0);at(x,880-ox,1236,1.25,0,castle);at(x,980-ox,1250,1,0,tree);at(x,70-ox,1250,.9,0,tree);
+ if(deep){rr(x,400,1262,380,220,0,lin(x,0,1262,0,1462,[0,'#2a1d2e'],[1,'#07050a']),'#1b1420',8);for(let i=0;i<5;i++)poly(x,[[455+i*58,1262],[470+i*58,1300],[500+i*58,1262]],'#3b2a2a','#1b1420',4);x.fillStyle='rgba(180,170,210,.12)';for(let i=0;i<4;i++)ell(x,520+i*60,1330+Math.sin(t*2+i)*14,34,12,'rgba(200,190,230,.14)')}
+ else{rr(x,455,1290,270,40,16,'#5a3a22');ell(x,590,1318,130,22,'#4fa6d9','#1b1420',5);ell(x,560,1314,60,8,'rgba(255,255,255,.4)');for(let i=0;i<3;i++)ell(x,520+i*60+Math.sin(t*3+i)*8,1318,16+i*4,5,null,'rgba(255,255,255,.7)',3)}}
+const stem=(x,u)=>{for(let i=0;i<10;i++){const a=i/10*PI*2+u*3,r=30+u*140;ell(x,590+Math.cos(a)*r*.9,1300-Math.abs(Math.sin(a))*r*1.5*(1-u*.4),10-u*6,null,`rgba(210,235,255,${.9*(1-u)})`)}};
+window.frame=t=>{const x=X,sh=T.findLastIndex(q=>t>=q-.1),j0=E[5]+.05,J=D.sents[5][2]+1.2,eC=env(D,t,'C'),eS=env(D,t,'S'),jt=clamp((t-j0)/1.15),af=t>j0+.55,deep=t<j0+.5,sp=E[6]+.3,u7=clamp((t-sp)/1.0);
+ let cz=1,cx=540,cy=1000,ch,sx=800,sy=1360;
+ if(t<T[1]-.1){const u=t-T[0];cam(x,1.05+u*.04,500,1000,x=>{scene(x,t,true);P(x,CH,330+Math.sin(t*40)*3,1340,{mood:'worried',talk:0,A:[[.3,.4],[.3,.4]],look:[1,.4],lean:.04},1.15);P(x,SH,170,1350,{mood:'smug',turn:.3},1)})}
+ else if(t<T[2]-.1){cam(x,1.45,420,960,x=>{scene(x,t,true);P(x,CH,330,1345,{mood:'worried',talk:eC,open:blink(t,[T[1]+1]),look:[1,.5],A:[[.5,.7],[.5,.7]],lean:.05+Math.sin(t*35)*.01},1.3)})}
+ else if(t<T[3]-.1){cam(x,1.4,300,980,x=>{scene(x,t,true);P(x,SH,300,1350,{mood:'happy',talk:eS,turn:.2,A:[[.3,.4],[.6,1.2]],head:Math.sin(t*3)*.05},1.3);P(x,CH,560,1370,{mood:'worried',look:[-1,0]},.9)})}
+ else if(t<T[4]-.1){cam(x,1.6,360,1000,x=>{scene(x,t,true);P(x,CH,330,1345,{mood:'shocked',talk:eC,look:[-1,0],A:[[.9,1],[.9,1]],hop:Math.max(0,Math.sin((t-T[3])*8))*18},1.3)})}
+ else if(t<T[5]-.1){const u=t-T[4];cam(x,1.45+u*.02,300,980,x=>{scene(x,t,true);P(x,SH,300,1350,{mood:'happy',talk:eS,turn:.15,A:[[.4,.3],[1.2,1.0+Math.sin(t*5)*.2]],head:Math.sin(t*3)*.04},1.3)})}
+ else if(t<j0){const u=t-T[5];cam(x,1.3,420,1010,x=>{scene(x,t,true);P(x,CH,330-ss(0,1,u)*0,1345,{mood:u<1?'worried':'proud',talk:eC,A:[[.4,.5],[.4,.5]],open:u<.9?1:0,lean:.05},1.3);P(x,SH,160,1360,{mood:'happy',look:[1,0]},1)})}
+ else if(t<sp-.2){const px=lerp(300,810,jt),py=1345-Math.sin(jt*PI)*330;cam(x,lerp(1.1,.95,jt),lerp(480,620,jt),940,x=>{scene(x,t,deep,0);if(jt>.05&&jt<.55)stem(x,0);P(x,SH,150,1360,{mood:'shocked',look:[1,-1]},1);P(x,CH,px,py,{mood:'laughing',A:[[2.4,.2],[2.4,.2]],walk:jt<.1?t*20:undefined,wamt:.0,hop:0,lean:-.1,talk:.8},1.0)})}
+ else if(t<D.sents[7][1]-.1){const w=clamp((t-D.sents[6][2])/1.2),px=lerp(200,590,ss(.0,.45,w)),py=1360-Math.sin(clamp(w*1.6)*PI)*200*(w<.65?1:0);cam(x,1.0,560,1020,x=>{scene(x,t,false);P(x,CH,880,1350,{mood:'laughing',talk:.5,A:[[.5,.4],[.5,.4]],hop:Math.abs(Math.sin(t*10))*20},1);P(x,t<D.sents[6][2]?SH:SHW,px,py,{mood:w>.5?'shocked':'happy',talk:eS},1);if(w>.45&&w<1)for(let i=0;i<9;i++){const k=clamp((w-.45)*2),a=i/9*PI;ell(x,590+Math.cos(a)*120*k,1320-Math.sin(a)*(160+(i%3)*50)*Math.sin(k*PI),12,null,'rgba(120,190,240,.9)','#1b1420',3)}})}
+ else{cam(x,1.5,420,980,x=>{scene(x,t,false);P(x,SHW,420,1360,{mood:'proud',talk:eS,A:[[.4,.4],[1.9,.4]],head:Math.sin(t*3)*.04},1.35);for(let i=0;i<4;i++){const k=((t*1.2+i/4)%1);ell(x,360+i*40,1100+k*260,6,9,'rgba(130,190,240,.8)')}P(x,CH,820,1380,{mood:'laughing',talk:.5,hop:Math.abs(Math.sin(t*9))*14},1)})}
+ finish(x,'none',t);drawCap(x,C,t,{y:1560,size:96,hot:/^(chuski|himmat|darr|chhalaang|kadam|naala|seeti)\W*$/i});return x.c.toDataURL('image/jpeg',.94)};

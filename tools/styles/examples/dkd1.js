@@ -1,0 +1,14 @@
+// Dil Ki Dhun: Barf Ka Taara, style ink-wash (solo female nazm)
+import{X,W,H,PI,ss,lerp,clamp,at,ell,curve,rr,poly,blob,lin,rad,rng}from'./s2.js';import{toon,LOOKS}from'./toon.js';import{backdrop,finish}from'./sets.js';import{env,blink}from'./lib.js';import{cam,lineAt,lyric,title,fadeio,star}from'./songkit.js';
+let D,B,B2;window.load=async()=>{D=await fetch('dkd1.json').then(r=>r.json());B=backdrop('desert','ink',{seed:2});B2=backdrop('town','ink',{seed:5})};
+const GIRL={...LOOKS.history,hair:'long',hairC:'#1a1512',hat:null,top:'robe',topC:'#dcd6c8',skin:'#efe8d8',belt:null,lw:10};
+const P=(x,px,py,p,s=1)=>at(x,px,py,1,0,x=>toon(x,GIRL,{s,...p}));
+function snow(x,t,n=140,sp=1){for(let i=0;i<n;i++){const r=rng(i*7+1),a=((r()*1500+Math.sin(t*.8+i)*30)%1500)-200,b=((r()*2200+t*(80+r()*140)*sp)%2200)-100;ell(x,a,b,2+r()*5,null,`rgba(60,60,70,${.25+r()*.4})`)}}
+window.frame=t=>{const x=X,k=lineAt(D,t),S=D.sents,eF=env(D,t,'F'),u=k<S.length&&k>=0?t-S[k][1]:0;let sx=0,sy=0,sr=0;
+ x.setTransform(1,0,0,1,0,0);x.fillStyle='#efe6d2';x.fillRect(0,0,W,H);let acc=()=>{};
+ if(k==0){const v=t/S[0][1];cam(x,1.05+t*.01,540,1000,x=>{x.drawImage(B,-160-t*6,0);snow(x,t);P(x,200+t*30,1330,{mood:'neutral',walk:t*5,wamt:1,A:[[.3,.4],[.3,.4]],look:[1,.2]},.7)});acc=x=>cam(x,1.05+t*.01,540,1000,x=>ell(x,860,380,70,null,'#b3122e'))}
+ else if(k==1){const dsc=ss(S[1][1]-.1,S[1][2]-.3,t);cam(x,1.5,520,1100,x=>{x.drawImage(B2,-160,0);snow(x,t,90);P(x,480,1350,{mood:'happy',talk:eF,A:[[.4,.4],[2.4,.2]],look:[0,-.7]},1)});acc=x=>cam(x,1.5,520,1100,x=>star(x,lerp(700,640,dsc),lerp(300,720,dsc),36+10*Math.sin(t*5),t,'#b3122e'))}
+ else if(k==2){cam(x,2.3,520,880,x=>{x.drawImage(B2,-160,0);snow(x,t,60);P(x,480,1350,{mood:'neutral',talk:eF,A:[[.5,.5],[1.4+ss(.5,1.6,u)*.5,2.2+ss(.5,1.6,u)*.6]],look:[0,.6],head:.1},1)});acc=x=>star(x,540+Math.sin(t*3)*3,1150+Math.sin(t*5)*3,26*(1-ss(1,2.8,u)*.7),t,'#b3122e')}
+ else if(k==3){cam(x,3.2,520,720,x=>{x.drawImage(B2,-160,0);P(x,480,1350,{mood:'happy',talk:eF,A:[[.5,.5],[.5,.5]],look:[0,0]},1)});acc=x=>{const a=ss(.3,1.2,u);star(x,540+14,430+Math.sin(t*3)*4,22*a+8,t*2,'#b3122e')}}
+ else{const z=lerp(1.5,1.0,ss(0,4,u));cam(x,z,540,1000,x=>{x.drawImage(B,-160-t*6,0);snow(x,t,150,1.3);P(x,520,1340,{mood:'happy',talk:eF,A:[[2.2,.2],[2.2,.2]],look:[0,-1],head:-.12},.8)});acc=x=>cam(x,z,540,1000,x=>{star(x,540,340,70+10*Math.sin(t*3),t*.5,'#b3122e');for(let i=0;i<3;i++)ell(x,540,340,100+((t*50+i*60)%180),null,null,`rgba(179,18,46,${.5*(1-((t*50+i*60)%180)/180)})`,5)})}
+ finish(x,'ink',t);acc(x);x.fillStyle=lin(x,0,1300,0,1920,[0,'rgba(239,230,210,0)'],[1,'rgba(239,230,210,.75)']);x.fillRect(0,1300,W,620);lyric(x,D,t,{ink:'#2a1f1c',edge:'rgba(239,230,210,.95)',rom:'#5a1020'});title(x,t,'برف کا تارا','Barf Ka Taara',D,'#3a2a24');fadeio(x,D,t,'#efe6d2');return x.c.toDataURL('image/jpeg',.94)};

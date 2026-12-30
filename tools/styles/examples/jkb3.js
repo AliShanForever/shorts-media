@@ -1,0 +1,21 @@
+// Jungle Ka Boss: Seeti Kahan Gayi, style stick-modern
+import{X,W,H,PI,ss,lerp,clamp,back,at,ell,curve,rr,poly,blob,lin,rad}from'./s2.js';import{toon,LOOKS}from'./toon.js';import{backdrop,finish}from'./sets.js';import{env,blink,capsFrom,drawCap}from'./lib.js';
+let D,C,T,E,B;window.load=async()=>{D=await fetch('jkb3.json').then(r=>r.json());C=capsFrom(D);T=D.sents.map(s=>s[1]);E=D.sents.map(s=>s[2]);B=backdrop('street','bright',{seed:9})};
+const cam=(x,z,cx,cy,f)=>{x.save();x.translate(W/2,900);x.scale(z,z);x.translate(-cx,-cy);f(x);x.restore()};
+const SH={...LOOKS.sheru2d,hat:'cap',hatC:'#1f3b73'};
+const WF={...LOOKS.wolf2d,hat:'cap',hatC:'#f2c230',top:'shirt',topC:'#f2c230',shirt:'#f2c230'},FX={...LOOKS.fox2d,top:'vest',topC:'#2f8f5b',shirt:'#f4e9d0',hat:'turban',hatC:'#f1e6cf'},EL={...LOOKS.elephant2d,top:'shirt',topC:'#3a7fd5',belt:null};
+const P=(x,l,px,py,p,s=1)=>at(x,px,py,1,0,x=>toon(x,l,{s,...p}));
+function whistle(x,px,py,s,sw=0){at(x,px,py,s,sw,x=>{curve(x,[[-60,-120],[-20,-10],[0,0]],'#f2c230',9);curve(x,[[60,-120],[20,-10],[0,0]],'#f2c230',9);ell(x,0,30,34,28,'#c8cdd4','#1b1420',6);rr(x,-4,28,70,26,10,'#c8cdd4','#1b1420',6);ell(x,0,32,10,null,'#1b1420');rr(x,-12,2,24,10,3,'#e24a3a','#1b1420',4)})}
+function auto(x,px,py,s){at(x,px,py,s,0,x=>{rr(x,-170,-210,340,150,24,'#f2c230','#1b1420',8);rr(x,-190,-300,330,110,40,'#2a2a30','#1b1420',8);rr(x,-150,-280,250,80,20,'#9fd4ef');for(const a of[-110,110]){ell(x,a,-30,42,null,'#1b1420');ell(x,a,-30,18,null,'#c8cdd4')}})}
+function cart(x,px,py,s,t){at(x,px,py,s,0,x=>{rr(x,-120,-190,240,120,10,'#c9854a','#1b1420',8);rr(x,-140,-210,280,30,10,'#e0533a','#1b1420',8);ell(x,-80,-150,26,null,'#1b1420');ell(x,80,-30,40,null,'#1b1420');ell(x,0,-215,10,null,'#fff');for(let i=0;i<3;i++){const k=(t*.8+i/3)%1;ell(x,-20+Math.sin(k*9)*10,-250-k*100,14+k*10,null,`rgba(255,255,255,${.7*(1-k)})`)}})}
+function cars(x,t){[['#d9433a',0,1],['#3a7fd5',420,1.3],['#27a06b',-300,.8]].forEach(([c,o,s],i)=>{const a=((t*140*s+o)%1800)-400;at(x,a,1500+i*0,1,0,x=>{rr(x,-130,-130,260,90,28,c,'#1b1420',7);rr(x,-80,-190,150,70,26,c,'#1b1420',7);rr(x,-64,-178,50,46,10,'#bfe6f6');rr(x,0,-178,56,46,10,'#bfe6f6');for(const b of[-80,80])ell(x,b,-30,32,null,'#1b1420')})})}
+window.frame=t=>{const x=X,eS=env(D,t,'S'),eW=env(D,t,'W'),eF=env(D,t,'F'),eE=env(D,t,'E'),s6=D.sents[6];
+ if(t<T[1]-.1){const u=t-T[0];cam(x,1.0+u*.03,540,1020,x=>{x.drawImage(B,-160,0);cars(x,t);P(x,SH,560,1350,{mood:'worried',look:[Math.sin(t*3),0],A:[[.9+Math.sin(t*9)*.3,.9],[.4,.4]],lean:Math.sin(t*5)*.05},1.15)})}
+ else if(t<T[2]-.1){cam(x,1.5,540,980,x=>{x.drawImage(B,-160,0);P(x,SH,540,1350,{mood:'angry',talk:eS,A:[[1.2+Math.sin(t*14)*.4,1.4],[.9,.2+Math.abs(Math.sin(t*14))]],hop:Math.abs(Math.sin(t*10))*8},1.4)})}
+ else if(t<T[3]-.1){cam(x,1.2,520,1010,x=>{x.drawImage(B,-160,0);auto(x,300,1390,1.5);P(x,WF,330,1360,{mood:'worried',talk:eW,A:[[.2,.4],[.9,1.2]],turn:-.2},.95);P(x,SH,820,1360,{mood:'angry',look:[-1,0],turn:-.4},1.1)})}
+ else if(t<T[4]-.1){cam(x,1.2,560,1010,x=>{x.drawImage(B,-160,0);cart(x,330,1400,1.6,t);P(x,FX,380,1360,{mood:'shocked',talk:eF,A:[[.8,1.3],[.8,1.3]]},.95);P(x,SH,850,1360,{mood:'angry',look:[-1,0],turn:-.4},1.1)})}
+ else if(t<T[5]-.1){cam(x,1.5,540,980,x=>{x.drawImage(B,-160,0);P(x,SH,540,1350,{mood:'worried',talk:eS,look:[Math.sin(t*3)*1,Math.cos(t*2)*.4],A:[[.8,.6],[.8,.6]],head:Math.sin(t*3)*.1},1.4)})}
+ else if(t<T[6]-.1){cam(x,1.05,560,1030,x=>{x.drawImage(B,-160,0);P(x,EL,200,1380,{mood:'smug',talk:eE,A:[[.3,.3],[1.5,.2]],turn:.2},1.05);P(x,SH,760,1370,{mood:'worried',look:[-1,0],turn:-.3},1.1)})}
+ else if(t<D.sents[7][1]-.1){const u=t-T[6],dn=ss(0,.6,u);cam(x,lerp(1.2,2.0,dn),540,lerp(1000,1060,dn),x=>{x.drawImage(B,-160,0);P(x,SH,540,1350,{mood:u<.6?'worried':'shocked',talk:eS,look:[0,dn*1.2],head:dn*.3,A:[[.3,.3],[.3,.3]]},1.4);if(u>.5)whistle(x,540+14,1350-328*1.4,1.1*(1+.05*Math.sin(t*6)),Math.sin(t*5)*.1)})}
+ else{const u=t-D.sents[7][1];cam(x,1.05+u*.04,540,1030,x=>{x.drawImage(B,-160,0);cars(x,t);P(x,EL,190,1380,{mood:'laughing',talk:.3,hop:Math.abs(Math.sin(t*8))*10},1.05);P(x,WF,930,1370,{mood:'laughing'},.9);P(x,SH,540,1350,{mood:'proud',talk:eS,A:[[.3,.3],[2.2,.6]]},1.2);whistle(x,550,1350-318*1.2,.45)})}
+ finish(x,'none',t);drawCap(x,C,t,{y:1560,size:96,hot:/^(seeti|sheru|chain|gale|gayab|kaun)\W*$/i});return x.c.toDataURL('image/jpeg',.94)};

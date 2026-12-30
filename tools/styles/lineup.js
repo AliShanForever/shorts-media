@@ -1,0 +1,3 @@
+import{cv,X,at}from'./s2.js';import{toon,LOOKS}from'./toon.js';import{backdrop,finish}from'./sets.js';
+const N=Object.keys(LOOKS);window.load=()=>{};const M=['happy','shocked','angry','sad','smug','laughing','worried'];
+window.frame=t=>{const x=X;x.fillStyle='#b9c4cc';x.fillRect(0,0,1080,1920);const k=Math.round(t)*12;N.slice(k,k+12).forEach((n,i)=>at(x,150+(i%4)*260,560+(i/4|0)*620,.72,0,x=>{toon(x,n,{mood:M[(k+i)%7],A:[[.3,.4],[i%2?1.2:.5,i%2?1.3:.3]],turn:.25,look:[.5,0]});x.fillStyle='#000';x.font='34px sans-serif';x.textAlign='center';x.fillText(n,0,60)}));return x.c.toDataURL('image/jpeg',.9)};
