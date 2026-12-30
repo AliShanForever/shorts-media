@@ -20,3 +20,4 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-29 | The Alphabet a King Made in Secret | King Sejong and Hangul, Korea, 1443 to 1946 | film-hangul | posted (cover layout 1, big face of the king on gold) |
 | 2026-12-30 | The Last Wedding in Greenland | Norse Greenland, Erik the Red to the Hvalsey wedding, 985 to about 1450 | film-greenland | posted (cover layout 4, big iceberg against a tiny couple) |
 | 2026-12-30 | The Bear Who Joined the Army | Wojtek the bear and the Polish 22nd Artillery Supply Company, Iran, Italy, Scotland, 1942 to 1963 | film-wojtek | posted (cover layout 1, big face of the bear on flat blue) |
+| 2026-12-31 | The People Left on an Island for Fifteen Years | The castaways of Tromelin Island, the wreck of the Utile, Madagascar and Mauritius, 1761 to 1776 | film-tromelin | making |
