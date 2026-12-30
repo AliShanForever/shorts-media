@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-30 (10:40) | Why do leaves turn orange in autumn? Chlorophyll fades, hidden carotenoids show (STYLE cpp-voxel; visual metaphor) | Boy in teal hoodie and red cap (original) | point, hold, cheer, giant leaf peeling its green layer |
+| 2026-12-30 (10:40) | Why do cats' eyes glow in the dark? Tapetum lucidum reflects light (STYLE cpp-comic; visual metaphor) | Girl in red hoodie with bun and torch (original), grey cat (original) | torch beam, point, shrug, eye mirror diagram |
+| 2026-12-30 (10:40) | Why does soda fizz when you open it? Dissolved CO2, pressure drop, nucleation (STYLE cpp-woodblock; visual metaphor) | Bearded man in teal kurta (original) | hold, point, cheer, shrug, bottle with bubbles |
 | 2026-12-29 (10:40) | Why do we shiver when we are cold? Hypothalamus and muscle heat (STYLE toon-stickman; visual metaphor) | Stick friends Nia (teal hoodie) and Tom (orange jacket) in a rainy city (original) | shivering in the rain, brain thermostat with thermometer, signals to muscles, twitching muscle with heat sparks, warm dawn |
 | 2026-12-29 (10:40) | Why does the sea rise and fall every day? Tides and the Moon (STYLE toon-island; visual metaphor) | Low-poly island with a tide pole, moon and dock (original, objects) | island sinking and rising against the sea, moon glowing, tide pole, dusk camera moves |
 | 2026-12-29 (10:40) | How can a firefly glow without burning? Luciferin, luciferase and oxygen make cold light (STYLE toon-neon; visual metaphor) | Neon-tube firefly (original, objects) | glowing firefly, tail with luciferin hexagons, enzyme and oxygen meeting, light burst beside a cool thermometer, blinking swarm |

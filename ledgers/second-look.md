@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 (10:40) | Dig One Well, Not Ten Holes (STYLE toon-island) | focus tip: one deep well beats ten shallow holes (metaphor) | island, ten holes, stone well, derrick, bucket, flag | Pick one hole. Dig deep. | bm_fable .55, am_fenrir .45 |
+| 2026-12-30 (10:40) | The Tea Bag That Started as a Mix-Up (STYLE toon-neon) | mindset: learn from mistakes; tea bag story as usually told (Thomas Sullivan, c.1908, silk sample bags) | neon tea bag, cup, 1908 sign, heart | Notice what your mistakes are trying to teach you. | af_heart .6, af_kore .4 |
+| 2026-12-30 (10:40) | Two Towers, Same Blocks (STYLE toon-tumble) | build the base first: wide solid base stands, top-heavy tower falls | blocks SLEEP HABITS FOCUS DREAM, two towers | Build the base first. Height can wait. | af_heart .7, af_nova .3 |
 | 2026-12-29 (10:40) | The Dough That Needed a Rest (STYLE cpp-clay) | mindset: rest is part of the work; resting dough relaxes gluten (K-State autolyse) | clay dough ball, rolling pin, tea towel, clock, heart | Rest is part of the work. | sl3_N = af_heart .5, af_sky .5 |
 | 2026-12-29 (10:40) | Sleep On It: The Pillow That Solves Problems (STYLE cpp-ninja-anime) | life tip: sleep helps insight (Wagner et al., Nature 2004); write the problem down, then rest | bed, pillow, bedside lamp, moon window, thought orbs, clock, notebook, morning light bulb | Let the morning have a go. | sl2_N = am_michael .5, am_puck .5 |
 | 2026-12-29 (10:40) | The Rubber Band Rule (STYLE cpp-neon) | mindset shift: stretch a little past comfortable, not so far it snaps | neon slingshot fork, pink rubber band, glowing ball, gold pegs, star target | Stretch. Then let go. | sl1_N = af_heart .5, af_nicole .5 |

@@ -3,6 +3,15 @@ Blends made with tools/alt/voice_mix.py (name = voice:weight,voice:weight). Sher
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-30 | Sheru Ki Pagdi | Titu monkey | j1_T = hm_psi .6, am_puck .4 |
+| 2026-12-30 | Andhera Kisne Kiya | Kuku rabbit | j2_K = hf_alpha .6, af_sarah .4 |
+| 2026-12-30 | Dadi Ka Pitara | Dadi lioness | j3_D = hf_beta .6, af_aoede .4 |
+| 2026-12-30 | Why Do Leaves Turn Orange | narrator | l1_N = af_heart .6, af_river .4 |
+| 2026-12-30 | Why Do Cats' Eyes Glow | narrator | l2_N = am_michael .55, bm_george .45 |
+| 2026-12-30 | Why Does Soda Fizz | narrator | l3_N = af_heart .6, af_alloy .4 |
+| 2026-12-30 | Dig One Well | narrator | s1_N = bm_fable .55, am_fenrir .45 |
+| 2026-12-30 | The Tea Bag Mix-Up | narrator | s2_N = af_heart .6, af_kore .4 |
+| 2026-12-30 | Two Towers Same Blocks | narrator | s3_N = af_heart .7, af_nova .3 |
 | 2026-12-29 | The Dough That Needed a Rest | narrator | sl3_N = af_heart .5, af_sky .5 |
 | 2026-12-29 | Sleep On It: The Pillow That Solves Problems | narrator | sl2_N = am_michael .5, am_puck .5 |
 | 2026-12-29 | The Rubber Band Rule: Stretch, Do Not Snap | narrator | sl1_N = af_heart .5, af_nicole .5 |
