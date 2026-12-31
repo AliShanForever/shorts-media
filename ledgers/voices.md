@@ -3,6 +3,13 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-31 | Chashme Ki Talash | Sheru | st:9 (0.76) |
+| 2026-12-31 | Chashme Ki Talash | Bhalu | st:8:.65,st:6:.35 |
+| 2026-12-31 | Aakhri Jalebi | Sheru | st:9 (0.76) |
+| 2026-12-31 | Aakhri Jalebi | Bheru | st:5:.65,st:7:.35 |
+| 2026-12-31 | Aakhri Jalebi | Chintu | st:7:.6,st:8:.4 |
+| 2026-12-31 | Raat Ki Gadgad | Sheru | st:9 (0.76) |
+| 2026-12-31 | Raat Ki Gadgad | Chiku | st:2:.7,st:0:.3 |
 | 2026-12-30 | Sheru Ki Pagdi | Titu monkey | j1_T = hm_psi .6, am_puck .4 |
 | 2026-12-30 | Andhera Kisne Kiya | Kuku rabbit | j2_K = hf_alpha .6, af_sarah .4 |
 | 2026-12-30 | Dadi Ka Pitara | Dadi lioness | j3_D = hf_beta .6, af_aoede .4 |

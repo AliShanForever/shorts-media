@@ -484,5 +484,59 @@
 "brand": "second-look",
 "date": "2026-12-30",
 "video": "The Two Minute Door"
+},
+{
+"id": "cpp-anime",
+"brand": "jungle-ka-boss",
+"date": "2026-12-31",
+"video": "Chashme Ki Talash"
+},
+{
+"id": "cpp-felt",
+"brand": "jungle-ka-boss",
+"date": "2026-12-31",
+"video": "Chhota Sa Sorry: Aakhri Jalebi"
+},
+{
+"id": "cpp-neon",
+"brand": "jungle-ka-boss",
+"date": "2026-12-31",
+"video": "Raat Ki Gadgad"
+},
+{
+"id": "cpp-clay",
+"brand": "lantern-tales",
+"date": "2026-12-31",
+"video": "How Do Geckos Walk on Walls?"
+},
+{
+"id": "cpp-ninja-anime",
+"brand": "lantern-tales",
+"date": "2026-12-31",
+"video": "Why Does Your Voice Sound Different on a Recording?"
+},
+{
+"id": "cpp-pixel",
+"brand": "lantern-tales",
+"date": "2026-12-31",
+"video": "Why Does Metal Feel Colder Than Wood?"
+},
+{
+"id": "cpp-origami",
+"brand": "second-look",
+"date": "2026-12-31",
+"video": "The Anchor Price"
+},
+{
+"id": "cpp-comic",
+"brand": "second-look",
+"date": "2026-12-31",
+"video": "The Tomato That Ticked"
+},
+{
+"id": "cpp-voxel",
+"brand": "second-look",
+"date": "2026-12-31",
+"video": "The Penny That Doubled"
 }
 ]
