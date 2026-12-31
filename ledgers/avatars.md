@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2026-12-31 (10:40) | How do geckos walk on walls? (STYLE cpp-clay) | Mira (clay girl with glasses, original), clay gecko | looking up, pointing up; giant hairs and tips, red tug arrows, toe peel |
+| 2026-12-31 (10:40) | Why does your voice sound different on a recording? (STYLE cpp-night) | Zane (spiky hair boy, purple hoodie, original) | phone call, profile view with cyan air dots and orange bone dots, shrug |
+| 2026-12-31 (10:40) | Why does metal feel colder than wood? (STYLE cpp-pixel) | Pip (boy, blue tee, yellow trousers, original) | thinking, pointing, hand on metal and wood with heat dots, arrows |
 | 2026-12-30 (10:40) | Why do leaves turn orange in autumn? Chlorophyll fades, hidden carotenoids show (STYLE cpp-voxel; visual metaphor) | Boy in teal hoodie and red cap (original) | point, hold, cheer, giant leaf peeling its green layer |
 | 2026-12-30 (10:40) | Why do cats' eyes glow in the dark? Tapetum lucidum reflects light (STYLE cpp-comic; visual metaphor) | Girl in red hoodie with bun and torch (original), grey cat (original) | torch beam, point, shrug, eye mirror diagram |
 | 2026-12-30 (10:40) | Why does soda fizz when you open it? Dissolved CO2, pressure drop, nucleation (STYLE cpp-woodblock; visual metaphor) | Bearded man in teal kurta (original) | hold, point, cheer, shrug, bottle with bubbles |

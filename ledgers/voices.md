@@ -3,6 +3,9 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2026-12-31 | How do geckos walk on walls | Narrator | st:1:.7,st:3:.3 |
+| 2026-12-31 | Why does your voice sound different on a recording | Narrator | st:7:.7,st:5:.3 |
+| 2026-12-31 | Why does metal feel colder than wood | Narrator | st:2:.7,st:1:.3 |
 | 2026-12-31 | Chashme Ki Talash | Sheru | st:9 (0.76) |
 | 2026-12-31 | Chashme Ki Talash | Bhalu | st:8:.65,st:6:.35 |
 | 2026-12-31 | Aakhri Jalebi | Sheru | st:9 (0.76) |
