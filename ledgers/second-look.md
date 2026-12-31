@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | The Anchor Price (STYLE cpp-origami) | psychology: anchoring, a random first number drags later guesses (Tversky and Kahneman 1974) | paper anchor, price tag, number wheel, boat | So before you decide, ask: what number is anchoring me? | sl_anchor = st:6 .7, st:5 .3 |
+| 2026-12-31 | The Tomato That Ticked (STYLE cpp-comic) | true story and focus tip: Francesco Cirillo and the tomato timer, one 25 minute round | tomato timer, tasks as blocks, heart | Try one round today. Just one. | sl_tomato = st:4 .7, st:2 .3 |
+| 2026-12-31 | The Penny That Doubled (STYLE cpp-voxel) | mindset: steady doubling looks tiny early, huge late (arithmetic) | gold coins, calendar grid, growing gold tower | Small and steady looks like nothing, until the end. | sl_penny = st:6 .65, st:8 .35 |
 | 2026-12-30 (10:40) | Dig One Well, Not Ten Holes (STYLE toon-island) | focus tip: one deep well beats ten shallow holes (metaphor) | island, ten holes, stone well, derrick, bucket, flag | Pick one hole. Dig deep. | bm_fable .55, am_fenrir .45 |
 | 2026-12-30 (10:40) | The Tea Bag That Started as a Mix-Up (STYLE toon-neon) | mindset: learn from mistakes; tea bag story as usually told (Thomas Sullivan, c.1908, silk sample bags) | neon tea bag, cup, 1908 sign, heart | Notice what your mistakes are trying to teach you. | af_heart .6, af_kore .4 |
 | 2026-12-30 (10:40) | Two Towers, Same Blocks (STYLE toon-tumble) | build the base first: wide solid base stands, top-heavy tower falls | blocks SLEEP HABITS FOCUS DREAM, two towers | Build the base first. Height can wait. | af_heart .7, af_nova .3 |
