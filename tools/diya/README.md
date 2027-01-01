@@ -1,0 +1,26 @@
+# Diya kit: emotional Hindi stories for Dil Ki Dhun (Ali, 2027-01-02)
+Ali approved "Maa Ka Diya" and wants EVERY Dil Ki Dhun video like it, 3 a day. Look: 2D ink lines, painted night, one small warm light; voices with lip movement; Hindi captions with Roman under them; original soft music. All drawn in code, free. Look once at `approved.jpg` (the film), `cast.jpg` (people) and read `examples/maa.js` once: it is the pattern for every shot.
+
+## The story is the job
+- 50 to 80 seconds, 12 to 17 short lines, 2 or 3 speakers plus narrator (often the main person himself, "main"). One relationship, one object, one wound, one reveal, one answer that makes people cry, one closing line that turns to the viewer.
+- The reveal is a FACT that changes what we already saw (she lights the lamp every night -> she is blind -> it was for him). Plan it first, then hide it in the early shots. Show it, do not only say it.
+- Ordinary lives: father and his old cycle, a teacher's last class, two brothers and one umbrella, a grandmother's voice message, a tailor, a bus driver, a soldier's letter, a friend's tiffin. Not every story is a mother; not every one ends in death. Never the same relationship or object twice in a run, and not one from the last 15 rows of `ledgers/dil-ki-dhun.md`.
+- Limits: no holy figures or worship scenes, no suicide or self-harm, no gore, no abuse shown, no politics, no real people, no copied film, ad or viral story.
+
+## Steps
+1. `bash tools/styles/voice_setup.sh && bash tools/diya/setup.sh WORK`, then work in WORK.
+2. `NAME.spec.json` (copy `maa.spec.json`): N narrator, S the same person speaking inside the story (same recipe), others their own. Speeds .70 to .78, elders .70 to .72. Gaps .4 to .7, about 1.3 before the reveal, 2.4 after the answer, tail 4.5. Then `python3 voices.py NAME`, which prints when each line starts and ends. Voice rules: `tools/styles/README.md`.
+3. `NAME.js`: exports `SC` (one row per shot: start, end, draw(x,t)) and `CAP` (one row per spoken line, pieces "Hindi|Roman", up to about 28 letters each). Shots must join and cover the whole length. 15 to 21 shots, each 2 to 5 s, cut just before the line starts. Mix tiny figures, two people, a face that fills the screen, hands.
+4. `node engine.js NAME sheet 1,4,8,... 4`, one still per shot; look once at NAME.sheet.jpg, fix, look once more at what changed.
+5. `NAME.music.py` (copy `maa.music.py`): change the chords, tempo and flute tune every time; put a sound on every action. `nohup bash make.sh NAME ... > make.log 2>&1 &` (about 3 minutes per film), then look at NAME.check.jpg.
+6. `NAME.cover.js` (copy `maa.cover.js`), `node engine.js cover NAME.cover.js`: one huge face with a strong feeling, the object, and a 3 to 6 word Hindi question that does not give the answer away. Words between y 1400 and 1700.
+
+## Pieces (`const {...}=require('./parts.js')`)
+- People, origin = middle of the face, about 400 tall head, body down to 1500: `K.ma` woman, `K.son` man, `K.kaka` old man, `K.kid(x,'son'|'ma',o)` child, `K.back(x,o)` from behind (`sari:'#..'` for a woman), `sit(x,o,t)` seated woman. Put them with `at(x, X, Y, scale, ()=>K.ma(x,{...}))`.
+- Change the look every time: skin, hairC, glasses, jacket, shirt, beard 0..1, strap (bag); woman: sari, border, blouse, grey 0..1, age 0..1, hood:0 (no pallu, braid 1/-1/0), bindi:0, jewel:0; old man: turban '#..' or 0, kurta, shawl.
+- Acting: turn -1..1, gx gy (eyes), open (`blink(t)`), sad, smile, brow, tear 0..1, blind, m (`mouth('M')` = lip movement of that speaker), breath `br(t)`, hy and tilt (head), lit -1/1 side of the light, lb light from below.
+- `K.hand(x,X,Y,scale,angle,{curl,arm,sleeve,sy,bangle,mir,sk})`: fingers up. Long `arm` so that its end is off screen. A hand on a cheek goes beside the mouth, never over an eye.
+- Sets: `S.sky(x,t,{moon:[x,y,r],k:'name',c:[4 colours]})`, `S.house`, `S.city`, `S.tree`, `S.palm`, `S.hut`, `S.mist`, `S.matka`, `porch`, `rain`, `leaves`. Draw new sets for each story (bus, classroom, shop, hospital corridor, rooftop, kitchen) with `bg('unique-name',w,h,g=>...)`, `sh` (shape with shadow and rim), `ln` (pen line), `paint` (brush strokes). Do not use the mud house in every film.
+- Order in a shot: sky or set, `x.save();cam(...)`, people, props, `sp()` for the lamp's place on screen, `x.restore()`, `light(x, cold colour, [[x,y,radius,'#ffae5c',strength]])`, `glow`, weather. Every shot has one warm light: lamp, window, phone, bulb, stove, headlight.
+- `flame`, `diya`, `lim` (thick limb). The side-view walk in `maa.js` is the weakest shot; prefer walking seen from behind.
+Improve the kit when a story needs it, keep old calls working, and push. The idea of this look comes from github.com/sanskarprajapati/claude-2D-animation (MIT, licence in LICENSE-sfx.txt); `sfx.py` is from there.

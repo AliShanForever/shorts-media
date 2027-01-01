@@ -3,6 +3,9 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2027-01-02 | Maa Ka Diya | Narrator and son | st:7:.75,st:5:.25 |
+| 2027-01-02 | Maa Ka Diya | Mother | st:4:.7,st:2:.3 |
+| 2027-01-02 | Maa Ka Diya | Kaka | st:6:.7,st:8:.3 |
 | 2027-01-01 | The Ticket Nobody Wanted | Narrator | st:6:.7,st:7:.3 |
 | 2027-01-01 | The Burr That Became Velcro | Narrator | st:4:.7,st:0:.3 |
 | 2027-01-01 | The Glass on the Nightstand | Narrator | st:6:.7,st:9:.3 |
