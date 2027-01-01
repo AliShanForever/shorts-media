@@ -3,6 +3,9 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2027-01-01 | The Ticket Nobody Wanted | Narrator | st:6:.7,st:7:.3 |
+| 2027-01-01 | The Burr That Became Velcro | Narrator | st:4:.7,st:0:.3 |
+| 2027-01-01 | The Glass on the Nightstand | Narrator | st:6:.7,st:9:.3 |
 | 2027-01-01 | Why Does Snow Stay on Mountaintops Closer to the Sun? | Narrator | st:1:.7,st:4:.3 |
 | 2027-01-01 | How Do Plants Know Which Way Is Up? | Narrator | st:7:.7,st:6:.3 |
 | 2027-01-01 | Why Does a Dark Room Take So Long to See In? | Narrator | st:1:.65,st:0:.35 |

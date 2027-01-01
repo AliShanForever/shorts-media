@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 (10:40) | The Glass on the Nightstand (STYLE cpp-neon) | habit tip: put the good choice within reach, tempting one out of sight, friction decides | glass of water, phone, nightstand, drawer, step markers | Tonight, move one thing. | st:6:.7,st:9:.3 |
+| 2027-01-01 (10:40) | The Burr That Became Velcro (STYLE toon-island) | true story: George de Mestral, 1941, burrs on a dog, hooks and loops became Velcro: look closer at small annoyances | spiky burr, loop fabric, hook strip and loop strip on a low-poly island | What keeps sticking to you? Look closer. | st:4:.7,st:0:.3 |
+| 2027-01-01 (10:40) | The Ticket Nobody Wanted (STYLE cpp-woodblock) | decoy effect: a third option nobody picks changes what people choose (Ariely, classroom experiment, Predictably Irrational) | three paper tickets on a wooden table, bar columns | Ask: would I still pick this if the decoy were gone? | st:6:.7,st:7:.3 |
 | 2026-12-31 | The Anchor Price (STYLE cpp-origami) | psychology: anchoring, a random first number drags later guesses (Tversky and Kahneman 1974) | paper anchor, price tag, number wheel, boat | So before you decide, ask: what number is anchoring me? | sl_anchor = st:6 .7, st:5 .3 |
 | 2026-12-31 | The Tomato That Ticked (STYLE cpp-comic) | true story and focus tip: Francesco Cirillo and the tomato timer, one 25 minute round | tomato timer, tasks as blocks, heart | Try one round today. Just one. | sl_tomato = st:4 .7, st:2 .3 |
 | 2026-12-31 | The Penny That Doubled (STYLE cpp-voxel) | mindset: steady doubling looks tiny early, huge late (arithmetic) | gold coins, calendar grid, growing gold tower | Small and steady looks like nothing, until the end. | sl_penny = st:6 .65, st:8 .35 |
