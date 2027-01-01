@@ -3,6 +3,14 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2027-01-01 | Naye Saal Ka Tower: Gir Ke Uthna | Sheru | st:9 (0.76) |
+| 2027-01-01 | Naye Saal Ka Tower: Gir Ke Uthna | Fox | st:8:.6,st:7:.4 |
+| 2027-01-01 | Naye Saal Ka Tower: Gir Ke Uthna | Chotu | st:0:.6,st:3:.4 |
+| 2027-01-01 | Thande Paani Ka Jhatka | Sheru | st:9 (0.76) |
+| 2027-01-01 | Thande Paani Ka Jhatka | Kuku | st:3:.65,st:4:.35 |
+| 2027-01-01 | Barf Ka Putla: Raat Ko Kaun? | Sheru | st:9 (0.76) |
+| 2027-01-01 | Barf Ka Putla: Raat Ko Kaun? | Dadi | st:2:.6,st:4:.4 (0.72) |
+| 2027-01-01 | Barf Ka Putla: Raat Ko Kaun? | Chhotu | st:0:.6,st:3:.4 |
 | 2026-12-31 | The Anchor Price | Narrator | st:6:.7,st:5:.3 |
 | 2026-12-31 | The Tomato That Ticked | Narrator | st:4:.7,st:2:.3 |
 | 2026-12-31 | The Penny That Doubled | Narrator | st:6:.65,st:8:.35 |

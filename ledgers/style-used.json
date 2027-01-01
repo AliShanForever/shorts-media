@@ -538,5 +538,59 @@
 "brand": "second-look",
 "date": "2026-12-31",
 "video": "The Penny That Doubled"
+},
+{
+"id": "toon-tumble",
+"brand": "jungle-ka-boss",
+"date": "2027-01-01",
+"video": "Naye Saal Ki List: Pehla Resolution Toota"
+},
+{
+"id": "cpp-origami",
+"brand": "jungle-ka-boss",
+"date": "2027-01-01",
+"video": "Thande Paani Ka Jhatka"
+},
+{
+"id": "cpp-comic",
+"brand": "jungle-ka-boss",
+"date": "2027-01-01",
+"video": "Barf Ka Putla: Raat Ko Kaun?"
+},
+{
+"id": "cpp-felt",
+"brand": "lantern-tales",
+"date": "2027-01-01",
+"video": "Why Does Snow Stay on Mountaintops Closer to the Sun?"
+},
+{
+"id": "cpp-anime",
+"brand": "lantern-tales",
+"date": "2027-01-01",
+"video": "How Do Plants Know Which Way Is Up?"
+},
+{
+"id": "toon-neon",
+"brand": "lantern-tales",
+"date": "2027-01-01",
+"video": "Why Does a Dark Room Take So Long to See In?"
+},
+{
+"id": "cpp-woodblock",
+"brand": "second-look",
+"date": "2027-01-01",
+"video": "The Ticket Nobody Wanted"
+},
+{
+"id": "toon-island",
+"brand": "second-look",
+"date": "2027-01-01",
+"video": "The Burr That Became Velcro"
+},
+{
+"id": "cpp-neon",
+"brand": "second-look",
+"date": "2027-01-01",
+"video": "The Glass on the Nightstand"
 }
 ]
