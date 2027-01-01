@@ -19,11 +19,12 @@ Body golem(Stage&d,Act a,float t,float open,float eo,float crack){Body b=person(
 
 void brute(Act&a,float t){guard(a,t);a.hand[0]={-.50f,.90f+.012f*sinf(t*3),.20f};a.hand[1]={.50f,.90f+.012f*sinf(t*3+1),.20f};a.crouch=.16f+.03f*sinf(t*3);a.lean=.06f;a.foot[0]={-.20f,.12f,.16f};a.foot[1]={.22f,.12f,-.16f};}
 void crate(Stage&d,V p,float k,M B={}){V w=rgb(0xb9783f);d.box(WOOD,p,gray(.27f*k),w*.8f,B);for(int z:{-1,1})for(int i=-1;i<2;i++)d.box(WOOD,p+B*V{0,i*.18f,z*.275f}*k,V{.28f,.07f,.015f}*k,w*(1+.08f*i),B);for(int z:{-1,1})for(int x:{-1,1})d.box(WOOD,p+B*V{x*.245f,0,z*.29f}*k,V{.035f,.29f,.015f}*k,w*.7f,B);}
+#include "cov.more.hpp"
 // cut-outs for covers: each number is one piece, drawn on a flat grey given by KEY, so that film.py can cut it out exactly
 Body reach_(Stage&d,float n,float gl){Act a;a.turn=-.10f;a.brow=1.3f;a.mood=-.9f;a.talk=1.f;a.tilt=-.13f;a.nod=.06f;a.yaw=.06f;a.lean=.20f;a.hand[0]=V{-.52f,.95f,.02f};a.wh[1]=true;a.wp[1]={.335f,1.36f,.50f};a.look={0,-.1f};
  return hero(d,a,int(n),gl,1.1f);}
 void ice(Stage&d,V p,V q,float r){d.solid(GLAZE,p,q,r,rgb(0xbfeaff),.004f,9);}
-void film(Stage&d,float t){const char*k=getenv("KEY");float g=k?atof(k):120;setPlain(V{g,g,g});W.sun={-.5f,.75f,.55f};RT=1.1f;int n=int(t+.01f)-100;capId=-1;
+void film(Stage&d,float t){const char*k=getenv("KEY");float g=k?atof(k):120;setPlain(V{g,g,g});W.sun={-.5f,.75f,.55f};RT=1.1f;int n=int(t+.01f)-100;capId=-1;if(more(d,n))return;
  if(n==0){reach_(d,2,0);cam({.12f,1.12f,1.75f},{.10f,1.27f,0},1.14f,-.08f);}
  if(n==1){Act a;a.nod=.10f;a.tilt=.06f;a.lean=.1f;a.wh[0]=a.wh[1]=true;a.wp[0]={-.62f,1.62f,.72f};a.wp[1]={.62f,1.62f,.72f};vill(d,a,1,1.f,1.f);cam({0,1.75f,4},{0,1.90f,0},2.35f);}
  if(n==2){Act a;brute(a,1);a.turn=0;a.lean=.30f;a.nod=.25f;a.wh[0]=true;a.wp[0]={-.62f,1.55f,.95f};a.hand[1]=V{.62f,1.70f,.35f};a.look={-.1f,-1.f};golem(d,a,1,1.2f,1.1f,0);cam({0,.75f,2.7f},{0,1.90f,0},1.95f);}

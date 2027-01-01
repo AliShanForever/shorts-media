@@ -4,7 +4,7 @@ import numpy as np,os,math
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance,ImageChops
 _h=os.path.dirname(os.path.abspath(__file__));_a=[f for f in('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf',_h+'/Anton-Regular.ttf',_h+'/../styles/Anton-Regular.ttf') if os.path.exists(f)]
 F={'anton':_a[0],'black':'/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular.ttf'}
-H=lambda c:tuple(int(c[i:i+2],16) for i in(1,3,5))
+H=lambda c:tuple(int((c if len(c)>4 else '#'+''.join(q*2 for q in c[1:]))[i:i+2],16) for i in(1,3,5))
 class Cover:
     def __init__(s,w,h,a='#101030',b=None):
         s.w,s.h=w,h;y=np.linspace(0,1,h)[:,None,None];A=np.array(H(a));B=np.array(H(b or a));s.im=Image.fromarray(np.broadcast_to(A*(1-y)+B*y,(h,w,3)).astype(np.uint8)).convert('RGB')

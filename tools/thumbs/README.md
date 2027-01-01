@@ -28,3 +28,6 @@ Different layout for each of a brand's covers in one run, and new colours.
 4. `python3 sheet.py A.jpg B.jpg C.jpg`, look at `covers.jpg` once. At the small size: can I read it, do I see one subject, do I want to know more? If not, redo that one once.
 5. Save as the video's name with `.jpg`, 1080x1920 (films: 1280x720 under 2 MB, and a tall one).
 Paper Age History faces: `paper/scenes.js` and `wife.js` show how (run in the film's engine folder: `node shots.js thumb`, then `node wife.js`), then `Fp`.
+
+## More pieces and finished examples (2027-01-02)
+`cov.more.hpp` has pieces 30 to 53 (cut as 130 to 153): tiger seth, groom, guard bear, squirrel, rhino, chef hippo, laddoo, buffalo, pocket watch, little girl bear, shocked boy, bearded father, gullak, curly boy, father with bag, crying daughter, fluffy monster calm and laughing, feather, wrinkled fingers, tyre, shocked girl, gut pipe, plain shadow shape. `batch1.py` = eleven finished covers (needs pieces 109 and 115 too); copy from it. Use `fig()` for people, so that no flat cut shows. Never give the ending away (a thief is a shadow without his hat). Every item in `youtube-pending.json` needs its `thumbnail` link, or YouTube gets no cover.
