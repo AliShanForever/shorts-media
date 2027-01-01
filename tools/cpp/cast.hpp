@@ -91,7 +91,7 @@ Body person(Stage&d,const Fig&f,const Act&a){
  auto mo=[&](float x,float y,float off=0){return an&&f.kind!=ELEPHANT?h({x,y,.262f+.092f*sqrtf(max(0.f,1-sq((abs(x)-.0f)/.19f)))-.30f*max(0.f,-.13f-y)+off}):face(x,y,off+.036f);};
  float tk=sat(a.talk);my-=an?.045f:0;
  if(tk>.08f||a.mood>.8f){float ow=.072f+.026f*sat(a.mood),oh=.012f+.062f*max(tk,a.mood>.8f?.6f:0.f);
-  d.grid(INK,18,8,[&](float u,float v){float q=u*tau,k=v;float x=ow*k*cosf(q),y=oh*k*sinf(q);if(y>0)y*=.35f;return Vertex{mo(x,my+y,.018f),rgb(0x5a1020),{}};});
+  d.grid(INK,18,8,[&](float u,float v){float q=u*tau,k=v;float x=ow*k*cosf(q),y=oh*k*sinf(q);if(f.anime&&a.mood<-.5f){if(y<0)y*=.42f;else y*=.95f;x*=y<0?1.12f:.86f;}else if(y>0)y*=.35f;return Vertex{mo(x,my+y,.018f),rgb(0x5a1020),{}};});
   d.grid(INK,12,4,[&](float u,float v){float q=u*tau;return Vertex{mo(ow*.55f*v*cosf(q),my-oh*.55f+oh*.36f*v*sinf(q),.022f),rgb(0xf0606a),{}};});
   d.grid(INK,10,2,[&](float u,float v){float x=(u*2-1)*ow*.72f;return Vertex{mo(x,my+oh*.26f*sqrtf(1-sq(u*2-1)*.8f)-v*oh*.3f,.022f),V{255,252,244},{}};});
  }else stroke(INK,ink,.013f,14,[&](float u){float x=u*2-1;return mo(x*(f.anime?.06f:.085f),my-.004f+.032f*a.mood*(x*x-.4f),.014f);});

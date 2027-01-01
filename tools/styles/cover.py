@@ -13,6 +13,8 @@ def font(z):
     for f in('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf',os.path.join(os.path.dirname(os.path.abspath(__file__)),'Anton-Regular.ttf'),'Anton-Regular.ttf'):
         if os.path.exists(f): return ImageFont.truetype(f,z)
     sys.exit('Anton-Regular.ttf missing: it is in tools/styles')
+if '--old' not in sys.argv:sys.exit('STOP: this cover style is retired (Ali, 2027-01-01). Make the thumbnail with the clickbait kit: read tools/thumbs/README.md in the shorts-media repo. Only if that kit fails after one fix, run this again with --old and say so in the report.')
+sys.argv.remove('--old')
 a=argparse.ArgumentParser();A=a.add_argument
 A('name',nargs='*');A('--t');A('--img');A('--text');A('--focus',default='.5,.5');A('--zoom',type=float,default=1.25);A('--ring');A('--pos',default='top');A('--hot',type=int);A('--slab',default='#ffe11f');A('--out');A('--size',default='1080x1920');A('--side');A('--arrow');A('--plain',action='store_true');A('--split');A('--focus2',default='.5,.5');A('--sheet',action='store_true');a=a.parse_args()
 if a.sheet:

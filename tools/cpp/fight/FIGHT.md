@@ -28,3 +28,6 @@ One new episode a day, made in English and in Urdu: these are 2 of the 3 Lantern
 5. `python3 NAME.sfx.py NAME`, then `film.py still`, look once, then `film.py video NAME night`. film.py must look in WORK first: `-I.` comes before the kit folder.
 6. Urdu copy: same `.cpp` with the two include names changed, its own cfg and lines.
 Every speaker gets a face close-up, mouth visible. After a hit the body must react: fold, snap back, fly, break something.
+
+## Thumbnails (Ali, 2027-01-01)
+Clickbait style for every video: `tools/thumbs/README.md`. It replaces any `cover.py` step above.

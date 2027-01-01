@@ -47,3 +47,6 @@ Order in a frame: `K.city(cam,mood)`, `x=K.layer('act',cam)`, draw people and pr
 ## Quality and limits
 As in `tools/styles/README.md`: hook in 2 seconds, a new shot every 2 to 4 seconds, acting in every shot, no holy figures, no real people, no known characters. The patterns are examples: never post them or reuse their stories, casts or lines. If a video still fails after one fix, use a Drive style (`--cpp 0`) and say so in the report. Improve the kit when a story needs it, keep old calls working, and push.
 Licences: stickkit's engine is MIT (`LICENSE-stickman-skill.txt`); anime.js, Three.js and Matter.js are MIT, Pacifico is OFL.
+
+## Thumbnails (Ali, 2027-01-01)
+Clickbait style for every video: `tools/thumbs/README.md`. It replaces any `cover.py` step above.

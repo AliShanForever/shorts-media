@@ -40,3 +40,6 @@ If a C++ video still fails after one fix, make that story in a Drive style inste
 
 ## Fights
 Hero fights with real contact, dialogue and an Urdu copy: `tools/cpp/fight/FIGHT.md` (Bijli Rani).
+
+## Thumbnails (Ali, 2027-01-01)
+Clickbait style for every video: `tools/thumbs/README.md`. It replaces any `cover.py` step above.
