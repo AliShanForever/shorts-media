@@ -37,3 +37,6 @@ void film(Stage&d,float t){float u;int k=shot(t,{0,Q[1]-.2f,Q[2]-.2f},u);   // k
 Every shot: someone or something acts, props move, the camera drifts. New shot every 2 to 4 s. Add at least two props of your own per story. Each look must suit the story (RULE line). Pixel and voxel need big shapes. Improve the kit when a story needs it, keep old calls working, and push.
 All limits in `tools/styles/README.md` apply: no holy figures, no real people, no known characters.
 If a C++ video still fails after one fix, make that story in a Drive style instead and say so in the report.
+
+## Fights
+Hero fights with real contact, dialogue and an Urdu copy: `tools/cpp/fight/FIGHT.md` (Bijli Rani).

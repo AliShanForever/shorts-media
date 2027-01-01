@@ -16,7 +16,7 @@ def build(n):
     open(n+'.talk.hpp','w').write('#pragma once\n#include <vector>\nconstexpr float TOTAL=%.3ff;const int NQ=%d;const float Q[]={%s};const float QE[]={%s};const char*const WHO[]={%s};const float ENV[]={%s};const int NE=%d;\n'
       'inline float talk(const char*w,float t){for(int i=0;i<NQ;i++)if(!strcmp(WHO[i],w)&&t>=Q[i]&&t<=QE[i]+.05f){int k=int(t*30);return k<NE?ENV[k]:0;}return 0;}\n'
       '// shot number for time t from a list of start times; u = seconds since that shot began\ninline int shot(float t,std::initializer_list<float> a,float&u){int k=0,i=0;for(float x:a){if(t>=x){k=i;u=t-x;}i++;}return k;}\n'%(D['total'],len(q),f([s[1] for s in q]),f([s[2] for s in q]),','.join(json.dumps(s[0]) for s in q) or '""',f(D['env']),len(D['env'])))
-    r=sp.run([shutil.which('clang++') or 'g++','-std=c++20','-O3','-march=native','-fno-math-errno','-ffp-contract=fast','-w','-I',K,'-I',os.getcwd(),n+'.cpp','-o',n+'.bin'],capture_output=True,text=True)
+    r=sp.run([shutil.which('clang++') or 'g++','-std=c++20','-O3','-march=native','-fno-math-errno','-ffp-contract=fast','-w','-I',os.getcwd(),'-I',K,n+'.cpp','-o',n+'.bin'],capture_output=True,text=True)
     if r.returncode:sys.exit('\n'.join(l for l in r.stderr.splitlines() if 'error' in l)[:1800])
     return D
 def frame(n,look,t,w,h):
