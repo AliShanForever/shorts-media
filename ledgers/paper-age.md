@@ -24,4 +24,4 @@ Status: waiting (sent to Ali) / approved / rejected / posted
 | 2026-12-31 | A Hundred Men Left China. Two Came Home. | Zhang Qian, the Han envoy who opened the Silk Road, China and Central Asia, 138 to 114 BC | film-zhang-qian | posted (cover layout 5, two worlds: the same face young and old, 13 YEARS LATER) |
 | 2027-01-01 | Two Women Raced Around the World. We Forgot One. | Nellie Bly against Elizabeth Bisland, New York and round the world, 1889 to 1890 | film-bisland | posted (cover layout 1, big worried face on orange, WAS SHE TRICKED?) |
 | 2027-01-01 | The Husband Who Came Home Was Someone Else | Martin Guerre and Arnaud du Tilh, Artigat, France, 1538 to 1560 | film-martin-guerre | posted (cover layout 3, arrow from the worried face to the one-legged man in the door, teal, THE REAL HUSBAND) |
-| 2027-01-01 | The Man Who Confessed to Burning London | Robert Hubert and the Great Fire of London, England, 1666 | film-hubert | making |
+| 2027-01-01 | The Man Who Confessed to Burning London | Robert Hubert and the Great Fire of London, England, 1666 | film-hubert | posted (cover layout D, two states: the shocked face in the fire against his ship, INNOCENT?!) |
