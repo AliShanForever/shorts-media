@@ -19,6 +19,11 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 | 2027-01-02 | Chhupi Jeb | Narrator, Tara | st:1:.6,st:3:.4 |
 | 2027-01-02 | Chhupi Jeb | Tara, child | st:2:.6,st:0:.4 |
 | 2027-01-02 | Chhupi Jeb | Dada | st:9:.65,st:5:.35 |
+| 2027-01-02 | Mithu Ka Raaz | Mithu | st:2:.65,st:0:.35 |
+| 2027-01-02 | Mithu Ka Raaz | Bhalu | st:8:.7,st:5:.3 |
+| 2027-01-02 | Stage Ka Darr | Meenu | st:1:.6,st:0:.4 |
+| 2027-01-02 | Do Chhatri | Bheru | st:5:.6,st:8:.4 |
+| 2027-01-02 | Do Chhatri | Kuku | st:3:.6,st:1:.4 |
 | 2027-01-02 | Khaali Stop | Narrator, passenger woman | st:1:.7,st:2:.3 |
 | 2027-01-02 | Khaali Stop | Driver father | st:8:.7,st:9:.3 |
 | 2027-01-02 | Khaali Stop | Munni | st:3:.7,st:0:.3 |
