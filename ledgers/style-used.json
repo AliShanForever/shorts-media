@@ -634,5 +634,17 @@
 "brand": "second-look",
 "date": "2027-01-02",
 "video": "One Red Paperclip"
+},
+{
+"id": "toon-stickman",
+"brand": "lantern-tales",
+"date": "2027-01-02",
+"video": "Why do we get goosebumps at music?"
+},
+{
+"id": "cpp-voxel",
+"brand": "lantern-tales",
+"date": "2027-01-02",
+"video": "Why does the Moon look huge near the horizon?"
 }
 ]

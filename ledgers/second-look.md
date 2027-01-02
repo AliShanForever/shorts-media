@@ -3,6 +3,9 @@ Never repeat an idea, main object, hook or closing line.
 
 | Date | Title | Idea | Main objects | Closing line | Voice |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 (10:40) | The Two-Minute Pile (STYLE toon-tumble) | habit tip: the two-minute rule from Getting Things Done; small tasks pile up and topple | task blocks REPLY BILL CALL FORM EMAIL SIGN REPORT, falling pile | Under two minutes? Do it now. | st:6:.6,st:5:.4 |
+| 2027-01-02 (10:40) | The Whistling Kettle (STYLE toon-neon) | focus tip: a written plan quiets unfinished tasks (Masicampo and Baumeister 2011) | neon kettle, task notes, notepad, clock and pin | Write the plan. Quiet the kettle. | st:4:.65,st:1:.35 |
+| 2027-01-02 (10:40) | The Jam Jar Test (STYLE cpp-anime) | psychology: choice overload, 24 jams vs 6 (Iyengar and Lepper 2000): more choice, fewer buys | jam jars on two tables, spoons, percent labels | Stuck? Cut your list to three. Then choose. | st:6:.75,st:7:.25 |
 | 2027-01-01 (10:40) | The Glass on the Nightstand (STYLE cpp-neon) | habit tip: put the good choice within reach, tempting one out of sight, friction decides | glass of water, phone, nightstand, drawer, step markers | Tonight, move one thing. | st:6:.7,st:9:.3 |
 | 2027-01-01 (10:40) | The Burr That Became Velcro (STYLE toon-island) | true story: George de Mestral, 1941, burrs on a dog, hooks and loops became Velcro: look closer at small annoyances | spiky burr, loop fabric, hook strip and loop strip on a low-poly island | What keeps sticking to you? Look closer. | st:4:.7,st:0:.3 |
 | 2027-01-01 (10:40) | The Ticket Nobody Wanted (STYLE cpp-woodblock) | decoy effect: a third option nobody picks changes what people choose (Ariely, classroom experiment, Predictably Irrational) | three paper tickets on a wooden table, bar columns | Ask: would I still pick this if the decoy were gone? | st:6:.7,st:7:.3 |

@@ -3,6 +3,12 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2027-01-02 | The Jam Jar Test | Narrator | st:6:.75,st:7:.25 |
+| 2027-01-02 | The Whistling Kettle | Narrator | st:4:.65,st:1:.35 |
+| 2027-01-02 | The Two-Minute Pile | Narrator | st:6:.6,st:5:.4 |
+| 2027-01-02 | Why sneeze in sunlight | Narrator | st:1:.65,st:2:.35 |
+| 2027-01-02 | Why see your breath | Narrator | st:7:.7,st:8:.3 |
+| 2027-01-02 | Moon illusion | Narrator | st:1:.6,st:3:.4 |
 | 2027-01-02 | Ek Hi Chutkula | Narrator, granddaughter grown | st:2:.55,st:1:.45 |
 | 2027-01-02 | Ek Hi Chutkula | Granddaughter | st:0:.7,st:4:.3 |
 | 2027-01-02 | Ek Hi Chutkula | Dada | st:9:.7,st:7:.3 |

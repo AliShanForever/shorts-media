@@ -3,6 +3,9 @@ Rule (Ali, 2026-12-22): every Lantern video gets a NEW main character and NEW an
 
 | Date | Topic | Avatar | Gestures |
 | --- | --- | --- | --- |
+| 2027-01-02 (10:40) | Why does the Moon look huge near the horizon? Same size, a perception illusion, distance cues debated (STYLE cpp-voxel; visual metaphor) | Hiker (teal hoodie, hair bun, original) | big low moon disc shrinking, trees, fingernail test |
+| 2027-01-02 (10:40) | Why can you see your breath on a cold day? Warm vapour condenses into droplets (STYLE toon-stickman) | Nia (red hoodie, original) and Tom (teal hoodie, original), stick people | breath puffs, macro of warm vapour, cold air and droplets |
+| 2027-01-02 (10:40) | Why do some people sneeze in bright sunlight? Photic sneeze reflex, 10 to 35 percent, leading idea crossed eye and nose signals (STYLE toon-island; visual metaphor) | low-poly island as a head (no people) | sunrise, eye road, nose road, red bridge, bell |
 | 2027-01-01 (10:40) | Why does a dark room take so long to see in? Cones adapt fast, rods take up to 30 minutes; bright screens undo some of it (STYLE toon-neon; visual metaphor) | neon tube eye, cones and rods, timer ring, phone (no people) | neon eye, triangles, lines, growing bars, ring timer, bolt; Educational only, not medical advice |
 | 2027-01-01 (10:40) | How do plants know which way is up? Statoliths (starch grains) settle in root cap cells (STYLE cpp-anime; visual metaphor) | Girl scientist (braids, glasses, purple hoodie, original) | shrug, point, cheer; seed cutaway, floating then settling grains, lying pot with a curving shoot |
 | 2027-01-01 (10:40) | Why does snow stay on mountaintops closer to the Sun? Air cools about 6.5 C per km as pressure drops; sunlight warms the ground, not thin air (STYLE cpp-felt; visual metaphor) | Hiker in a red hoodie and yellow scarf (felt, original) | pointing up, hold, think, shrug; sun rays, warm ground arrows, thinning air dots, thermometer |
