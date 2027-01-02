@@ -41,7 +41,7 @@ function face(x,who,o={}){const T=o.turn||0,fx=T*44,s=o.lit??1,sk=o.skin||SK[who
  const m=cl(o.m||0),sm1=o.smile||0,mw=44+sm1*13,my=124,dn=Math.max(0,(o.sad||0)-.5)*2*(1-Math.min(1,sm1*1.5))*(who==='kaka'?.3:1);
  if(m>.12){const d=8+m*27,p=new Path2D();const cy=my-sm1*9+dn*17,q=mw*(.82-.16*dn);p.moveTo(fx-q,cy);p.quadraticCurveTo(fx,my+2-sm1*2-dn*17,fx+q,cy);p.quadraticCurveTo(fx+mw*.5,my+d+dn*3,fx,my+d+2-dn*2);p.quadraticCurveTo(fx-mw*.5,my+d+dn*3,fx-q,cy);x.fillStyle='#3c0d16';x.fill(p);x.save();x.clip(p);x.fillStyle='#f3e9df';x.fillRect(fx-40,my-14,80,17+m*3);el(x,fx,my+d+4,24,11,'#b4494c');x.restore();x.strokeStyle=INK;x.lineWidth=5;x.stroke(p);ln(x,[[fx-18,my+d+13],[fx,my+d+16],[fx+18,my+d+13]],4,INK,.35)}
  else{ln(x,[[fx-mw,my-sm1*13+Math.max(0,o.sad||0)*6],[fx-mw*.4,my+1+sm1*3],[fx+mw*.4,my+1+sm1*3],[fx+mw,my-sm1*13+Math.max(0,o.sad||0)*6]],7,'#3a121a',1,.2,.2);ln(x,[[fx-17,my+19],[fx,my+22],[fx+17,my+19]],4.5,INK,.35)}
- if(who==='kaka'){const u=m*5;sh(x,sm([[fx,96],[fx+42,92],[fx+92,112],[fx+118,98,1],[fx+96,132],[fx+44,126-u],[fx,112-u],[fx-44,126-u],[fx-96,132],[fx-118,98,1],[fx-92,112],[fx-42,92]]),'#ece8e3',{lw:5,sd:[s*8,8],sa:.25});for(let i=-4;i<5;i++)ln(x,[[fx+i*18,102],[fx+i*23,118]],3,INK,.3)}
+ if(who==='kaka'){const u=m*5;sh(x,sm([[fx,96],[fx+42,92],[fx+92,112],[fx+118,98,1],[fx+96,132],[fx+44,126-u],[fx,112-u],[fx-44,126-u],[fx-96,132],[fx-118,98,1],[fx-92,112],[fx-42,92]]),o.stache||'#ece8e3',{lw:5,sd:[s*8,8],sa:.25});for(let i=-4;i<5;i++)ln(x,[[fx+i*18,102],[fx+i*23,118]],3,INK,.3)}
 }
 function hairSon(x,o={}){const T=(o.turn||0)*18,w=(o.wind||0)*8;const s=o.lit??1;sh(x,sm([[-158,16,1],[-170,-70],[-160,-165],[-92,-246],[10+w,-262],[108+w,-240],[165,-160],[170,-70],[158,16,1],[146,-58],[126+T,-112],[84+T,-136],[30+T,-118],[-20+T,-96,1],[-48+T,-128],[-96+T,-112],[-138,-58]]),o.hairC||'#211a24',{sd:[s*-6,26],rc:'#9db7e0',sa:.01,rim:[-s*5,7],ra:.5});
  for(const [a,b,c]of[[-90,-225,-110],[-20,-246,-40],[50,-240,40],[108,-212,104]])ln(x,[[a+w,b],[(a+c)/2-10,b+40],[c+T,b+84]],6,o.hairL||'#4a4258',.9)}
@@ -60,7 +60,7 @@ function ma(x,o={}){const s=o.lit??1,w=o.wind||0,t=o.t||0,b=o.breath||0,sc=o.sar
  const fl=i=>w*14*Math.sin(t*3.1+i)+w*10;
  x.save();x.translate(0,o.hy||0);x.rotate(o.tilt||0);
  // hood back, or long hair when there is no hood
- if(!hood){const hk=o.hairC||(gr>.6?'#a9a4ac':gr>.3?'#5a525c':'#2a2028');sh(x,sm([[-150,-120],[-110,-226],[0,-258],[110,-226],[150,-120],[172,40],[150,210],[110,250],[-110,250],[-150,210],[-172,40]]),hk,{lw:6})}else
+ if(o.noBack);else if(!hood){const hk=o.hairC||(gr>.6?'#a9a4ac':gr>.3?'#5a525c':'#2a2028');sh(x,sm([[-150,-120],[-110,-226],[0,-258],[110,-226],[150,-120],[172,40],[150,210],[110,250],[-110,250],[-150,210],[-172,40]]),hk,{lw:6})}else
  sh(x,sm([[-172,-120],[-120,-230],[0,-268],[120,-230],[172,-120],[190,60],[190,340],[-190,340],[-190,60]]),'#7c6a68',{lw:0});
  x.restore();
  if(!o.clipHead){x.save();x.translate(0,b*4);
@@ -118,4 +118,6 @@ function hand(x,px,py,s,rot,o={}){const sk=o.sk||SK.ma,c=o.curl||0,mir=o.mir||1;
  x.restore()}
 // child: big head, small body. who = 'son' or 'ma'. Same options as the adult
 function kid(x,who,o={}){o={skin:'#cf9a72',...o};x.save();x.translate(0,86);x.scale(.62,.62);const q={...o,hy:-9999,beard:0};x.save();x.beginPath();x.rect(-900,110,1800,2400);x.clip();(who==='ma'?ma:son)(x,{...o,beard:0,age:0,hood:0,braid:0});x.restore();x.restore();x.save();x.beginPath();x.rect(-400,-400,800,620);x.clip();x.scale(1,.93);const g={...o,kid:1,age:0,beard:0,grey:o.grey??0};if(who==='ma')ma(x,{...g,hood:0,braid:0,clipHead:1});else{x.translate(0,o.hy||0);x.rotate(o.tilt||0);face(x,'son',g);hairSon(x,g);if(o.cap)beanie(x,o.cap,o.cap2)}if(who==='ma'&&o.cap){x.translate(0,o.hy||0);x.rotate(o.tilt||0);beanie(x,o.cap,o.cap2)}x.restore()}
-module.exports={beanie,kid,face,son,ma,kaka,back,hand,SK};
+// young woman in a coat / track suit: body of son, head of ma. o.jacket o.shirt; hair loose (braid:0) or braided
+function miss(x,o={}){const b=o.braid||0;x.save();x.translate(0,o.hy||0);x.rotate(o.tilt||0);const Hk=o.hairC||'#2a2028',lo=b?0:1;sh(x,sm([[-150,-120],[-110,-226],[0,-258],[110,-226],[150,-120],[172,40],[168+lo*14,210],[140+lo*40,300+lo*60],[-140-lo*40,300+lo*60],[-168-lo*14,210],[-172,40]]),Hk,{lw:6});x.restore();son(x,{...o,skin:o.skin||SK.ma,hy:-9999,beard:0});ma(x,{hood:0,grey:0,age:0,bindi:0,...o,braid:0,clipHead:1,noBack:1});if(b){const q=[[b*120,210],[b*170,330],[b*168,470],[b*150,620]],hk=o.hairC||'#2a2028';ln(x,q,76,INK,1,.02,.3);ln(x,q,64,hk,1,.02,.3);for(let i=0;i<6;i++)ln(x,[[b*139+b*i*5-26,290+i*52],[b*140+b*i*5,312+i*52],[b*140+b*i*5+26,290+i*52]],5,INK,.55);el(x,b*154,606,26,13,o.border||'#d2553f')}}
+module.exports={miss,beanie,kid,face,son,ma,kaka,back,hand,SK};

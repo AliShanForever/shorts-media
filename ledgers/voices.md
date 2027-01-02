@@ -3,6 +3,22 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2027-01-02 | Ek Hi Chutkula | Narrator, granddaughter grown | st:2:.55,st:1:.45 |
+| 2027-01-02 | Ek Hi Chutkula | Granddaughter | st:0:.7,st:4:.3 |
+| 2027-01-02 | Ek Hi Chutkula | Dada | st:9:.7,st:7:.3 |
+| 2027-01-02 | Ek Hi Chutkula | Dadi | st:4:.6,st:0:.4 |
+| 2027-01-02 | Hari Jhandi | Narrator | st:7:.6,st:9:.4 |
+| 2027-01-02 | Hari Jhandi | Driver | st:5:.6,st:7:.4 |
+| 2027-01-02 | Hari Jhandi | Gate keeper Baba | st:8:.6,st:6:.4 |
+| 2027-01-02 | Abbu Ki Chalk | Narrator, son grown | st:8:.6,st:7:.4 |
+| 2027-01-02 | Abbu Ki Chalk | Sameer, boy | st:3:.6,st:1:.4 |
+| 2027-01-02 | Abbu Ki Chalk | Abbu | st:6:.6,st:5:.4 |
+| 2027-01-02 | Didi Ke Joote | Narrator, brother grown | st:7:.65,st:8:.35 |
+| 2027-01-02 | Didi Ke Joote | Brother | st:0:.6,st:1:.4 |
+| 2027-01-02 | Didi Ke Joote | Didi | st:3:.7,st:2:.3 |
+| 2027-01-02 | Chhupi Jeb | Narrator, Tara | st:1:.6,st:3:.4 |
+| 2027-01-02 | Chhupi Jeb | Tara, child | st:2:.6,st:0:.4 |
+| 2027-01-02 | Chhupi Jeb | Dada | st:9:.65,st:5:.35 |
 | 2027-01-02 | Khaali Stop | Narrator, passenger woman | st:1:.7,st:2:.3 |
 | 2027-01-02 | Khaali Stop | Driver father | st:8:.7,st:9:.3 |
 | 2027-01-02 | Khaali Stop | Munni | st:3:.7,st:0:.3 |

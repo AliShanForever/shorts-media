@@ -1,5 +1,5 @@
 # Diya kit: emotional Hindi stories for Dil Ki Dhun (Ali, 2027-01-02)
-Ali approved "Maa Ka Diya" and wants EVERY Dil Ki Dhun video like it, 3 a day. Look: 2D ink lines, painted night, one small warm light; voices with lip movement; Hindi captions with Roman under them; original soft music. All drawn in code, free. Look once at `approved.jpg` (the film), `cast.jpg` (people) and read `examples/maa.js` once: it is the pattern for every shot.
+Ali approved "Maa Ka Diya" and wants EVERY Dil Ki Dhun video like it, 5 a day. Look: 2D ink lines, painted night, one small warm light; voices with lip movement; Hindi captions with Roman under them; original soft music. All drawn in code, free. Look once at `approved.jpg` (the film), `cast.jpg` (people) and read `examples/maa.js` once: it is the pattern for every shot.
 
 ## The story is the job
 - 50 to 80 seconds, 12 to 17 short lines, 2 or 3 speakers plus narrator (often the main person himself, "main"). One relationship, one object, one wound, one reveal, one answer that makes people cry, one closing line that turns to the viewer.
@@ -13,7 +13,7 @@ Ali approved "Maa Ka Diya" and wants EVERY Dil Ki Dhun video like it, 3 a day. L
 3. `NAME.js`: exports `SC` (one row per shot: start, end, draw(x,t)) and `CAP` (one row per spoken line, pieces "Hindi|Roman", up to about 28 letters each). Shots must join and cover the whole length. 15 to 21 shots, each 2 to 5 s, cut just before the line starts. Mix tiny figures, two people, a face that fills the screen, hands.
 4. `node engine.js NAME sheet 1,4,8,... 4`, one still per shot; look once at NAME.sheet.jpg, fix, look once more at what changed.
 5. `NAME.music.py` (copy `maa.music.py`): change the chords, tempo and flute tune every time; put a sound on every action. `nohup bash make.sh NAME ... > make.log 2>&1 &` (about 3 minutes per film), then look at NAME.check.jpg.
-6. `NAME.cover.js` (copy `maa.cover.js`), `node engine.js cover NAME.cover.js`: one huge face with a strong feeling, the object, and a 3 to 6 word Hindi question that does not give the answer away. Words between y 1400 and 1700.
+6. COVERS IN ROMAN LETTERS ONLY (Ali, 2027-01-02): Urdu and Hindi viewers must both be able to read them. Copy the pattern of `examples/covers.js` (one `mk(name,'LINE ONE','LINE TWO',draw)` per film, `node engine.js cover covers.js`): one huge face with a strong feeling, the object, and a 4 to 8 word question in A-Z letters that does not give the answer away. No Devanagari on signs in the picture either; signs inside the films are Roman too.
 
 ## Pieces (`const {...}=require('./parts.js')`)
 - People, origin = middle of the face, about 400 tall head, body down to 1500: `K.ma` woman, `K.son` man, `K.kaka` old man, `K.kid(x,'son'|'ma',o)` child, `K.back(x,o)` from behind (`sari:'#..'` for a woman), `sit(x,o,t)` seated woman. Put them with `at(x, X, Y, scale, ()=>K.ma(x,{...}))`.
@@ -29,3 +29,8 @@ Added 2027-01-02 (Khaali Stop, Masterji Ka Tiffin; see `examples/stop.js`, `exam
 - `K.hand(...{point:1})` = one finger; only for pressing a button, tilted. Raised upright it looks like a rude sign: show "look there" with an open hand.
 - Film files run as two render halves: a `bg('name',...)` used in two shots must be drawn by one shared function, or the second half misses it.
 - Sets to borrow and restyle, not repeat soon: bus (side, front, inside), hospital, bus stop; class room, dhaba, book room, roti, tiffin box.
+Added later on 2027-01-02 (chutkula, jhandi, chalk, joote, jeb in `examples/`):
+- `props.js` (Q): `wall(x,key,g=>..)` cached painted backdrop, `fillw`, `txt` (Roman sign text), `box`, `desk`, `planks`, `bulb`, `lampT`, `streetlamp`, `steam`, `stand` (whole person in a wide shot). Start every new story from it.
+- `score.py`: `compose(bar,chords,style,level,quiet,phrases,end)` plus `tune('72:1 74:.5')`, `steps`, `heart`, `birds`, `horn`, `hiss`, `tick`, `sparkle`. Change key, bar and tune each time.
+- `K.miss(x,{jacket,shirt,braid})` = young woman in a coat or track suit. `stache` and `browC` on `K.kaka` make him young. Roman caption line is now bigger.
+- A caption row must not be cut into pieces shorter than about half a second: look at NAME.pauses.json.

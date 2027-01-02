@@ -3,6 +3,11 @@ From 2027-01-02 every video is an emotional Hindi story in the diya style: tools
 
 | Date | Title | People | Object | Reveal | Places |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 (14:54) | Chhupi Jeb | tailor grandfather and granddaughter Tara | hidden pocket in a coat | every dress he ever made had a pocket, because he could not go everywhere with her | tailor shop, closed doors, station in rain, room with a trunk |
+| 2027-01-02 (14:54) | Didi Ke Joote | elder sister and little brother | old running shoes, medal | the sister was district champion and gave up running so that he could go to school | home at dawn, running track, tea stall, school bus, stadium |
+| 2027-01-02 (14:54) | Abbu Ki Chalk | father who cannot write and his son Sameer | chalk and slate | he goes to a night school to learn to read his son's name | one-room home, school office, lane, night school under a street lamp |
+| 2027-01-02 (14:54) | Hari Jhandi | railway gate keeper and train driver, strangers | green flag, train horn | the driver is the crying boy he used to wave to; the second horn is for him | railway crossing at sunset, coach, engine cab |
+| 2027-01-02 (14:54) | Ek Hi Chutkula | old husband and wife, granddaughter (narrator) | one joke, kettle | grandmother cannot hear; she laughs at his eyes and lips, and he knows it | hill veranda at dusk, tiled kitchen |
 | 2027-01-02 (07:40) | Masterji Ka Tiffin | village teacher and poor schoolboy (later dhaba owner), teacher's wife | dry roti in a steel tiffin | the teacher never liked dry roti; he only wanted the boy to eat well | classroom in rain, dhaba at night, teacher's book room |
 | 2027-01-02 (07:40) | Khaali Stop | night bus driver father and his little daughter, angry passenger (narrator) | bus head lights and a torch | he stops two minutes at an empty stop to signal his daughter in the children's hospital | bus stop, bus, hospital window, morning stop |
 | 2027-01-02 (04:00) | Maa Ka Diya | old mother and son, neighbour kaka | oil lamp at the door | she has been blind for 3 years; the lamp was so that he finds his way home | mud house, city office, station, dark village |
