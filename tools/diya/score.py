@@ -39,3 +39,12 @@ def hiss(a,d,lo,hi,g,p=0):add(F,a,fade(sfx.noise(d,lo,hi),min(.3,d*.3),min(.5,d*
 def horn(a,d=.9,g=.05,p=0,f=(277,349,415)):
     t=np.arange(int(d*SR))/SR;add(F,a,fade(sum(np.sin(2*np.pi*q*t)+.4*np.sin(4*np.pi*q*t) for q in f),.06,.25),g,p)
 def tick(a,g=.07,lo=1500,hi=6000):add(F,a,sfx.noise(.03,lo,hi)*E(.03,150),g)
+Z=D['sents']
+def at(i,a=0):z=Z[i];return z[2]+a-1 if a>=1 else z[1]-.3+a*(z[2]-z[1]+.3)
+def auto(bar,C,first,turn,answer,motifs,end,pat=(0,2,1,3,2,1),hush=()):
+    """whole score from the script: first = style before line `turn`, soft until `answer` ends, piano after; motifs (flute, 'midi:len ...') go into the longest gaps and over the end"""
+    a=at(turn);b=at(answer,1);compose(bar,C,lambda t:first if t<a else 'soft' if t<b-.3 else 'piano',lambda t:.72 if t<a else .5 if t<b-.3 else .95,[(at(answer)-1.1,at(answer)+.1),*hush],(),end,pat)
+    gaps=sorted(range(len(Z)-1),key=lambda i:-(Z[i+1][1]-Z[i][2]));S=[answer]+[i for i in gaps if i!=answer and i!=answer-1][:len(motifs)-2];S=sorted(S);T_=[Z[i][2]-.35 for i in S]+[Z[-1][2]-.2]
+    for t,m in zip(T_,motifs):
+        x,y=flute([tuple(z) for z in tune(t,m)]);add(M,x,y,.078)
+    heart(at(answer)-.9,b-.2)

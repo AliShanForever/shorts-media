@@ -41,3 +41,11 @@ Added later on 2027-01-02 (chutkula, jhandi, chalk, joote, jeb in `examples/`):
 - `score.py`: `compose(bar,chords,style,level,quiet,phrases,end)` plus `tune('72:1 74:.5')`, `steps`, `heart`, `birds`, `horn`, `hiss`, `tick`, `sparkle`. Change key, bar and tune each time.
 - `K.miss(x,{jacket,shirt,braid})` = young woman in a coat or track suit. `stache` and `browC` on `K.kaka` make him young. Roman caption line is now bigger.
 - A caption row must not be cut into pieces shorter than about half a second: look at NAME.pauses.json.
+
+## Fastest way to make films (2027-01-02, ten films in one go): start here
+Pattern files: `examples/gen10.py`, `examples/deewar.js`, `examples/deewar.music.py`, `examples/covers10.js`.
+1. One table per film like in `gen10.py`: voices, then a line per sentence `WHO speed gap hindi|roman / hindi|roman`. It writes NAME.spec.json and NAME.cap.json (captions). Then `voices.py` for all films in one call.
+2. `NAME.js` with `shots.js`: sets (`f` draws, `amb` cold colour, `L` warm lights, `sky:1` when the set uses S.sky) and a list of shots `[line, at, S('set',[people],{options})]`. Times follow the voice by themselves: at 0..1 is a place inside the line, 1.2 is 0.2 s after it. People: `{id,X,Y,s,say:'K',turn,gx,gy,sad,smile,tear,back,as}`; any number may be `[from,to,start,end]` or a function of t. Options: z, cx, cy, desk, pre, prop, hands, over (in front of the hands), old, flash, end.
+3. `python3 stills.py NAME ...` checks the joins and short captions and draws one still per shot.
+4. Music: `from score import *`, `auto(bar,chords,style,turn_line,answer_line,motifs,end_chords)` builds the score from the script; sounds sit on `at(line,part)`.
+5. All covers of a run in one file like `covers10.js`.

@@ -3,6 +3,36 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2027-01-02 | Roz Ka Phool | Narrator, Baldev | st:8:.55,st:6:.45 |
+| 2027-01-02 | Roz Ka Phool | Laxmi Mausi | st:4:.55,st:1:.45 |
+| 2027-01-02 | Roz Ka Phool | Noor | st:3:.55,st:1:.45 |
+| 2027-01-02 | Udhaar Ki Kitaab | Narrator, Kanu grown | st:7:.55,st:5:.45 |
+| 2027-01-02 | Udhaar Ki Kitaab | Kanu, boy | st:2:.65,st:3:.35 |
+| 2027-01-02 | Udhaar Ki Kitaab | Bhola Baba | st:6:.5,st:8:.5 |
+| 2027-01-02 | Pehelwan Ki Gudiya | Narrator, Tilak | st:0:.55,st:4:.45 |
+| 2027-01-02 | Pehelwan Ki Gudiya | Bella | st:3:.5,st:2:.5 |
+| 2027-01-02 | Pehelwan Ki Gudiya | Hamza | st:6:.62,st:7:.38 |
+| 2027-01-02 | Bika Hua Dabba | Narrator | st:5:.55,st:6:.45 |
+| 2027-01-02 | Bika Hua Dabba | Chotu | st:1:.55,st:0:.45 |
+| 2027-01-02 | Bika Hua Dabba | Ganpat Kaka | st:8:.52,st:7:.48 |
+| 2027-01-02 | Bika Hua Dabba | Customer | st:9:.6,st:8:.4 |
+| 2027-01-02 | Bika Hua Dabba | Pinky grown | st:2:.6,st:4:.4 |
+| 2027-01-02 | Ek Shrota | Narrator, Danish | st:7:.52,st:8:.48 |
+| 2027-01-02 | Ek Shrota | Alok | st:6:.58,st:9:.42 |
+| 2027-01-02 | Khaali Kursi | Narrator, Sana | st:1:.52,st:2:.48 |
+| 2027-01-02 | Khaali Kursi | Ramzan Chacha | st:9:.55,st:7:.45 |
+| 2027-01-02 | Khaali Kursi | Daughter | st:4:.5,st:3:.5 |
+| 2027-01-02 | Mat Bhoolna | Narrator, Tanvi | st:3:.52,st:4:.48 |
+| 2027-01-02 | Mat Bhoolna | Savitri Amma | st:0:.52,st:1:.48 |
+| 2027-01-02 | Naam Wali Eent | Narrator, Chanda grown | st:2:.52,st:0:.48 |
+| 2027-01-02 | Naam Wali Eent | Chanda, child | st:1:.5,st:3:.5 |
+| 2027-01-02 | Naam Wali Eent | Geeta | st:4:.62,st:0:.38 |
+| 2027-01-02 | Naam Wali Eent | Guard | st:5:.5,st:9:.5 |
+| 2027-01-02 | Deewar Ke Do Taraf | Narrator, Mina | st:0:.58,st:2:.42 |
+| 2027-01-02 | Deewar Ke Do Taraf | Mohan Nana | st:8:.58,st:5:.42 |
+| 2027-01-02 | Deewar Ke Do Taraf | Pinto Uncle | st:6:.54,st:7:.46 |
+| 2027-01-02 | Das Minute Aage | Narrator, Tenzin | st:5:.52,st:7:.48 |
+| 2027-01-02 | Das Minute Aage | Papa | st:9:.52,st:6:.48 |
 | 2027-01-02 | The Jam Jar Test | Narrator | st:6:.75,st:7:.25 |
 | 2027-01-02 | The Whistling Kettle | Narrator | st:4:.65,st:1:.35 |
 | 2027-01-02 | The Two-Minute Pile | Narrator | st:6:.6,st:5:.4 |

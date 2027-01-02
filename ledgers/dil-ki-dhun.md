@@ -3,6 +3,16 @@ From 2027-01-02 every video is an emotional Hindi story in the diya style: tools
 
 | Date | Title | People | Object | Reveal | Places |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 (16:37) | Das Minute Aage | father Dorje and son Tenzin | wall clock | he kept it fast to get ten minutes of tea with his son | wooden hill house, city flat |
+| 2027-01-02 (16:37) | Deewar Ke Do Taraf | neighbours Mohan Nana and Pinto Uncle, granddaughter Mina | lemon tree and water pots | both secretly water it, so that they still have someone to quarrel with | two yards with a wall, day and night |
+| 2027-01-02 (16:37) | Naam Wali Eent | building worker Geeta and daughter Chanda, guard Vikram | brick with a name | the mother wrote her daughter's name on a brick inside the school that kept them out | building site, school gate, hut at night, school hall |
+| 2027-01-02 (16:37) | Mat Bhoolna | grandmother Savitri Amma and granddaughter Tanvi | diary and paper notes | every morning she writes down who Tanvi is and that she must love her | sitting room, kitchen with notes, bedroom at night |
+| 2027-01-02 (16:37) | Khaali Kursi | Ramzan Chacha, photographer Sana, daughter Nisha and granddaughter Zara | empty chair in ten photos | he kept the chair for the daughter who left after a quarrel | photo studio, shop window |
+| 2027-01-02 (16:37) | Ek Shrota | night radio host Danish and watchman Alok | small radio and a blue pen | the lonely watchman was his one listener and wrote the letters | radio studio, gate at night |
+| 2027-01-02 (16:37) | Bika Hua Dabba | sweet maker Ganpat Kaka, helper Chotu, a mother and little Pinky, rich customer | sweet box marked SOLD | it waits for whoever cannot pay, because someone once bought one for him | sweet shop inside and outside at night |
+| 2027-01-02 (16:37) | Pehelwan Ki Gudiya | wrestler Hamza, children Tilak and Bella, children of the home | hand-sewn dolls | he grew up in the children's home without a single toy and sews dolls for it | street with a wool shop, children's home |
+| 2027-01-02 (16:37) | Udhaar Ki Kitaab | boatman Bhola Baba and schoolboy Kanu, later an engineer | book of debts | he never wrote money, he wrote the story of the boy's life | river at dawn, noon, rain and sunset, bridge |
+| 2027-01-02 (16:37) | Roz Ka Phool | patient Baldev Babu, nurse Noor, flower seller Laxmi Mausi | rose with a note | the nurse wrote the notes and bought the flowers, not his son | hospital ward, flower shop |
 | 2027-01-02 (14:54) | Chhupi Jeb | tailor grandfather and granddaughter Tara | hidden pocket in a coat | every dress he ever made had a pocket, because he could not go everywhere with her | tailor shop, closed doors, station in rain, room with a trunk |
 | 2027-01-02 (14:54) | Didi Ke Joote | elder sister and little brother | old running shoes, medal | the sister was district champion and gave up running so that he could go to school | home at dawn, running track, tea stall, school bus, stadium |
 | 2027-01-02 (14:54) | Abbu Ki Chalk | father who cannot write and his son Sameer | chalk and slate | he goes to a night school to learn to read his son's name | one-room home, school office, lane, night school under a street lamp |
