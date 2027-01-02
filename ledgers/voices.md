@@ -3,6 +3,13 @@ From 2026-12-30 recipes are Supertonic 3 blends ("st:1:.7,st:4:.3"), see "Voices
 
 | Date | Video | Role | Recipe |
 | --- | --- | --- | --- |
+| 2027-01-02 | Khaali Stop | Narrator, passenger woman | st:1:.7,st:2:.3 |
+| 2027-01-02 | Khaali Stop | Driver father | st:8:.7,st:9:.3 |
+| 2027-01-02 | Khaali Stop | Munni | st:3:.7,st:0:.3 |
+| 2027-01-02 | Masterji Ka Tiffin | Narrator, student | st:5:.7,st:8:.3 |
+| 2027-01-02 | Masterji Ka Tiffin | Masterji | st:6:.55,st:9:.45 |
+| 2027-01-02 | Masterji Ka Tiffin | Boy | st:0:.7,st:2:.3 |
+| 2027-01-02 | Masterji Ka Tiffin | Wife | st:4:.65,st:3:.35 |
 | 2027-01-02 | Maa Ka Diya | Narrator and son | st:7:.75,st:5:.25 |
 | 2027-01-02 | Maa Ka Diya | Mother | st:4:.7,st:2:.3 |
 | 2027-01-02 | Maa Ka Diya | Kaka | st:6:.7,st:8:.3 |

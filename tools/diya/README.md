@@ -24,3 +24,8 @@ Ali approved "Maa Ka Diya" and wants EVERY Dil Ki Dhun video like it, 3 a day. L
 - Order in a shot: sky or set, `x.save();cam(...)`, people, props, `sp()` for the lamp's place on screen, `x.restore()`, `light(x, cold colour, [[x,y,radius,'#ffae5c',strength]])`, `glow`, weather. Every shot has one warm light: lamp, window, phone, bulb, stove, headlight.
 - `flame`, `diya`, `lim` (thick limb). The side-view walk in `maa.js` is the weakest shot; prefer walking seen from behind.
 Improve the kit when a story needs it, keep old calls working, and push. The idea of this look comes from github.com/sanskarprajapati/claude-2D-animation (MIT, licence in LICENSE-sfx.txt); `sfx.py` is from there.
+Added 2027-01-02 (Khaali Stop, Masterji Ka Tiffin; see `examples/stop.js`, `examples/roti.js`):
+- Caption colours per speaker: export `COL:{D:'#ffd27a'}` next to SC and CAP. Anger: `sad:-1.5,smile:-.75,brow:-.7`. `cap:'#..'` on `K.kid` or `K.kaka` = knitted cap. Little girls: `bindi:0,jewel:0`.
+- `K.hand(...{point:1})` = one finger; only for pressing a button, tilted. Raised upright it looks like a rude sign: show "look there" with an open hand.
+- Film files run as two render halves: a `bg('name',...)` used in two shots must be drawn by one shared function, or the second half misses it.
+- Sets to borrow and restyle, not repeat soon: bus (side, front, inside), hospital, bus stop; class room, dhaba, book room, roti, tiffin box.

@@ -3,6 +3,8 @@ From 2027-01-02 every video is an emotional Hindi story in the diya style: tools
 
 | Date | Title | People | Object | Reveal | Places |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 (07:40) | Masterji Ka Tiffin | village teacher and poor schoolboy (later dhaba owner), teacher's wife | dry roti in a steel tiffin | the teacher never liked dry roti; he only wanted the boy to eat well | classroom in rain, dhaba at night, teacher's book room |
+| 2027-01-02 (07:40) | Khaali Stop | night bus driver father and his little daughter, angry passenger (narrator) | bus head lights and a torch | he stops two minutes at an empty stop to signal his daughter in the children's hospital | bus stop, bus, hospital window, morning stop |
 | 2027-01-02 (04:00) | Maa Ka Diya | old mother and son, neighbour kaka | oil lamp at the door | she has been blind for 3 years; the lamp was so that he finds his way home | mud house, city office, station, dark village |
 
 # Old song ledger (until 2026-12-26)
